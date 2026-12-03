@@ -1,0 +1,74 @@
+[
+  {
+    "name": "月狐非游戏TOP100",
+    "url": "https://www.moonfox.cn/insight/trending/2120",
+    "cadence": "月度",
+    "metric": "MAU、环比、排名",
+    "access": "公开图榜；需图像识别与人工核对",
+    "status": "本库已完整保留2026-07／08／09三期；本轮未取得更晚完整榜，不刷新数据期间",
+    "action": "每周五巡检新文章；有新完整图榜再新增月份"
+  },
+  {
+    "name": "引力引擎小游戏周榜",
+    "url": "https://rank.gravity-engine.com/wechat/week/",
+    "cadence": "周榜",
+    "metric": "人气／畅销／畅玩各20",
+    "access": "公开前20；历史需登录",
+    "status": "2026-12-03获取60条；页面未确认周起止日",
+    "action": "保存原文哈希、60条快照；同榜期确认后才计算周变动"
+  },
+  {
+    "name": "引力引擎小游戏月榜",
+    "url": "https://rank.gravity-engine.com/wechat/month/",
+    "cadence": "月榜",
+    "metric": "人气／畅销／畅玩各20",
+    "access": "公开前20；历史需登录",
+    "status": "本轮获取60条；月份未确认",
+    "action": "保留采集快照；不把采集日当榜期"
+  },
+  {
+    "name": "引力引擎小游戏日榜",
+    "url": "https://rank.gravity-engine.com/wechat/day/",
+    "cadence": "日榜",
+    "metric": "人气／畅销／畅玩",
+    "access": "公开入口待本轮确认",
+    "status": "本轮误用根路径收到404，未生成假日榜",
+    "action": "下轮核验/day/正确入口及日期后采集"
+  },
+  {
+    "name": "QuestMobile研究报告",
+    "url": "https://www.questmobile.com.cn/research/report/2127621687717494785/",
+    "cadence": "专题／不定期",
+    "metric": "行业活跃、分行业规模与用户结构",
+    "access": "公开报告；部分内容为图表",
+    "status": "搜索索引发现2026-12-01小程序报告，但直达链接重定向列表，未把索引数字写入定量库",
+    "action": "重新核验原文／正式转载及图表，不能因可搜到就标为验证通过"
+  },
+  {
+    "name": "接龙管家更新日志",
+    "url": "https://www.jielong.com/logs",
+    "cadence": "开发者发布时",
+    "metric": "新功能与版本",
+    "access": "公开官网",
+    "status": "补充开发者功能与渠道证据；3亿人是官网累计口径，不是MAU或付费用户",
+    "action": "追踪功能、定价与渠道变化"
+  },
+  {
+    "name": "MomoRank",
+    "url": "https://www.momorank.com/rankings/bestseller",
+    "cadence": "页面称每日",
+    "metric": "相对榜位",
+    "access": "历史Pro；算法含活跃和有效付费",
+    "status": "仅候选交叉参考，尚未形成独立全榜采集",
+    "action": "核验榜期、算法和公开范围；不换算流水"
+  },
+  {
+    "name": "个人开发者与开源项目",
+    "url": "https://github.com/LittleWhite1995/tools-applet",
+    "cadence": "发布时",
+    "metric": "功能／版本／源码维护",
+    "access": "公开自述与仓库",
+    "status": "源码项目单列，不假设已上线，也不把同名示例与商业产品合并",
+    "action": "核验主体、appid、当前在架及商业模式"
+  }
+]

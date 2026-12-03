@@ -1,0 +1,16 @@
+{
+  "version": "v2026.12.03.1",
+  "released_at": "2026-12-03T17:13:19.677270+08:00",
+  "data_check_date": "2026-12-03",
+  "counts": {
+    "iOS / watchOS": 17366,
+    "微信小程序": 261,
+    "Web / Product Hunt": 185
+  },
+  "rank_records": 600,
+  "notes": "新增29项小程序及项目条目，形成261项供给库；增加引力周榜和月榜120条快照，总600条；新增供给类型筛选、开发者工具与官方服务覆盖、来源访问状态和版本留档。非游戏最新完整MAU仍为2026-09；QuestMobile新索引原文重定向，未合入未核验数字。",
+  "hashes": {
+    "sources.json": "9f1252f4b0318504e211cbf2a18269b40a8f41b7698c8e9550da4329e0332dad",
+    "demand.json": "c8b6463cc47c0d247db6954d2c6acf263c37d2fce20d42674bff9bbb34d9f43e"
+  }
+}
