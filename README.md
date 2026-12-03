@@ -2,7 +2,7 @@
 
 覆盖全部既有iOS/watchOS研究，以及微信小程序、小游戏和Web产品。默认首页仅展开服务筛选，分析折叠；主要眼镜评估对象为600×800全彩、30°FOV＋类似肌电手环控制器。客观需求证据独立呈现。
 
-- 预定稳定页面（部署已完成，当前域名访问故障）：https://cherrychocolate.github.io/app-service-observatory/
+- 稳定页面（已验证可访问）：https://cherrychocolate.github.io/app-service-observatory/
 - 小程序研究：https://cherrychocolate.github.io/app-service-observatory/微信小程序_生态全景与持续榜单.html
 - 历史版本：在线versions.html；每版数据在docs/releases/；全站历史由Git标签追溯。
 - 更新：每周五09:00（Asia/Taipei）由当前Codex会话的定时研究任务执行。
@@ -26,4 +26,6 @@
 
 ## 当前部署状态（2026-12-03）
 
-GitHub Pages设置页确认：gh-pages根目录已部署（run 47075401403）。账号级自定义域名使项目继承`http://blog.cherrychocolate.wang/app-service-observatory/`；访问返回HTTP 502，HTTPS连接失败。因此网站尚未通过可用性验收，不能宣称已正常上线。账号原有博客域名是否保留待用户决定；不得擅自移除账号级域名或影响其他项目。稳定github.io地址也必须在域名问题修复后重新验证。
+GitHub Pages使用gh-pages根目录。经用户确认旧博客域名已停用，已从账号站点移除`blog.cherrychocolate.wang`，项目恢复默认HTTPS地址。已验证首页正常呈现v2026.12.03.1，全彩600×800／30°＋控制器为默认对象，生态分析默认折叠；小程序全景、versions.html和latest.json均返回HTTP 200，在线版本与本地一致。每周更新继续使用稳定github.io链接，并在发布后验证版本。
+
+部署修复只改变域名配置与说明，不覆盖v2026.12.03.1的数据快照或版本标签。
