@@ -13,8 +13,8 @@
 2. 修改本轮新增证据与服务功能，保留原统计期间。`weekly_research/update.py`当前仅对引力公开JSON-LD榜进行确定性解析；其他来源需研究核验，不能宣称全自动数据库接入。
 3. `python3 scripts/release.py --version vYYYY.MM.DD.N --notes '具体新增、变化、限制与失败来源'`
 4. 检查页面、数据覆盖、筛选与导出；确认无凭据、私人文件或本地路径进入发布内容。
-5. `git add . && git commit`；创建同名Git标签；正常推送main和该标签。禁止force push、删除旧版本、改写历史。
-6. GitHub Pages使用main分支的/docs目录，推送后检查部署结果并访问稳定链接；部署失败时报告失败，不宣称已上线。
+5. `git add . && git commit`；创建同名Git标签；正常推送main和该标签，再运行`python3 scripts/publish.py`更新gh-pages。禁止force push、删除旧版本、改写历史。
+6. GitHub Pages使用gh-pages分支根目录；内容由main的docs目录通过`git subtree push --prefix docs origin gh-pages`发布，推送后检查部署结果并访问稳定链接；部署失败时报告失败，不宣称已上线。
 
 已发布版本不可覆盖。每周无新榜单时记录“来源未更新”与核查状态，不把旧MAU改成本周。没有确认具体榜期时不计算周增幅。用户量、付费人数、收入、GMV、价格分列，禁止凭流量估算收入。
 
