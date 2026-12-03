@@ -1,0 +1,12 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const nodes={};const get=id=>nodes[id]??=( {value:id==='mode'?'2026-09':'',innerHTML:'',textContent:'',addEventListener(){},insertAdjacentHTML(_,s){this.innerHTML+=s},click(){}});
+const ctx={document:{getElementById:get,createElement:()=>({click(){}})},Blob:class{constructor(s){this.s=s}},URL:{createObjectURL:()=>'',revokeObjectURL(){}},setTimeout:()=>{},console};vm.createContext(ctx);vm.runInContext(fs.readFileSync('work/demand_research/dashboard.js','utf8'),ctx);
+const run=s=>vm.runInContext(s,ctx);
+assert.equal(run('filtered.length'),100);assert.equal((nodes.body.innerHTML.match(/<tr>/g)||[]).length,25);
+run("switchTab('web')");assert.equal(run('filtered.length'),185);
+run("$('paymentFilter').value='actual';render()");assert.equal(run('filtered.length'),8);
+run("$('paymentFilter').value='';switchTab('mini');$('mode').value='all';render()");assert.equal(run('filtered.length'),232);
+run("$('mode').value='小游戏畅销榜';render()");assert.equal(run('filtered.length'),20);
+run("$('q').value='zzzzzzz';render()");assert.equal(run('filtered.length'),0);
+assert(nodes.trendChart.innerHTML.includes('23,258万'));
+run("$('q').value='';render();$('export').onclick()");console.log('PASS: 100/185/8/232/20/0 counts; pagination, trend and CSV export');

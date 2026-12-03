@@ -1,0 +1,71 @@
+[
+  {
+    "id": "gravity_week",
+    "url": "https://rank.gravity-engine.com/wechat/week/",
+    "final_url": "https://rank.gravity-engine.com/wechat/week/",
+    "status": 200,
+    "sha256": "50e933eb0eff79843f96d088bfd2561888218b0d10a4ea54b1fd71086c338dd9",
+    "bytes": 527518
+  },
+  {
+    "id": "gravity_day",
+    "url": "https://rank.gravity-engine.com/wechat/",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "id": "gravity_month",
+    "url": "https://rank.gravity-engine.com/wechat/month/",
+    "final_url": "https://rank.gravity-engine.com/wechat/month/",
+    "status": 200,
+    "sha256": "f819ee3f6b788f5086145d6abb8b14ec9b8591154d68a6edcf3ac1c7f73718e0",
+    "bytes": 527628
+  },
+  {
+    "id": "jielong",
+    "url": "https://www.jielong.com/",
+    "final_url": "https://www.jielong.com/",
+    "status": 200,
+    "sha256": "c6ba40e67534cc9023939c474351ef5fddd91d90a2aee29ef3f10828a45be205",
+    "bytes": 43695
+  },
+  {
+    "id": "qunbaoshu",
+    "url": "https://www.qunbaoshu.com/",
+    "final_url": "https://www.qunbaoshu.com/",
+    "status": 200,
+    "sha256": "637569ce031bffc80d6c6503a74dcb385f99d2ee09e673e18c6e2afbbb1bd3cd",
+    "bytes": 348167
+  },
+  {
+    "id": "questmobile",
+    "url": "https://www.questmobile.com.cn/research/report/2127621687717494785/",
+    "final_url": "https://www.questmobile.com.cn/research/reports/",
+    "status": 200,
+    "sha256": "eaa1cb4986249f6f9b64cd25537e91e93466e1f028f54796b0a9418bc5c222bf",
+    "bytes": 111924
+  },
+  {
+    "id": "bmguanjia",
+    "url": "https://www.bmguanjia.com/scene/community",
+    "final_url": "https://www.bmguanjia.com/scene/community",
+    "status": 200,
+    "sha256": "45e7671b243e2a53abbd16e468dc6dbdfb1650aafd7d7dbce52af14e797d6984",
+    "bytes": 26936
+  },
+  {
+    "id": "solo",
+    "url": "https://solo.xin/product/1032",
+    "final_url": "https://solo.xin/product/1032",
+    "status": 200,
+    "sha256": "d37a0af8456a9b343c0193c73b3a0a6b6a89a4f6898125d0e6989aca440133ad",
+    "bytes": 80210
+  },
+  {
+    "id": "tools_applet",
+    "url": "https://github.com/LittleWhite1995/tools-applet",
+    "final_url": "https://github.com/LittleWhite1995/tools-applet",
+    "status": 200,
+    "sha256": "e7ba23bff0d69722caadede6f18f0ce6879174fdf077d5e69366c4feeb339f00",
+    "bytes": 286767
+  }
+]
