@@ -1,62 +1,72 @@
-import pathlib,json,re,collections,csv,html,hashlib
-R=pathlib.Path('work/weekly_research');O=pathlib.Path('outputs/app_discovery');DATE='2026-12-03'
-d=json.loads((R/'baseline.json').read_text());index={r['name'].strip().casefold():r for r in d['mini']}
-def add(name,cat,url,core,group='开发者工具／效率服务',status='官网确认渠道；未核验端内在架与唯一appid',note=''):
- key=name.strip().casefold();r=index.get(key)
- if not r:
-  r=dict(id='weekly-'+str(len(index)+1),name=name,ecosystem='微信小程序',category=cat,evidence=[],source_urls=[],price='',price_source='',commercial=[],payment='未取得直接付费规模',demand='官方渠道／开发者披露',scope='微信入口或小程序项目；不等于App整体',note=note,pay_object='软件／数字服务');index[key]=r;d['mini'].append(r)
+"""Apply one reviewed round to an immutable predecessor; safe to rebuild without double-counting."""
+import pathlib,json,re,collections,csv,hashlib
+R=pathlib.Path('work/weekly_research');O=pathlib.Path('outputs/app_discovery');O.mkdir(parents=True,exist_ok=True)
+config=json.loads((R/'round.json').read_text());DATE=config['date'];VERSION=config['version'];previous=config['previous_version']
+d=json.loads((pathlib.Path('docs/releases')/previous/'demand.json').read_text());old=json.loads(json.dumps(d));index={r['name'].strip().casefold():r for r in d['mini']};raw=R/'raw'/VERSION
+added=[];updated=[]
+def upsert(name,category,url,core,group):
+ k=name.strip().casefold();r=index.get(k)
+ if r is None:
+  r=dict(id='mini-'+hashlib.sha256(k.encode()).hexdigest()[:14],name=name,ecosystem='微信小程序',category=category,evidence=[],source_urls=[],price='',price_source='',commercial=[],payment='未取得直接付费规模',demand='公开一手／榜单证据',scope='微信小程序渠道；非同名App整体',note='',pay_object='软件／数字服务');index[k]=r;d['mini'].append(r);added.append(name)
+ elif name not in updated:updated.append(name)
  if url not in r['source_urls']:r['source_urls'].append(url)
- r.update(service_core=core,supply_group=group,verification_status=status,last_checked=DATE)
- if not r['evidence']:r['evidence'].append(dict(kind='官方功能／渠道',value='确认存在；非热度证明',period='核查'+DATE,source='开发者或运营机构官网',url=url))
+ r.update(service_core=core,supply_group=group,last_checked=DATE)
  return r
-# All visible rows in the publisher's structured public rankings, no paid history bypass.
-for filename,cadence in [('gravity_week','周榜'),('gravity_month','月榜')]:
- s=(R/'raw'/f'{filename}.html').read_text();blocks=re.findall(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>',s,re.S)
- for block in blocks:
-  obj=json.loads(block)
-  for board in obj.get('mainEntity',[]):
-   if board.get('@type')!='ItemList':continue
-   kind='小游戏'+board['name'].split('·')[-1].strip();entries=board['itemListElement'];assert len(entries)==20
-   for v in entries:
-    b=dict(name=v['name'],period='采集'+DATE+'，榜期未核实',rank=v['position'],mau=None,growth=None,growth_kind='',source='引力引擎',url=obj['url'],kind=kind,note='公开前20；'+cadence+'；页面未提供可确认起止日，不当作2026-12-03当天榜',cadence=cadence,collected_at=DATE)
-    d['boards'].append(b)
-    r=add(v['name'],'小游戏',obj['url'],'以实际游戏玩法为准；需核实操作、回合与付费设计','小游戏','榜单确认名称；厂商与玩法尚待逐项核实')
-    r['evidence'].append(b)
-    if '畅销' in kind:r['payment']='相对付费榜证据'
-# Supply coverage: primary channel evidence and developer projects are separate.
-for row in [
-('接龙管家','文档／表单／调查','https://www.jielong.com/','通知、填表、打卡、签到、签字、作业及预约收集'),
-('群报数接龙网','文档／表单／调查','https://www.qunbaoshu.com/','社群收集、报名与统计导出'),
-('报名管家','活动／报名／投票','https://www.bmguanjia.com/scene/community','活动报名、签到、表单与投票衔接'),
-('全能工具箱（LittleWhite1995）','开发者工具项目','https://github.com/LittleWhite1995/tools-applet','开源工具箱小程序项目；源码存在不代表已发布可用'),
-('fun16工具集合','开发者工具项目','https://solo.xin/product/1032','开发者披露日历、倒数日、笔记等工具集合；未独立核实运行状态'),
-('小猫补光灯（DCloud插件21945）','开发者工具项目','https://ext.dcloud.net.cn/plugin?id=21945','微信小程序补光灯开源插件示例；不能与同名iOS商业应用合并')]:
- add(*row,status='开发者／官网证据；无独立MAU与付费规模披露')
-for row in [
-('国家政务服务平台','政务／公共服务','https://gjzwfw.www.gov.cn/col/col790/','全国政务查询与办理入口'),
-('电子社保卡','政务／公共服务','https://rsj.gz.gov.cn/ywzt/shbz/gzsshbzk/ywxx/content/post_9737528.html','社保权益查询与认证；历史官方渠道证据'),
-('12333','政务／公共服务','https://12333.gov.cn/ggfwstatic/hrss-service-window/','人社查询与公共服务入口')]:add(*row,group='官方／公共服务',status='官方渠道资料；2026-12端内功能未逐项核验')
-# Reclassify by service function, never infer personal developer identity from small scale.
-tool_re=r'问卷|草料|文档|接龙|投票|抽奖|报名|群报数|班级|WPS|金数据|打卡|识字|扫描|网盘|小年糕|小美篇'
+for i in config['items']:
+ game=i['assessment_profile']=='game';r=upsert(i['name'],'小游戏' if game else '开发者小工具',i['url'],i['service_core'],'小游戏' if game else '开发者工具／效率服务')
+ r.update(developer=i['developer'],developer_status='开发者一手自述；未核验微信后台注册主体',identity_evidence_url=i['url'],assessment_profile=i['assessment_profile'],usage_evidence=i['usage'],monetization=i['monetization'],price=i['price'],price_source=i['url'],historical=i['historical'],source_date=i['source_date'],verification_status='历史案例，当前在架及经营情况未核验' if i['historical'] else '开发者发布／复盘可核对；未端内实测与审计',payment=i['monetization'],note='一手自述不等同审计。'+('超过近两年，单列历史参考。' if i['historical'] else '')+'广告收入不证明用户直接付费意愿。')
+ r['evidence'].append(dict(kind='开发者一手披露',value=i['usage'] or '功能／发布证据，无规模证明',period=i['source_date'],source=i['developer'],url=i['url']))
+ if i['price']:r['commercial'].append(dict(kind=i['monetization'],value=i['price'],period=i['source_date'],url=i['url'],scope='该产品；渠道拆分限制见说明'))
+ r['demand_verdict']='历史经营参考' if i['historical'] else '小规模使用已披露' if i['usage'] and any(x in i['usage'] for x in ['1038','1.19万','900多个','300多个']) else '功能候选，热度未证实'
+ r['payment_verdict']='有标价，实付待证' if i['monetization'].startswith('仅定价') else '历史混合收入，付费未拆分' if i['monetization'].startswith('混合') else '广告变现，直接付费未证' if '广告' in i['monetization'] else '未取得付费证据'
+# Correct known identity without asserting legal registration type.
+r=index.get('fun16工具集合');r.update(developer='石榴工坊',developer_status='Solo个人主页自述独立开发者；注册主体未核实',identity_evidence_url='https://solo.xin/product/1032',last_checked=DATE);updated.append(r['name'])
+comparisons=[];snapshots=[];newboard=0
+for cadence,file in [('日榜','gravity_day'),('周榜','gravity_week'),('月榜','gravity_month')]:
+ s=(raw/(file+'.html')).read_text();state=json.loads(re.search(r'<script[^>]*id="rank-initial-state"[^>]*>(.*?)</script>',s,re.S)[1]);url='https://rank.gravity-engine.com/wechat/'+{'日榜':'day','周榜':'week','月榜':'month'}[cadence]+'/'
+ if cadence=='周榜':period=re.search(r'value="(\d{4}-\d\d-\d\d 至 \d{4}-\d\d-\d\d)"',s)[1]
+ elif cadence=='月榜':period=state['ranks'][0]['data']['list'][0]['stat_datetime'][:7]
+ else:period=state['ranks'][0]['data']['list'][0]['stat_datetime']
+ for board in state['ranks']:
+  kind='小游戏'+board['title'];entries=board['data']['list'];assert len(entries)==20
+  former=[b for b in old['boards'] if b.get('cadence')==cadence and b['kind']==kind];former=former[-20:];prevmap={b['name']:b['rank'] for b in former};currmap={x['app_info']['app_name']:x['ranking'] for x in entries}
+  comparisons.append(dict(cadence=cadence,kind=kind,period=period,previous_version=previous,status='首次建立基线' if not former else '同日快照复核，非周环比' if any(b.get('collected_at')==DATE for b in former) else '同榜期复核，非周环比' if former[0]['period']==period else '相邻采集榜期比较（公开前20）',previous_period=former[0]['period'] if former else None,entered=[n for n in currmap if n not in prevmap] if former else [],exited=[n for n in prevmap if n not in currmap],moves=[dict(name=n,old=prevmap[n],new=v,delta=prevmap[n]-v) for n,v in currmap.items() if n in prevmap and prevmap[n]!=v],unchanged=sum(n in prevmap and prevmap[n]==v for n,v in currmap.items()),url=url))
+  for x in entries:
+   info=x['app_info'];name=info['app_name'];b=dict(name=name,period=period,rank=x['ranking'],mau=None,growth=None,growth_kind='',source='引力引擎',url=url,kind=kind,cadence=cadence,collected_at=DATE,mini_app_id=info.get('mini_app_id',''),publisher=info.get('publisher_name',''),genre=info.get('game_type_main_name',''),note='公开前20；榜期来自页面选择器或公开初始数据；分数不当流水；发行商不等于研发者')
+   snapshots.append(b)
+   r=upsert(name,'小游戏',url,'按实际玩法核验；榜单分类'+(info.get('game_type_sub_name') or info.get('game_type_main_name','')),'小游戏');r.update(mini_app_id=b['mini_app_id'],publisher=b['publisher'],developer_status='仅有榜单发行商，研发与独立身份未核实',verification_status='公开榜单确认名称、AppID与发行商；未核验端内付费')
+   # Previously unknown period snapshots are corrected in place in this new version; old release stays immutable.
+   existing=next((v for v in d['boards'] if v['name']==name and v['kind']==kind and v.get('cadence')==cadence and (v['period']==period or '榜期未核实' in v['period'])),None)
+   if existing:existing.update(b)
+   else:d['boards'].append(b);newboard+=1
+   evidence=next((v for v in r['evidence'] if v.get('kind')==kind and v.get('cadence')==cadence and (v.get('period')==period or '榜期未核实' in v.get('period',''))),None)
+   if evidence:evidence.update(b)
+   else:r['evidence'].append(b)
+   if '畅销' in kind:r['payment']='相对付费榜证据';r['payment_verdict']='畅销榜相对表现，非实付率／金额'
+   r['assessment_profile']='game'
+# Commercial platform pricing strengthens pricing evidence only, not conversion.
+r=index.get('草料二维码')
+if r:
+ r['commercial'].append(dict(kind='官方定价',value='基础版780元/年，含无标识小程序、H5打开；跨端套餐',period=DATE,url='https://cli.im/price',scope='跨端产品套餐，不能分配为单个小程序收入'));r['price']='基础版780元/年（跨端套餐）';r['price_source']='https://cli.im/price';r['payment_verdict']='官方定价，实付规模未披露';r['last_checked']=DATE;updated.append(r['name'])
 for r in d['mini']:
- r.setdefault('supply_group','小游戏' if r['category']=='小游戏' else '开发者工具／效率服务' if re.search(tool_re,r['name'],re.I) else '官方／公共服务' if r['category']=='政务／公共服务' else '品牌／商业服务')
- r.setdefault('verification_status','榜单／渠道证据；未独立核实主体类型与唯一appid')
- r.setdefault('last_checked','2026-11-17')
- r.setdefault('service_core','以来源和实际产品功能为准，尚未逐项核实')
- # Correct generic-category errors rather than transplant unrelated travel workflows.
- if r['name']=='乘车码':r['assessment_profile']='qr_present';r['service_core']='对外展示乘车凭据并通过闸机'
- if r['name']=='12315':r['assessment_profile']='task';r['service_core']='提交投诉材料、补充信息及查询处理进度'
- if r['name']=='草料二维码':r['assessment_profile']='task';r['service_core']='制作与管理二维码、收集表单及现场业务数据'
- if r['name']=='百度网盘':r['assessment_profile']='task';r['service_core']='文件保存、查找、阅读或播放与分享'
- if r['name']=='班级小管家':r['assessment_profile']='task';r['service_core']='家校通知、作业与信息收集，非口语课程'
- if '短剧' in r['name'] or '视频' in r['name']:r.setdefault('assessment_profile','video')
-# Preserve IDs and provider time series; no invented MAU or revenue.
-d['stats'].update(date=DATE,mini_products=len(d['mini']),mini_board_records=len(d['boards']),weekly_check_date=DATE)
-d['coverage']=dict(groups=dict(collections.Counter(r['supply_group'] for r in d['mini'])),new_board_records=len(d['boards'])-480,baseline_mini_count=232,developer_identity='未取得主体证明时不标记个人独立开发者',limits='非微信全生态普查；公开MAU仍以2026-09月狐三期榜为主；2026-12QuestMobile新报告仅搜索索引可见、原链接重定向，未合入未核验数字。')
-(R/'current.json').write_text(json.dumps(d,ensure_ascii=False));pathlib.Path('work/demand_research/data.json').write_text(json.dumps(d,ensure_ascii=False));(O/'小程序与Web产品_需求证据数据.json').write_text(json.dumps(d,ensure_ascii=False))
+ r.setdefault('first_seen_version',previous if r['name'] not in added else VERSION)
+ r.setdefault('demand_verdict','有历史量化榜证据' if any(e.get('mau') is not None for e in r['evidence']) else '榜单／渠道候选')
+ r.setdefault('payment_verdict','相对付费榜证据' if '付费榜' in r['payment'] else '未取得可归属本小程序的直接付费规模')
+ r['round_change']='本轮新增' if r['name'] in added else '本轮补证／复核' if r['name'] in updated else '沿用前版'
+ dups=set();r['evidence']=[e for e in r['evidence'] if not ((k:=json.dumps(e,sort_keys=True,ensure_ascii=False)) in dups or dups.add(k))]
+# Select paid-demand candidates on comparable bestseller snapshots; no fabricated indie success.
+paid=collections.defaultdict(list)
+for b in snapshots:
+ if '畅销' in b['kind']:paid[b['name']].append(b)
+shortlist=[dict(name=n,periods=[{'cadence':v['cadence'],'period':v['period'],'rank':v['rank'],'url':v['url']} for v in vals],publisher=vals[0]['publisher'],reason='日／周／月畅销榜均前10' if len(vals)==3 and max(v['rank'] for v in vals)<=10 else '多周期畅销榜上榜',identity='公司发行；独立开发者身份未证实',payment='相对付费需求候选；无可核实金额／付费率') for n,vals in paid.items() if len(vals)>=2]
+shortlist.sort(key=lambda r:(-len(r['periods']),sum(x['rank'] for x in r['periods'])))
+changes=dict(version=VERSION,date=DATE,previous_version=previous,week_key='2026-W49',round_label='同周第二轮扩充',added=added,updated=list(dict.fromkeys(updated)),added_count=len(added),curated_count=len(config['items']),curated_tools=sum(i['assessment_profile']!='game' for i in config['items']),curated_games=sum(i['assessment_profile']=='game' for i in config['items']),new_board_records=newboard,comparisons=comparisons,shortlist=shortlist,indie_high_pay_confirmed=0,limits='本轮未找到足够一手证据确认独立工具高付费转化；保留定价、广告、混合收入层级。周榜仅一完整周，暂不能判断周环比。',source_checks=json.loads((raw/'fetch.json').read_text()))
+d['weekly_changes']=changes;d['stats'].update(date=DATE,mini_products=len(d['mini']),mini_board_records=len(d['boards']),weekly_check_date=DATE);d['coverage'].update(groups=dict(collections.Counter(r['supply_group'] for r in d['mini'])),new_board_records=newboard,baseline_mini_count=len(old['mini']),limits=changes['limits'])
+for p in [R/'current.json',pathlib.Path('work/demand_research/data.json'),O/'小程序与Web产品_需求证据数据.json']:p.write_text(json.dumps(d,ensure_ascii=False))
+(R/'changes.json').write_text(json.dumps(changes,ensure_ascii=False,indent=2));(O/'每周更新_变更数据.json').write_text(json.dumps(changes,ensure_ascii=False,indent=2))
 for filename,rows in [('小程序_完整榜单证据.csv',d['boards']),('小程序_服务需求库.csv',d['mini'])]:
  keys=list(dict.fromkeys(k for r in rows for k in r))
  with (O/filename).open('w',encoding='utf-8-sig',newline='') as f:
   w=csv.DictWriter(f,fieldnames=keys);w.writeheader()
-  for r in rows:w.writerow({k:(json.dumps(v,ensure_ascii=False) if isinstance(v,(list,dict)) else "'"+v if isinstance(v,str) and v.startswith(('=','+','-','@')) else v) for k,v in r.items()})
-print(d['stats']);print(d['coverage'])
+  for r in rows:w.writerow({k:json.dumps(v,ensure_ascii=False) if isinstance(v,(list,dict)) else "'"+v if isinstance(v,str) and v.startswith(('=','+','-','@')) else v for k,v in r.items()})
+print('mini',len(d['mini']),'added',len(added),'board',len(d['boards']),'curated',len(config['items']))

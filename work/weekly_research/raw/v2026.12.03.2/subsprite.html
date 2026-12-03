@@ -1,0 +1,458 @@
+<!--
+   _   _                      _                 _
+  | | | |                    | |               | |
+  | |_| | ___  _ __ ___   ___| | __ _ _ __   __| |
+  |  _  |/ _ \| '_ ` _ \ / _ \ |/ _` | '_ \ / _` |
+  | | | | (_) | | | | | |  __/ | (_| | | | | (_| |
+  \_| |_/\___/|_| |_| |_|\___|_|\__,_|_| |_|\__,_|
+  ------------------------------------------------
+                          https://gethomeland.com
+
+  - Ruby:  3.0.1-p64
+  - Rails: 6.1.3.1
+  - Homeland: 3.9.0-dev
+-->
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset='utf-8' />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <meta name="theme" content="auto">
+    <meta name="locale" content="zh-CN">
+    <title>订阅精灵 · w2solo - 独立开发者社区</title>
+    <meta name="apple-mobile-web-app-capable" content="no">
+    <meta content='True' name='HandheldFriendly' />
+    <link rel="alternate" type="application/rss+xml" title="订阅最新帖" href="https://www.w2solo.com/topics/feed" />
+    <link rel="stylesheet" media="screen" href="/packs/css/front-791b7567.css" data-turbolinks-track="reload" />
+    
+    
+    <meta name="action-cable-url" content="/cable" />
+    <meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="pp9YzmdE8EJ4tNifVEl9FsuK3Ur_3yY3t8LnzVS8ma-qwbCMVng4GfbWMEYWDCcC08DsQwAbgipDSfgah7xO_A" />
+    <title>IndieHackers - 连接每一个独立开发者</title>
+<meta name="apple-itunes-app" content="app-id=1530936008">
+<meta name="wwads-cn-verify" content="ad61ab143223efbc24c7d2583be69251" />
+<script type="text/javascript" src="https://cdn.wwads.cn/js/makemoney.js" async></script>
+<link rel="icon" href="https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png" />
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?38caacf49332c3832cf45e85040fcb00";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+
+<style>
+.footer{
+    margin-bottom: 0px;
+    padding-top: 24px;
+    padding-bottom: 24px;
+}
+
+.educk-ico {
+    width: 20px;
+    height: 20px;
+}
+
+.bd-navbar .navbar-brand b {
+   color: #EB5424;
+}
+
+.wwads-cn a.block{width:auto!important}
+</style>
+    <meta name="twitter:card" content="summary" />
+    <meta property="twitter:title" content="订阅精灵" />
+    <meta property="twitter:description" content="轻松管理你的数字订阅与权益：10 秒 AI 智能录入、到期自动提醒、内置回本计算器，帮你算清每笔订阅花得值不值；再用一个权益库把优惠券、兑换码、免费额度也收进来" />
+    <script src="/packs/js/vendors-109d7f2fe5c384c004b6.chunk.js" data-turbolinks-track="reload"></script>
+<script src="/packs/js/application-45f77522e32ca152fdbf.js" data-turbolinks-track="reload"></script>
+    
+  </head>
+  <body class="page-topics" data-controller-name="topics">
+    <div class="header navbar navbar-expand-md">
+      <div class="container">
+        <button class="navbar-toggler d-md-none" type="button" data-toggle="collapse" data-target="#site-left-sidebar" aria-controls="site-left-sidebar" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"><i class="fa fa-bars"></i></span>
+        </button>
+        <div class="navbar-header" data-turbolinks-permanent>
+          <!--
+<a href="/" class="navbar-brand">
+<img src="https://indiehackers.oss-cn-beijing.aliyuncs.com/indiehackers/jgfjt.png" style="height: 36px;">
+</a>
+-->
+
+<a href="/" class="navbar-brand">
+  <b>W2</b>Solo
+</a>
+        </div>
+              <div class="navbar-topic-title">
+        <a href="#" class="topic-title pull-left" title="订阅精灵" data-type="top">
+          <h1><span class="node">我的作品</span> <span class="title">订阅精灵</span></h1>
+        </a>
+      </div>
+
+        <form class="navbar-form d-none d-md-flex form-search active" action="/search" method="GET">
+          <button type="submit" class="btn-search" aria-label="搜索">
+            <i class="fa fa-search"></i>
+          </button>
+          <input type="text" name="q" class="form-control" value="" placeholder="搜索"></input>
+        </form>
+        <div class="navbar-right">
+          <ul class="nav navbar-nav user-bar">
+  <li class="nav-item d-md-none">
+    <a href="/search" class="nav-link" title="搜索"><i class="fa fa-search"></i></a>
+  </li>
+    <li class="nav-item d-none d-md-block"><a class="nav-link" href="/account/sign_in">登录</a></li>
+      <li class="nav-item"><a class="nav-link btn-outlined" href="/account/sign_up">注册</a></li>
+</ul>
+
+        </div>
+      </div>
+    </div>
+    <div id="main" class="main-container container">
+      
+      <div class="site-layout">
+        <aside id="site-left-sidebar" class="site-left-sidebar collapse d-md-block">
+            <div class="left-sidebar-cta d-none d-md-block">
+    <a class="btn btn-outlined btn-block" href="/account/sign_up">注册</a>
+    <a class="btn btn-default btn-block mt-2" href="/account/sign_in">登录</a>
+  </div>
+
+<ul id="main-nav-menu" class="left-nav navbar-nav">
+  <li class="nav-item"><a class="nav-link" href="/"><i class="fa fa-home"></i> 社区</a></li><li class="nav-item"><a class="nav-link" href="/products"><i class="fa fa-rocket"></i> 造船台</a></li><li class="nav-item"><a class="nav-link" href="/sites"><i class="fa fa-puzzle-piece"></i> 酷站</a></li><li class="nav-item"><a class="nav-link" href="/wiki"><i class="fa fa-puzzle-piece"></i> Wiki</a></li><li class="nav-item"><a class="nav-link" href="/jobs"><i class="fa fa-puzzle-piece"></i> 招聘</a></li>
+  
+</ul>
+
+        </aside>
+        <div class="site-main">
+          
+          <div class="row">
+  <div class="col-lg-9">
+    <div class="topic-detail card">
+      <div class="card-header media clearfix">
+  <div class="media-body">
+    <h1 class="media-heading">
+      <a class="node" href="/topics/node9">我的作品</a>
+      <span class="title">
+        订阅精灵
+      </span>
+      
+    </h1>
+    <div class="info">
+      <a data-author="true" class="user-name" data-name="chlinlearn" href="/chlinlearn">chlinlearn</a>
+      <span class="hidden-mobile">
+      </span>
+       ·
+      <abbr class="timeago" title="2026-10-09T10:38:42+08:00">2026年10月09日</abbr>
+      </span>
+       ·
+      191 次阅读
+    </div>
+  </div>
+  <div class="avatar media-right d-md-none">
+    <a title="chlinlearn (chlinlearn)" href="/chlinlearn"><img class="media-object avatar-48" src="https://img.way2solo.com/user/avatar/6558/d31cbe.jpg?imageView2/3/w/96/h/96/q/100" /></a>
+  </div>
+</div>
+
+        <div class="product-hero">
+  <div class="product-hero-cover">
+      <span class="product-card-cover-image" style="background-image: url(https://img.way2solo.com/product/chlinlearn/565e8001-5262-4f20-be7f-fddba980365a.jpg?imageView2/2/w/1920/q/100)"></span>
+  </div>
+  <div class="product-hero-body">
+    <div class="product-hero-status">已上线</div>
+    <h2 class="product-hero-name">订阅精灵</h2>
+      <p class="product-hero-tagline">轻松管理你的数字订阅与权益：10 秒 AI 智能录入、到期自动提醒、内置回本计算器，帮你算清每笔订阅花得值不值；再用一个权益库把优惠券、兑换码、免费额度也收进来</p>
+    <div class="product-hero-meta">
+      <a title="chlinlearn (chlinlearn)" href="/chlinlearn"><img class="media-object avatar-32" src="https://img.way2solo.com/user/avatar/6558/d31cbe.jpg?imageView2/3/w/48/h/48/q/100" /></a>
+      <a class="user-name" data-name="chlinlearn" href="/chlinlearn">chlinlearn</a>
+    </div>
+    <div class="product-hero-actions">
+        <a class="btn btn-primary" target="_blank" rel="nofollow noopener" href="https://subsprite.chlinlearn.top/">打开产品</a>
+    </div>
+  </div>
+</div>
+
+      <div class="card-body markdown markdown-toc">
+        
+        <p>一句话：订阅精灵，微信小程序。一边帮你记下在付的订阅、到期提醒你；一边把会过期的券、码、免费额度收起来，到期提醒你用掉。</p>
+<h2 id="为什么做这个">为什么做这个</h2>
+<p>先说背景，我自己就是那个月底对账、发现账单里躺着几笔「根本没在用、却一直在扣」的续费的人。收藏夹里还压着一堆领了、存了、最后过期作废的券码。</p>
+
+<p>琢磨下来，问题不是「不知道花了多少」，而是三件事：</p>
+
+<ul>
+<li>
+<strong>记不住</strong>：到底订了几个、每月扣多少，说不清；</li>
+<li>
+<strong>易遗忘</strong>：年卡到期、试用转正、优惠期结束，基本想不起来，等想起已经过了取消窗口；</li>
+<li>
+<strong>算不清</strong>：会员买了没用几次，值不值全靠感觉。</li>
+</ul>
+
+<p>记账类 App 大多停在「记了多少」，回答不了「这钱到底值不值」；而会过期的权益，几乎没人管。所以我想做个把这两本账合起来的东西——订阅是「持续在花的钱」，权益是「已经到手、不用就浪费的价值」。</p>
+<h2 id="现在做到哪了">现在做到哪了</h2><h3 id="① 录入，尽量 10 秒搞定">① 录入，尽量 10 秒搞定</h3>
+<p>录入是最烦的一步。点中间「+」，可以走三条路：</p>
+
+<ul>
+<li>
+<strong>语音</strong>：说「腾讯视频年卡 253 元，下个月到期」，AI 识别出平台、套餐、金额、周期、到期日；</li>
+<li>
+<strong>截图</strong>：传订单页 / 会员页截图，视觉模型直接读会员明细（专门做了「会员明细优先、营销文案排除」，免得把优惠券广告读成你的套餐）；</li>
+<li>
+<strong>文本</strong>：粘一段订单文字，或者手动填。</li>
+</ul>
+
+<p>三条路走的是同一套确认流程：<strong>识别结果不直接落库</strong>，一律弹结果抽屉让人核对——AI 只负责提取，拍板的是人。</p>
+
+<p><img src="https://workbuddy-space-static.codebuddy.work/image/dnLPAdxSZJw5zYjjbZv9x7.png" title="" alt="AI 智能录入 · 三条通道 + 人工确认"></p>
+<h3 id="② 到期提醒：不用再为一次遗忘付一整年">② 到期提醒：不用再为一次遗忘付一整年</h3>
+<p>走微信订阅消息，到期前 3 / 7 / 1 天可选，时间可自定。订阅提醒你「该不该续」，权益提醒你「别忘了用掉券」。同一天不会重复打扰，个别发送失败不影响其他提醒。</p>
+<h3 id="③ 回本计算器：算清这笔钱值不值">③ 回本计算器：算清这笔钱值不值</h3>
+<p>把实际使用频次折算成已使用价值，和实付金额相减，直接给结论：「省了约 X 元」或「亏了约 X 元」。</p>
+
+<ul>
+<li>只为「真的订过的平台」出题，没订过的不展示；</li>
+<li>进计算页时由 LLM 按订阅状态（平台 / 档位 / 价格 / 是否自动续费）从题库里挑 3–4 道最相关的问，不逼你答完；</li>
+<li>没问到的问题自动补合理取值，避免因为少答几题结论就系统性偏低；</li>
+<li>结论沉淀成记录，可以反复看、随时改。</li>
+</ul>
+
+<p><img src="https://workbuddy-space-static.codebuddy.work/image/iGsM7d78xBv5RSJprEp2Ga.png" title="" alt="回本计算器 · AI 选题与「省了 / 亏了」结论"></p>
+<h3 id="④ 订阅管理：一个页面管住所有续费">④ 订阅管理：一个页面管住所有续费</h3>
+<p>订阅卡有平台、档位、实付金额、到期日、续费状态；支持状态分段、按到期日 / 金额 / 名称排序、关键词搜索、左滑编辑删除，另有日历视图看扣费节奏。统计口径就是「实际支付」——每笔实付直接加总，不换算不估算。</p>
+
+<p><img src="https://workbuddy-space-static.codebuddy.work/image/DfXRIPmeqYD1nMdorFMkyH.png" title="" alt="订阅列表 · 状态分段与左滑操作"></p>
+<h3 id="⑤ 权益库：把会过期的券、码、额度也管起来">⑤ 权益库：把会过期的券、码、额度也管起来</h3>
+<p>优惠券、折扣、礼品卡与兑换码、AI 免费额度、云资源试用、会员专属服务……按「省钱 · 免费 · 特权」三簇十类收进来。每项记来源、估值、获得时间、到期时间和剩余额度，状态自动流转「有效 / 即将过期 / 已过期 / 已用完 / 已归档」，默认按到期排序并高亮即将过期的，到期前 7 / 3 / 1 天提醒。</p>
+
+<p>兑换码、账号、API Key 这类凭据，前端脱敏、云端加密存。</p>
+
+<p><img src="https://workbuddy-space-static.codebuddy.work/image/UeZj845feGZMEYzYdcpGsz.png" title="" alt="权益库 · 券 / 码 / 额度收纳与到期跟踪"></p>
+
+<p><img src="https://workbuddy-space-static.codebuddy.work/image/38hvz1bPBFC6B2Vl9nLker.png" title="" alt="权益详情 · 权益清单、剩余额度与脱敏凭据"></p>
+<h2 id="想听什么">想听什么</h2>
+<ol>
+<li>「AI 识别 + 人工确认」这个录入方式，你们觉得哪一步最烦？</li>
+<li>有哪里是我明显想岔了的，直接说，不用客气。</li>
+</ol>
+
+<p>小程序是微信小程序，需要的可以留言或者访问产品落地页（送福利）。</p>
+        <div id="open-by-app" style="display:none">
+</div>
+<script>
+    postId = location.href.substring(location.href.indexOf("/topics/") + "/topics/".length)
+    var config = {
+        /*scheme:必须*/
+        scheme_IOS: 'w2solo://topics?id=' + postId,
+        scheme_Adr: 'gdrs://test.com/index',
+        download_url: 'https://apps.apple.com/cn/app/w2solo/id1530936008',
+        timeout: 3000
+    };
+
+    var browser={
+        versions:function(){
+            var u = navigator.userAgent, app = navigator.appVersion;
+            return {//移动终端浏览器版本信息
+                trident: u.indexOf('Trident') > -1, //IE内核
+                presto: u.indexOf('Presto') > -1, //opera内核
+                webKit: u.indexOf('AppleWebKit') > -1, //苹果、谷歌内核
+                gecko: u.indexOf('Gecko') > -1 && u.indexOf('KHTML') == -1, //火狐内核
+                mobile: !!u.match(/AppleWebKit.*Mobile.*/)||!!u.match(/AppleWebKit/), //是否为移动终端
+                ios: !!u.match(/\(i[^;]+;( U;)? CPU.+Mac OS X/), //ios终端
+                android: u.indexOf('Android') > -1 || u.indexOf('Linux') > -1, //android终端或者uc浏览器
+                iPhone: u.indexOf('iPhone') > -1 || u.indexOf('Mac') > -1, //是否为iPhone或者QQ HD浏览器
+                iPad: u.indexOf('iPad') > -1, //是否iPad
+                webApp: u.indexOf('Safari') == -1 //是否web应该程序，没有头部与底部
+            };
+        }(),
+        language:(navigator.browserLanguage || navigator.language).toLowerCase()
+    }
+
+    var is_ios = browser.versions.ios || browser.versions.iPad || browser.versions.iPhone
+    console.log(" ios终端: "+is_ios + "<br>");
+
+    function openclient() {
+        var startTime = Date.now();
+
+        var ifr = document.createElement('iframe');
+        ifr.src = is_ios ? config.scheme_IOS : config.scheme_Adr;
+        ifr.style.display = 'none';
+        document.body.appendChild(ifr);
+
+        var t = setTimeout(function () {
+            var endTime = Date.now();
+
+            if (!startTime || endTime - startTime < config.timeout + 200) {
+                window.location = config.download_url;
+            } else {
+
+            }
+        }, config.timeout);
+    }
+
+    if (is_ios) {
+        const appBar = $("#open-by-app")
+        appBar.html("<button id='openAppBtn' class='btn btn-success' style='width: 100%;' _target='blank' role='button'>打开APP阅读此文章</a>")
+        $("#openAppBtn").click(function(){
+            openclient()
+        })
+    }
+</script>
+      </div>
+      <div class="card-footer clearfix">
+        <div class="opts">
+    <a title="取消赞" data-count="0" data-state="deactive" data-type="Topic" data-id="8582" class="likeable deactive" href="#"><i class='icon fa fa-heart'></i> <span></span></a>
+    
+    
+
+  <div class="pull-right">
+    <div class="dropdown">
+      <a href="#" data-toggle="dropdown">
+        <i class='icon fa fa-ellipsis-v'></i>
+      </a>
+      <div class="dropdown-menu dropdown-menu-right">
+</div>
+    </div>
+  </div>
+</div>
+
+      </div>
+    </div>
+    
+      <div class="no-result">
+        暂无回复。
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <div id="reply" class="form box">
+            <div style="padding:20px;" data-turbolinks-action="replace">
+              需要 <a href="/account/sign_in" class="btn btn-primary">登录</a> 后方可回复, 如果你还没有账号请 <a href="/account/sign_up">注册新账号</a>
+            </div>
+          </div>
+        </div>
+      </div>
+  </div>
+    <div class="sidebar hidden-mobile col-lg-3">
+      <div id="topic-sidebar" data-spy="affix" data-offset-bottom="65">
+  <div class="card">
+    <div class="card-body">
+      <div class="user-profile-card">
+  <div class="media">
+    <div class="avatar-box">
+      <a title="chlinlearn (chlinlearn)" href="/chlinlearn"><img class="media-object avatar-48" src="https://img.way2solo.com/user/avatar/6558/d31cbe.jpg?imageView2/3/w/96/h/96/q/100" /></a>
+    </div>
+    <div class="media-meta">
+      <a class="name-box" href="/chlinlearn">
+        <div class="fullname">
+          chlinlearn
+        </div>
+        <div class="login">
+          @chlinlearn
+        </div>
+</a>    </div>
+  </div>
+  <hr />
+  <div class="item social">
+  </div>
+    <hr />
+    <div class="item buttons flex aic">
+      
+    </div>
+</div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-body">
+      <div class="buttons">
+        <div class="group likes opts">
+          <a title="取消赞" data-count="0" data-state="deactive" data-type="Topic" data-id="8582" class="likeable deactive" href="#"><i class='icon fa fa-heart'></i> <span></span></a>
+        </div>
+        <div class="group">
+          <div class="opts">
+            
+            
+          </div>
+        </div>
+      </div>
+      <hr />
+      <div class="group">
+        <div class='social-share-button' data-title='订阅精灵' data-img=''
+data-url='' data-desc='' data-via=''>
+<a rel="nofollow " data-site="twitter" class="ssb-icon ssb-twitter" onclick="return SocialShareButton.share(this);" title="分享到 Twitter" href="#"></a>
+<a rel="nofollow " data-site="weibo" class="ssb-icon ssb-weibo" onclick="return SocialShareButton.share(this);" title="分享到 新浪微博" href="#"></a>
+<a rel="nofollow " data-site="facebook" class="ssb-icon ssb-facebook" onclick="return SocialShareButton.share(this);" title="分享到 Facebook" href="#"></a>
+<a rel="nofollow " data-site="wechat" class="ssb-icon ssb-wechat" onclick="return SocialShareButton.share(this);" title="分享到 微信" data-wechat-footer="打开微信，点击底部的 “发现”，&lt;br/&gt; 使用 “扫一扫” 即可将网页分享至朋友圈。" href="#"></a>
+</div>
+      </div>
+      <hr />
+      <div class="reply-buttons">
+        <div class="total">
+          共收到 <b>0</b> 条回复
+        </div>
+        
+      </div>
+    </div>
+  </div>
+  <div class="notify-updated">
+    <a class="update" href="#"><i class="fa fa-bell-o"></i> 收到新回复，点击立即加载</a>
+  </div>
+</div>
+
+    </div>
+</div>
+
+        </div>
+      </div>
+    </div>
+    <footer class="footer" id="footer" data-turbolinks-permanent>
+      <div class="container">
+        <div class="row">
+  <div class="col-sm-9">
+    <div class="media">
+      <div class="media-left">
+        <img class="media-object" src="https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png" style="width: 64px;">
+      </div>
+      <div class="media-body">
+        <div class="links">
+          <a href="/topics/1">社群规则</a> / <a href="/topics/40">加入社群</a> / <a href="/users">活跃会员</a> / <a href="/topics/2">产品列表</a>  / <a href="/sites">友链</a> / <a href="/topics/feed">RSS</a> / <a href="https://documenter.getpostman.com/view/1837823/TVK5dMZ1" target='_blank'>API</a>
+        </div>
+        <div class="copyright" style="font-size:14px; color:#9CA4A9;margin-top:0px;margin-bottom:5px">
+          「w2solo.com」独立开发者社区，始于2018.10，由众多独立开发者维护，致力于搭建和维护好国内独立开发者圈子和氛围。<br>
+          本站由<a href="https://homeland.ruby-china.org">Homeland</a> 构建，服务器由<a href="https://www.ucloud.cn/site/active/kuaijiesale.html?ytag=w2solo_%E8%B5%9E%E5%8A%A9">UCloud</a>倾情赞助
+        </div>
+        <div class="links" style="margin-top:0px" data-no-turbolink="">
+          <a href="?locale=zh-CN" rel="nofollow">简体中文</a> / <a href="?locale=zh-TW" rel="nofollow">正體中文</a> / <a href="?locale=en" rel="nofollow">English</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-3 friends">
+<a href="https://www.ucloud.cn/site/active/kuaijiesale.html?ytag=w2solo_%E8%B5%9E%E5%8A%A9" target="_blank" rel="twipsy" style="display:inline-block;margin-right:5px;" data-original-title="2020、2021、2022、2024、2025年服务器赞助商UCloud"><img src="https://img.way2solo.com/photo/cmlanche/0681f3e8-d621-4161-a4f6-9d1434d9498c.png?imageView2/2/w/1920/q/100" style="height:48px; margin-top: 4px;"></a>
+<a href="https://www.powerby.com.cn/?utm_source=w2solo" target="_blank" rel="twipsy" style="display:inline-block;margin-right:5px;" data-original-title="2023年服务器赞助商赋技之力"><img src="https://img.way2solo.com/photo/cmlanche/8969d921-64d4-4aae-854b-cb9bc80bbc51.png?imageView2/2/w/1920/q/100" style="height:48px"></a>
+  </div>
+</div>
+      </div>
+    </footer>
+  <script type="text/javascript" data-turbolinks-eval="false">
+    App.root_url = "https://www.w2solo.com/";
+    App.asset_url = "https://img.way2solo.com";
+    App.twemoji_url = "https://twemoji.ruby-china.com/2";
+    App.locale = "zh-CN";
+  </script>
+    <script type="text/javascript">
+    Topics.topic_id = 8582;
+    $(document).ready(function(){
+
+      $.post("/topics/8582/read");
+    })
+  </script>
+
+  <script>
+    ga('create', '', 'auto');
+    ga('require', 'displayfeatures');
+    ga('send', 'pageview');
+  </script>
+  <div class="zoom-overlay"></div>
+</body>
+</html>

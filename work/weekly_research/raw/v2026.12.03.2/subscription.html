@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-site-theme="auto">
+<head>
+    <meta name="Content-Type" content="text/html;charset=utf-8">
+    <meta name="Referrer" content="unsafe-url">
+    <meta content="True" name="HandheldFriendly">
+    
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="detectify-verification" content="d0264f228155c7a1f72c3d91c17ce8fb" />
+<meta name="p:domain_verify" content="b87e3b55b409494aab88c1610b05a5f0"/>
+<meta name="alexaVerifyID" content="OFc8dmwZo7ttU4UCnDh1rKDtLlY" />
+<meta name="baidu-site-verification" content="D00WizvYyr" />
+<meta name="msvalidate.01" content="D9B08FEA08E3DA402BF07ABAB61D77DE" />
+<meta property="wb:webmaster" content="f2f4cb229bda06a4" />
+<meta name="google-site-verification" content="LM_cJR94XJIqcYJeOCscGVMWdaRUvmyz6cVOqkFplaU" />
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5060390720525238"
+     crossorigin="anonymous"></script>
+<script defer data-site="388d5c063206" src="https://stats.v2core.com/js/s.js"></script>
+    
+    <title>上架了一个小程序来管理订阅，打磨了很多细节 - V2EX</title>
+    <link rel="dns-prefetch" href="https://static.v2ex.com/" />
+<link rel="dns-prefetch" href="https://cdn.v2ex.com/" />
+<link rel="dns-prefetch" href="https://i.v2ex.co/" />
+<link rel="dns-prefetch" href="https://www.google-analytics.com/" />    
+    <style>
+        body {
+            min-width: 820px;
+            font-family: "Helvetica Neue", "Luxi Sans", "Segoe UI", "Hiragino Sans GB", "Microsoft Yahei", sans-serif, "Apple Logo";
+        }
+    </style>
+    <link rel="stylesheet" type="text/css" media="screen" href="/assets/129c1f8e1b06fbb34b19c93d63f13ea9a5dfb7d5-combo.css?t=1796299800">
+    
+
+
+
+
+
+<link rel="preload" as="style" href="/assets/f9850128dd1d7f883428653d64416cf3e377e219-night.css?t=1796299800">
+<link rel="preload" as="style" href="/static/css/vendor/tomorrow-night.css?v=b0e517e91324470337a008bd08305fec">
+<link rel="preload" as="style" href="/static/css/vendor/tomorrow.css?v=3c006808236080a5d98ba4e64b8f323f">
+
+<script>
+    function siteThemeMedia(theme) {
+        return {
+            light: {light: 'all', dark: 'not all'},
+            dark: {light: 'not all', dark: 'screen'},
+            auto: {light: '(prefers-color-scheme: light)', dark: 'screen and (prefers-color-scheme: dark)'},
+        }[theme];
+    }
+    function setSiteThemeMedia(theme) {
+        const media = siteThemeMedia(theme);
+        document.documentElement.dataset.siteTheme = theme;
+        document.querySelectorAll('[data-theme-scheme]').forEach(function(element) {
+            element.setAttribute('media', media[element.dataset.themeScheme]);
+        });
+        return window.matchMedia(media.dark).matches;
+    }
+    function storedSiteTheme() {
+        let theme = null;
+        try {
+            theme = localStorage.getItem('siteTheme');
+        } catch (error) {
+            // Storage is blocked: auto.
+        }
+        
+        return ['light', 'dark', 'auto'].includes(theme) ? theme : 'auto';
+    }
+    function storeSiteTheme(theme) {
+        try {
+            localStorage.setItem('siteTheme', theme);
+        } catch (error) {
+            // Storage is blocked: the choice lasts for this page.
+        }
+    }
+    document.documentElement.dataset.siteTheme = storedSiteTheme();
+    
+    document.write("\u003cmeta name=\"theme-color\" content=\"#ffffff\" media=\"$light\" data-theme-scheme=\"light\"\u003e\n\u003cmeta name=\"theme-color\" content=\"#18222d\" media=\"$dark\" data-theme-scheme=\"dark\"\u003e\n\u003clink rel=\"stylesheet\" type=\"text/css\" media=\"$dark\" href=\"/assets/f9850128dd1d7f883428653d64416cf3e377e219-night.css?t=1796299800\" data-theme-scheme=\"dark\"\u003e\n\u003clink rel=\"stylesheet\" type=\"text/css\" media=\"$dark\" href=\"/static/css/vendor/tomorrow-night.css?v=b0e517e91324470337a008bd08305fec\" data-theme-scheme=\"dark\"\u003e\n\u003clink rel=\"stylesheet\" type=\"text/css\" media=\"$light\" href=\"/static/css/vendor/tomorrow.css?v=3c006808236080a5d98ba4e64b8f323f\" data-theme-scheme=\"light\"\u003e"
+        .replace(/\$light/g, siteThemeMedia(document.documentElement.dataset.siteTheme).light)
+        .replace(/\$dark/g, siteThemeMedia(document.documentElement.dataset.siteTheme).dark));
+    const SITE_NIGHT = window.matchMedia(siteThemeMedia(document.documentElement.dataset.siteTheme).dark).matches ? 1 : 0;
+    
+</script>
+
+<noscript><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" data-theme-scheme="light">
+<meta name="theme-color" content="#18222d" media="screen and (prefers-color-scheme: dark)" data-theme-scheme="dark">
+<link rel="stylesheet" type="text/css" media="screen and (prefers-color-scheme: dark)" href="/assets/f9850128dd1d7f883428653d64416cf3e377e219-night.css?t=1796299800" data-theme-scheme="dark">
+<link rel="stylesheet" type="text/css" media="screen and (prefers-color-scheme: dark)" href="/static/css/vendor/tomorrow-night.css?v=b0e517e91324470337a008bd08305fec" data-theme-scheme="dark">
+<link rel="stylesheet" type="text/css" media="(prefers-color-scheme: light)" href="/static/css/vendor/tomorrow.css?v=3c006808236080a5d98ba4e64b8f323f" data-theme-scheme="light"></noscript>
+
+    <link rel="icon" sizes="192x192" href="/static/icon-192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/static/apple-touch-icon-180.png?v=91e795b8b5d9e2cbf2d886c3d4b7d63c">
+    
+    <link rel="shortcut icon" href="/static/favicon.ico" type="image/png">
+    
+    
+    <link rel="manifest" href="/manifest.webmanifest">
+    <script>
+        const LANG = 'enus';
+        const FEATURES = ['search', 'favorite-nodes-sort'];
+        const SOLANA_WEB3_URL = '/assets/f6493ddb7835bc10ae580acdd2e161e012a316e4-solana-web3.js?t=1796299800';
+    </script>
+    <script src="/assets/30830034ffb0c7123367b1f2bba819f4280f9af7-combo.js?t=1796299800" defer></script>
+    <meta name="description" content="分享创造 - @Xheldon - 一开始个人自用的，UI 很粗糙，但胜在满足自己需求。最近收到这个帖子的启发： https://www.v2ex.com/t/1199819  所以决定打磨好 UI 发布出来了。开发自己的订阅工">
+    
+    
+    <link rel="canonical" href="https://www.v2ex.com/t/1202739">
+    
+    
+
+
+<meta property="og:locale" content="zh_CN" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="上架了一个小程序来管理订阅，打磨了很多细节 - V2EX" />
+<meta property="og:description" content="分享创造 - @Xheldon - 一开始个人自用的，UI 很粗糙，但胜在满足自己需求。最近收到这个帖子的启发： https://www.v2ex.com/t/1199819  所以决定打磨好 UI 发布出来了。开发自己的订阅工" />
+<meta property="og:url" content="https://www.v2ex.com/t/1202739" />
+<meta property="og:site_name" content="V2EX" />
+
+<meta property="article:tag" content="create" />
+<meta property="article:section" content="分享创造" />
+<meta property="article:published_time" content="2026-04-01T03:05:53Z" />
+
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:description" content="分享创造 - @Xheldon - 一开始个人自用的，UI 很粗糙，但胜在满足自己需求。最近收到这个帖子的启发： https://www.v2ex.com/t/1199819  所以决定打磨好 UI 发布出来了。开发自己的订阅工" />
+<meta name="twitter:title" content="上架了一个小程序来管理订阅，打磨了很多细节 - V2EX" />
+<meta name="twitter:image" content="https://cdn.v2ex.com/avatar/9d56/9ce5/164398_large.png?m=1767594364" />
+<meta name="twitter:site" content="@V2EX" />
+<meta name="twitter:creator" content="@V2EX" />
+
+<script type="application/ld+json">{"comment": [{"text": "有一个问题，你自己用吗？深度使用的那种。", "datePublished": "2026-04-01T06:08:47Z", "@type": "Comment", "author": {"url": "https://www.v2ex.com/member/Gilfoyle26", "@type": "Person", "name": "Gilfoyle26"}}, {"text": "看过有很多竞品 app ，很多都是买断制或订阅制，数据要么存本地，要么存在手机商的云空间，但都存在一个问题，手机间数据不互通，像我这种多手机用户，苹果、安卓、华为鸿蒙都有，这个小程序真是能无缝在所有设备上切换，很不错！", "datePublished": "2026-04-01T06:20:43Z", "@type": "Comment", "author": {"url": "https://www.v2ex.com/member/hzm158", "@type": "Person", "name": "hzm158"}}, {"text": "@Gilfoyle26 当然，截图就是我自己的服务。为啥这么问？是有啥反人类的体验吗，说出来，建议采纳的话我送你 Pro 试试\n不过目前没接广告（用户量不够），Pro 和免费用户之间除了广告没有任何区别，纯支持～～～", "datePublished": "2026-04-01T08:31:01Z", "@type": "Comment", "author": {"url": "https://www.v2ex.com/member/Xheldon", "@type": "Person", "name": "Xheldon"}}, {"text": "如果将来不用了，那个数据能够导出吗？\n为了方便我可能还要备注一些账号或者管理信息，小程序这种不是很信任，毕竟有些国外的订阅服务是很敏感的。", "datePublished": "2026-04-01T09:27:02Z", "@type": "Comment", "author": {"url": "https://www.v2ex.com/member/aero99", "@type": "Person", "name": "aero99"}}, {"text": "@aero99 导出确实是个麻烦事，因为小程序不能直接保存文件到本地，我准备加个发送数据到邮箱的功能。\n另外你说的账号和管理信息这些，订阅管理这个场景应该不太合适，账号应该放到 1Password 里面才对...", "datePublished": "2026-04-01T10:36:52Z", "@type": "Comment", "author": {"url": "https://www.v2ex.com/member/Xheldon", "@type": "Person", "name": "Xheldon"}}, {"text": "小程序原生还是 uni", "datePublished": "2026-04-01T10:43:55Z", "@type": "Comment", "author": {"url": "https://www.v2ex.com/member/boneyao", "@type": "Person", "name": "boneyao"}}, {"text": "@boneyao 小程序远程，感觉很好用啊，跟写 Vue 差不多", "interactionStatistic": {"userInteractionCount": 1, "@type": "InteractionCounter", "interactionType": "https://schema.org/LikeAction"}, "datePublished": "2026-04-01T12:01:54Z", "@type": "Comment", "author": {"url": "https://www.v2ex.com/member/Xheldon", "@type": "Person", "name": "Xheldon"}}, {"text": "上一个免费的小程序是有数鸟，后来就🈚️了", "datePublished": "2026-04-03T08:31:22Z", "@type": "Comment", "author": {"url": "https://www.v2ex.com/member/nativeBoy", "@type": "Person", "name": "nativeBoy"}}, {"text": "@nativeBoy 是的，所以这个小程序不免费，正文说了，年费一年 10 块，只要 20 个人付费就够基础服务器成本了，期待使用反馈～ 目前我已经给反馈人员都送了 1 年的 Pro\n目前因为不够 500 人使用所以无法开通广告功能，所以现在功能上付费跟未付费是完全一样的。但是付费可以让我持续运营这个小程序，后面会增加一些诸如导出订单、反馈历史查询、到期前微信提醒（可能走企业微信接口）的能力～", "datePublished": "2026-04-03T08:48:06Z", "@type": "Comment", "author": {"url": "https://www.v2ex.com/member/Xheldon", "@type": "Person", "name": "Xheldon"}}, {"text": "@aero99 添加了导出能力，输入邮箱可以将你的订阅信息导出，在设置界面。如果没看到的话杀掉微信重新进就可以了哈。\n@Gilfoyle26 哈哈是的，我稍后会发在少数派说一下开发的过程和历程，和一些交互细节，感兴趣的可以去看看，刚投稿还没给我过。\n另外根据用户反馈更新了一些功能，更好用了哈", "datePublished": "2026-04-06T05:59:37Z", "@type": "Comment", "author": {"url": "https://www.v2ex.com/member/Xheldon", "@type": "Person", "name": "Xheldon"}}, {"text": "@Xheldon 导出的是 xlsx excel 格式还是其他的", "datePublished": "2026-04-07T04:45:32Z", "@type": "Comment", "author": {"url": "https://www.v2ex.com/member/aero99", "@type": "Person", "name": "aero99"}}, {"text": "@aero99 JSON 格式的，发到邮箱，已经上了，可以试试", "datePublished": "2026-04-07T06:45:43Z", "@type": "Comment", "author": {"url": "https://www.v2ex.com/member/Xheldon", "@type": "Person", "name": "Xheldon"}}], "interactionStatistic": [{"userInteractionCount": 3329, "@type": "InteractionCounter", "interactionType": "https://schema.org/ViewAction"}, {"userInteractionCount": 1, "@type": "InteractionCounter", "interactionType": "https://schema.org/LikeAction"}, {"userInteractionCount": 12, "@type": "InteractionCounter", "interactionType": "https://schema.org/ReplyAction"}], "text": "一开始个人自用的，UI 很粗糙，但胜在满足自己需求。最近收到这个帖子的启发：\nhttps://www.v2ex.com/t/1199819\n所以决定打磨好 UI 发布出来了。\n开发自己的订阅工具一开始是为了解决目前市面上以有订阅软件不支持前 X 个月优惠的设置，比如我订阅了 Google One （为了用 Gemini ），前三个月是 950 日元（约 6.7 刀（，然后从第四个月开始才 2900 日元（合 20 刀）这种的。\n以及一些订阅软件的交互很差，或者需要输入的内容太多。我自己做的这款，打磨了一些细节，比如：\n内置了将近 200 个服务的 icon 和对应的月订阅费用价格和分类，进入直接带上不用手动输入了（当然支持调整）。\n设置好周期（每周/每月/每季/半年/年扣费），此时你点 结束日期 会自动按照开始时间偏移对应的时间，不用调整太多。比如你设置了每月扣费周期，然后开始时间是 2026-01-01 ，此时你点一下结束日期（假设你只订阅 1 个月），那么结束日期初始化显示为 2026-02-01 。而如果你在编辑订阅，点一下结束日期，会自动初始化为今天的日期---因为我理解你想编辑一个订阅的结束日期，就表示你想在今天结束订阅（最好别删订阅，删了的话就无法出现在统计数据中了）。\n可以单独显示已过期，也可以一起显示。\n可以按照添加顺序排列订阅，也可以按照即将到期的日期排列，方便查看哪个订阅即将到期。\n统计信息、平替推荐等锦上添花的东西，35 种货币可用。\n每日汇率更新（汇率信息显示在设置界面的下方）。\n支持 3000 多个品牌 icon 的搜索。\n技术细节可以随便问，交流一下，我也是看了上面的帖子才知道有 simpleicons 这种东西可用的，不过有些国产的订阅服务的 icon ，我是手动（大概有 60 多个！！！）从 app store/google play 商店下载然后处理的。\n所以你会发现有些图片是模糊的，因为是 png ，有些图片是清晰的，因为是 simpleicons 的 svg 。。。\n另外图片处理的工作流（从 app store 下载下来是 200 x 200 的 webp ，需要先转成 png 再压缩，再转成 48 x 48 的格式大小），推荐我的另一个应用哈哈哈哈哈哈：xPic （目前付费没做好，手动发码～～～）\nhttps://xpic.xheldon.com\n美中不足的：通知功能。 目前看了小程序的通知能力，感觉没什么好办法，每次请求用户发送消息权限也很打扰用户，不知道有啥好方法不。\n另外省流： 年费 10 元，买断 49.9 。因为有一定的服务器成本（数据云同步），所以只要有 20 个人付费就可以保证服务一直运行下去，免费用户会在 Launch 30 次后增加开屏广告（需要用户数，目前还没达到哈哈哈哈）（我保证如果运营不下去会增加订阅导出接口和退款，就算是我的一个失败的尝试 ^_^)。\n下面是截图：", "image": ["https://i.v2ex.co/6u7vlvFQ.jpeg", "https://i.v2ex.co/3NTS4XWe.jpeg", "https://i.v2ex.co/32fA860J.jpeg", "https://i.v2ex.co/T989oE9d.jpeg", "https://i.v2ex.co/eR31Q1E2.jpeg", "https://i.v2ex.co/764jdzpU.jpeg"], "datePublished": "2026-04-01T03:05:53Z", "commentCount": 12, "mainEntityOfPage": "https://www.v2ex.com/t/1202739", "author": {"url": "https://www.v2ex.com/member/Xheldon", "@type": "Person", "name": "Xheldon"}, "headline": "上架了一个小程序来管理订阅，打磨了很多细节", "@type": "DiscussionForumPosting", "url": "https://www.v2ex.com/t/1202739", "isPartOf": {"url": "https://www.v2ex.com/go/create", "@type": "WebPage", "name": "分享创造"}, "@context": "https://schema.org", "dateModified": "2026-04-01T03:06:08Z"}</script>
+
+
+<script type="application/ld+json">{"@context": "https://schema.org", "itemListElement": [{"position": 1, "@type": "ListItem", "item": "https://www.v2ex.com/go/create", "name": "分享创造"}, {"position": 2, "@type": "ListItem", "item": "https://www.v2ex.com/t/1202739", "name": "上架了一个小程序来管理订阅，打磨了很多细节"}], "@type": "BreadcrumbList"}</script>
+
+<link rel="top" title="Back to Top" href="#">
+
+
+<link rel="amphtml" href="https://www.v2ex.com/amp/t/1202739" />
+<script>
+const topicId = 1202739;
+var once = "46029";
+
+document.addEventListener("DOMContentLoaded", () => {
+    // Whatever the topic's syntax: its replies can be Markdown.
+    highlightCode();
+    // On its own, so a failure here leaves the rest of the page working.
+    try {
+        setupReplyThreads(document.getElementById('topic-replies'));
+    } catch (error) {
+        console.error('Unable to set up reply threads', error);
+    }
+    protectTraffic();
+    expandHubPostCards(document.getElementById('Main'));
+    expandXPosts(document.getElementById('Main'));
+
+    if (typeof reloadTopicTips !== 'undefined') {
+        window.reloadTopicTips = reloadTopicTips;
+    }
+
+    const observer = new IntersectionObserver(
+        ([e]) => e.target.toggleAttribute('stuck', e.intersectionRatio < 1),
+        {threshold: [1]}
+    );
+
+    // A signed-out page, or one its viewer cannot reply on, has no reply box.
+    const replyBox = document.getElementById('reply-box');
+    if (replyBox) {
+        observer.observe(replyBox);
+    }
+
+    $('#Main').on('click', '.no, .ago', function () {
+        location.hash = $(this).parents('.cell').prop('id');
+    });
+
+    
+
+    // refresh once
+    document.addEventListener('visibilitychange', e => {
+        if (document.visibilityState === 'visible') {
+            fetchOnce().then(once => {
+                $('#once').val(once);
+            });
+        }
+    });
+
+    if (location.search.indexOf('p=') > -1) {
+    const p = Number(location.search.split('p=')[1].split('&')[0]);
+    if (p) {
+        const key = 'tp1202739';
+        if (lscache.set(key, p, 60 * 24 * 30)) { // 30 days
+            console.log(`Saved topic page number to ${key}: ` + p);
+        }
+    }
+}
+
+    
+});
+</script>
+<script type="text/javascript">
+function format(tpl) {
+    var index = 1, items = arguments;
+    return (tpl || '').replace(/{(\w*)}/g, function(match, p1) {
+        return items[index++] || p1 || match;
+    });
+}
+function loadCSS(url, callback) {
+    return $('<link type="text/css" rel="stylesheet"/>')
+        .attr({ href: url })
+        .on('load', callback)
+        .appendTo(document.head);
+}
+function lazyGist(element) {
+    var $btn = $(element);
+    var $self = $(element).parent();
+    var $link = $self.find('a');
+    $btn.prop('disabled', 'disabled').text('Loading...');
+    $.getJSON(format('{}.json?callback=?', $link.prop('href').replace($link.prop('hash'), '')))
+        .done(function(data) {
+            loadCSS(data.stylesheet, function() {
+                $self.replaceWith(data.div);
+                $('.gist .gist-file .gist-meta a').filter(function() { return this.href === $link.prop('href'); }).parents('.gist-file').siblings().remove();
+            });
+        })
+        .fail(function() { $self.replaceWith($('<a>').attr('href', url).text(url)); });
+}
+</script>
+
+
+    
+</head>
+<body>
+    
+    
+    <div id="Top">
+        <div class="content">
+            <div class="site-nav">
+                <a href="/" name="top" title="way to explore"><div id="Logo"></div></a>
+                <div id="search-container">
+                    <input id="search" type="text" maxlength="128" autocomplete="off" tabindex="1">
+                    <div id="search-result" class="box"></div>
+                </div>
+                <div class="tools" style="font-size: 13px;">
+                
+                    <a href="/" class="top">Home</a>
+                    <a href="https://edge.v2ex.com/signup" class="top">Sign Up</a>
+                    <a href="https://edge.v2ex.com/signin" class="top">Sign In</a>
+                
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div id="Wrapper">
+    <script>if (SITE_NIGHT) document.getElementById('Wrapper').classList.add('Night');</script>
+        <div class="content">
+            
+            <div id="Leftbar"></div>
+            <div id="Rightbar">
+                <div class="sep20"></div>
+                
+
+
+
+
+
+<div class="box" id="pro-campaign-container">
+    <!-- Campaign content will be loaded here -->
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    function escapeHtml(text) {
+        if (text === null || text === undefined) return '';
+        return String(text)
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+    }
+
+    function safeHttpsUrl(url) {
+        if (url === null || url === undefined) return '';
+        var value = String(url);
+        if (!/^https:\/\//i.test(value)) return '';
+        try {
+            var parsed = new URL(value);
+            if (parsed.protocol !== 'https:') return '';
+            return parsed.href;
+        } catch (e) {
+            return '';
+        }
+    }
+
+    function safeMemberUsername(username) {
+        if (username === null || username === undefined) return '';
+        username = String(username);
+        if (!/^[A-Za-z0-9_-]+$/.test(username)) return '';
+        return username;
+    }
+
+    function bindCampaignLinks(container) {
+        var items = container.querySelectorAll('[data-pro-link]');
+        for (var i = 0; i < items.length; i++) {
+            items[i].addEventListener('click', function() {
+                var link = this.getAttribute('data-pro-link');
+                if (link) {
+                    window.open(link, '_blank', 'noopener');
+                }
+            });
+        }
+    }
+
+    function renderCampaign(campaign) {
+        let html = '';
+        let displayFormat = campaign.display_format || 'text-only';
+        let linkUrl = safeHttpsUrl(campaign.link);
+        if (!linkUrl) return '';
+
+        let title = escapeHtml(campaign.title);
+        let description = escapeHtml(campaign.description);
+        let callToAction = escapeHtml(campaign.call_to_action);
+        let link = escapeHtml(linkUrl);
+        let imgSmallUrl = safeHttpsUrl(campaign.img_small_url);
+        let imgBannerUrl = safeHttpsUrl(campaign.img_banner_url);
+        let imgBigUrl = safeHttpsUrl(campaign.img_big_url);
+        let memberUsername = safeMemberUsername(campaign.member && campaign.member.username);
+        let promotedBy = memberUsername ? `Promoted by <a href="/member/${encodeURIComponent(memberUsername)}" target="_blank" rel="noopener noreferrer">${escapeHtml(memberUsername)}</a>` : 'Promoted by V2EX member';
+
+        if (displayFormat === 'small-with-description' && !imgSmallUrl) {
+            displayFormat = 'text-only';
+        } else if (displayFormat === 'banner-only' && !imgBannerUrl) {
+            displayFormat = 'text-only';
+        } else if ((displayFormat === 'big-only' || displayFormat === 'big-with-description' || displayFormat === 'big-with-title-description-button') && !imgBigUrl) {
+            displayFormat = 'text-only';
+        }
+
+        html = `<div class="pro-unit-title">${title}</div>`;
+        switch(displayFormat) {
+            case 'text-only':
+                html += `
+                    <div class="pro-unit">
+                    <div class="pro-unit-description flex-one-row gap10">
+                        <div data-pro-link="${link}">${description}</div>
+                        <div><a href="${link}" class="pro-unit-go" target="_blank" rel="noopener noreferrer">›</a>
+                        </div>
+                    </div>
+                    </div>
+                `;
+                break;
+
+            case 'small-with-description':
+                html += `<div class="pro-unit flex-one-row">
+                    ${imgSmallUrl ? `<div class="pro-unit-small-image">
+                        <a href="${link}" target="_blank" rel="noopener noreferrer"><img src="${escapeHtml(imgSmallUrl)}" class="pro-unit-img" style="max-width: 130px; max-height: 100px;" alt="" /></a>
+                    </div>` : ''}
+                    <div data-pro-link="${link}" class="pro-unit-description">${description}</div>
+                </div>`;
+                break;
+
+            case 'banner-only':
+                html += `<div class="cell"><a href="${link}" target="_blank" rel="noopener noreferrer"><img src="${escapeHtml(imgBannerUrl)}" class="pro-unit-img" style="max-width: 250px; max-height: 60px; display: block; vertical-align: bottom;" alt="" /></a></div>`;
+                break;
+
+            case 'big-only':
+                html += `<div class="cell"><a href="${link}" target="_blank" rel="noopener noreferrer"><img src="${escapeHtml(imgBigUrl)}" class="pro-unit-img" style="max-width: 500px; max-height: 500px; width: 100%; display: block; vertical-align: bottom;" alt="" /></a></div>`;
+                break;
+
+            case 'big-with-description':
+                html += `<div class="inner" style="padding-bottom: 0px;"><a href="${link}" target="_blank" rel="noopener noreferrer"><img src="${escapeHtml(imgBigUrl)}" class="pro-unit-img" style="max-width: 500px; max-height: 500px; width: 100%; display: block; vertical-align: bottom;" alt="" /></a></div>`;
+                html += `<div class="pro-unit-description flex-one-row gap10">
+                    <div data-pro-link="${link}">${description}</div>
+                    <div><a href="${link}" class="pro-unit-go" target="_blank" rel="noopener noreferrer">›</a></div></div>`;
+                break;
+
+            case 'big-with-title-description-button':
+                html += `<div class="inner" style="padding-bottom: 0px;"><a href="${link}" target="_blank" rel="noopener noreferrer"><img src="${escapeHtml(imgBigUrl)}" class="pro-unit-img" style="max-width: 500px; max-height: 500px; width: 100%; display: block; vertical-align: bottom;" alt="" /></a></div>`;
+                html += `<div class="pro-unit-description">
+                    <div style="text-align: center" data-pro-link="${link}">${description}</div>
+                    </div>`;
+                html += `<div class="pro-unit-cta-container"><a href="${link}" target="_blank" rel="noopener noreferrer" class="pro-unit-cta">${callToAction}</a></div>`;
+                break;
+
+            default:
+                html += `
+                    <div class="pro-unit-description flex-one-row gap10">
+                        <div data-pro-link="${link}">${description}</div>
+                        <div><a href="${link}" class="pro-unit-go" target="_blank" rel="noopener noreferrer">›</a></div>
+                    </div>
+                `;
+        }
+
+        html += `<div class="pro-unit-from flex-one-row gap10">
+        <div>${promotedBy}</div>
+        <div><a href="/pro/about" target="_blank" rel="noopener noreferrer" class="fade"><i class="fa fa-question-circle fade"></i> <span style="font-size: 12px; color: var(--color-fade)">PRO</span></a></div>
+        </div>`
+
+        return html;
+    }
+
+    // Load campaign from emitter
+    var emitterUrl = '/pro/emitter';
+    var proFormat = null;
+    if (proFormat) {
+        emitterUrl += '?format=' + encodeURIComponent(proFormat);
+    }
+    var proMemberId = null;
+    if (proMemberId) {
+        emitterUrl += (proFormat ? '&' : '?') + 'member_id=' + encodeURIComponent(proMemberId);
+    }
+    var xhr = new XMLHttpRequest();
+    xhr.open('GET', emitterUrl, true);
+    xhr.setRequestHeader('Content-Type', 'application/json');
+
+    xhr.onreadystatechange = function() {
+        if (xhr.readyState === 4) {
+            if (xhr.status === 200) {
+                try {
+                    var campaign = JSON.parse(xhr.responseText);
+                    if (campaign && campaign.id) {
+                        var html = renderCampaign(campaign);
+                        var container = document.getElementById('pro-campaign-container');
+                        if (html) {
+                            container.innerHTML = html;
+                            bindCampaignLinks(container);
+                            container.style.display = '';
+                        } else {
+                            container.style.display = 'none';
+                        }
+                    } else {
+                        document.getElementById('pro-campaign-container').style.display = 'none';
+                    }
+                } catch (e) {
+                    document.getElementById('pro-campaign-container').style.display = 'none';
+                    console.log('Error parsing campaign data: ' + e.message);
+                }
+            } else {
+                document.getElementById('pro-campaign-container').style.display = 'none';
+                console.log('Error loading campaign: HTTP ' + xhr.status);
+            }
+        }
+    };
+
+    xhr.send();
+});
+</script>
+
+
+
+        
+        <div class="sep"></div>
+        <div class="box">
+            <div class="inner" id="node_sidebar">
+                <div class="sidebar_units">
+</div>
+爱意满满的作品展示区。
+<style type="text/css">
+#Wrapper {
+background-image: url("/static/img/shadow_light.png"), url("//static.v2ex.com/grids/air.png");
+background-repeat: repeat-x, repeat;
+}
+
+.box {
+border-bottom: 1px solid #cdd8ff;
+}
+</style>
+                
+            </div>
+            <div class="sidebar_compliance"><a href="/advertise" target="_blank">Advertisement</a></div>
+        </div>
+        
+    
+
+
+            </div>
+            <div id="Main">
+                <div class="sep20"></div>
+                
+<div class="box" style="border-bottom: 0px;">
+    
+    <div class="header"><div class="fr"><a href="/member/Xheldon"><img src="https://cdn.v2ex.com/avatar/9d56/9ce5/164398_large.png?m=1767594364" class="avatar" border="0" align="default" alt="Xheldon" data-uid="164398" /></a></div>
+    <div class="flex-one-row gap10">
+        <div><a href="/">V2EX</a> <span class="chevron">&nbsp;›&nbsp;</span> <a href="/go/create">分享创造</a></div>
+        
+    </div>
+    <div class="sep10"></div>
+    <h1>上架了一个小程序来管理订阅，打磨了很多细节</h1>
+    <div id="topic_1202739_votes" class="votes">
+<a href="javascript:" onclick="upVoteTopic(1202739);" class="vote"><li class="fa fa-chevron-up"></li></a> &nbsp;<a href="javascript:" onclick="downVoteTopic(1202739);" class="vote"><li class="fa fa-chevron-down"></li></a></div> &nbsp; <small class="gray"><a href="/member/Xheldon">Xheldon</a> · <span title="2026-04-01 11:05:53 +08:00">Apr 1</span> · 3329 views</small>
+    </div>
+    
+    
+    <div class="outdated">This topic created in 246 days ago, the information mentioned may be changed or developed.</div>
+    
+    
+    <div class="cell">
+        
+        <div class="topic_content"><div class="markdown_body"><p>一开始个人自用的，UI 很粗糙，但胜在满足自己需求。最近收到这个帖子的启发： <a href="https://www.v2ex.com/t/1199819" rel="nofollow">https://www.v2ex.com/t/1199819</a>  所以决定打磨好 UI 发布出来了。</p>
+<p>开发自己的订阅工具一开始是为了解决目前市面上以有订阅软件不支持前 X 个月优惠的设置，比如我订阅了 Google One （为了用 Gemini ），前三个月是 950 日元（约 6.7 刀（，然后从第四个月开始才 2900 日元（合 20 刀）这种的。</p>
+<p>以及一些订阅软件的交互很差，或者需要输入的内容太多。我自己做的这款，打磨了一些细节，比如：</p>
+<ol>
+<li>内置了将近 200 个服务的 icon 和对应的月订阅费用价格和分类，进入直接带上不用手动输入了（当然支持调整）。</li>
+<li>设置好周期（每周/每月/每季/半年/年扣费），此时你点 结束日期 会自动按照开始时间偏移对应的时间，不用调整太多。比如你设置了每月扣费周期，然后开始时间是 2026-01-01 ，此时你点一下结束日期（假设你只订阅 1 个月），那么结束日期初始化显示为 2026-02-01 。而如果你在编辑订阅，点一下结束日期，会自动初始化为今天的日期---因为我理解你想编辑一个订阅的结束日期，就表示你想在今天结束订阅（最好别删订阅，删了的话就无法出现在统计数据中了）。</li>
+<li>可以单独显示已过期，也可以一起显示。</li>
+<li>可以按照添加顺序排列订阅，也可以按照即将到期的日期排列，方便查看哪个订阅即将到期。</li>
+<li>统计信息、平替推荐等锦上添花的东西，35 种货币可用。</li>
+<li>每日汇率更新（汇率信息显示在设置界面的下方）。</li>
+<li>支持 3000 多个品牌 icon 的搜索。</li>
+</ol>
+<p>技术细节可以随便问，交流一下，我也是看了上面的帖子才知道有 simpleicons 这种东西可用的，不过有些国产的订阅服务的 icon ，我是手动（大概有 60 多个！！！）从 app store/google play 商店下载然后处理的。</p>
+<p>所以你会发现有些图片是模糊的，因为是 png ，有些图片是清晰的，因为是 simpleicons 的 svg 。。。</p>
+<p>另外图片处理的工作流（从 app store 下载下来是 200 x 200 的 webp ，需要先转成 png 再压缩，再转成 48 x 48 的格式大小），推荐我的另一个应用哈哈哈哈哈哈：xPic （目前付费没做好，手动发码～～～）  <a href="https://xpic.xheldon.com" rel="nofollow">https://xpic.xheldon.com</a></p>
+<p>美中不足的：通知功能。  目前看了小程序的通知能力，感觉没什么好办法，每次请求用户发送消息权限也很打扰用户，不知道有啥好方法不。</p>
+<p>另外省流： 年费 10 元，买断 49.9 。因为有一定的服务器成本（数据云同步），所以只要有 20 个人付费就可以保证服务一直运行下去，免费用户会在 Launch 30 次后增加开屏广告（需要用户数，目前还没达到哈哈哈哈）（我保证如果运营不下去会增加订阅导出接口和退款，就算是我的一个失败的尝试 ^_^)。</p>
+<p>下面是截图：</p>
+<p><img alt="" class="embedded_image" loading="lazy" referrerpolicy="no-referrer" rel="noreferrer" src="https://i.v2ex.co/6u7vlvFQ.jpeg"/></p>
+<p><img alt="" class="embedded_image" loading="lazy" referrerpolicy="no-referrer" rel="noreferrer" src="https://i.v2ex.co/3NTS4XWe.jpeg"/></p>
+<p><img alt="" class="embedded_image" loading="lazy" referrerpolicy="no-referrer" rel="noreferrer" src="https://i.v2ex.co/32fA860J.jpeg"/></p>
+<p><img alt="" class="embedded_image" loading="lazy" referrerpolicy="no-referrer" rel="noreferrer" src="https://i.v2ex.co/T989oE9d.jpeg"/></p>
+<p><img alt="" class="embedded_image" loading="lazy" referrerpolicy="no-referrer" rel="noreferrer" src="https://i.v2ex.co/eR31Q1E2.jpeg"/></p>
+<p><img alt="" class="embedded_image" loading="lazy" referrerpolicy="no-referrer" rel="noreferrer" src="https://i.v2ex.co/764jdzpU.jpeg"/></p>
+</div></div>
+        
+    </div>
+    
+    
+    <div class="cell">
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5060390720525238"
+    crossorigin="anonymous"></script>
+<ins class="adsbygoogle"
+    style="display:block; text-align:center;"
+    data-ad-layout="in-article"
+    data-ad-format="fluid"
+    data-ad-client="ca-pub-5060390720525238"
+    data-ad-slot="3793860149"></ins>
+<script>
+    (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+    </div>
+    
+    
+    <div class="subtle">
+        <span class="fade">Supplement 1 &nbsp;·&nbsp; <span title="2026-04-01 18:37:40 +08:00">Apr 1</span></span>
+        <div class="sep5"></div>
+        
+        <div class="topic_content">没有安卓机器，刚用户反馈安卓的添加项是单列的！马上修！！！<br /><br />保存并继续添加也有 bug ，马上修！！！</div>
+        
+    </div>
+    
+    <div class="subtle">
+        <span class="fade">Supplement 2 &nbsp;·&nbsp; <span title="2026-04-06 13:57:33 +08:00">Apr 6</span></span>
+        <div class="sep5"></div>
+        
+        <div class="topic_content">更新：<br /><br />1. 添加了用户反馈历史界面，可以直接在小程序跟开发者沟通<br />2. 添加了优惠期/试用期显示能力，现在在订阅列表可以直接查看哪些订阅处于优惠期，以及优惠价格；哪些处于试用期，以及真实扣费倒数日是哪天。<br />3. 添加导出功能，可以将你的订阅信息发送到邮箱。<br /><br />正在做的：<br /><br />1. 提醒功能。微信内系统看来无法满足需求，准备接入邮箱提醒系统了。</div>
+        
+    </div>
+    
+    <div class="subtle">
+        <span class="fade">Supplement 3 &nbsp;·&nbsp; <span title="2026-04-08 19:22:06 +08:00">Apr 8</span></span>
+        <div class="sep5"></div>
+        
+        <div class="topic_content">另外自己有一个非常常见的需求是，很多时候我们付费是趁着打折优惠的时候续费的，比如腾讯云服务器或者阿里网盘之类的。此时其实并没有满一年，续费后平台会自动将原来的时长延长一年，这就很难展示。<br /><br />我是准备考虑这个场景做个兼容，有需要的朋友可以关注一下。</div>
+        
+    </div>
+    
+    
+</div>
+
+<!-- SOL tip topic -->
+
+
+<div class="sep20"></div>
+<div id="topic-replies">
+
+
+<div class="box reply-threads reply-threads-off">
+    <div class="cell"><div class="fr" style="margin: -3px -5px 0px 0px;"><a href="/tag/小程序" class="tag"><li class="fa fa-tag"></li> 小程序</a><a href="/tag/订阅管理" class="tag"><li class="fa fa-tag"></li> 订阅管理</a><a href="/tag/用户体验" class="tag"><li class="fa fa-tag"></li> 用户体验</a></div><span class="gray">12 replies &nbsp;<strong class="snow">•</strong> &nbsp;2026-04-07 14:45:43 +08:00</span>
+    </div>
+    
+
+    <div id="r_17477448" class="cell" data-reply-id="17477448">
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td width="48" valign="top" align="center"><img src="https://cdn.v2ex.com/avatar/f259/fba5/687708_normal.png?m=1769509881" class="avatar" border="0" align="default" alt="Gilfoyle26" data-uid="687708" /></td>
+        <td width="10" valign="top"></td>
+        <td width="auto" valign="top" align="left">
+            <div class="flex-one-row">
+            <div class="flex-one-row gap10"><strong><a href="/member/Gilfoyle26" class="dark">Gilfoyle26</a></strong><div class="badges"></div><span class="ago" title="2026-04-01 14:08:47 +08:00">Apr 1</span></div>
+            <div class="flex-one-row gap10"><span class="no">1</span></div>
+            </div>
+            <div class="sep5"></div>
+            
+            <div class="reply_content">有一个问题，你自己用吗？深度使用的那种。</div>
+            
+            
+        </td>
+    </tr>
+</table>
+</div>
+    
+
+    <div id="r_17477549" class="cell" data-reply-id="17477549">
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td width="48" valign="top" align="center"><img src="https://cdn.v2ex.com/gravatar/a7bb93675ba7b876e794e3b57dd77085?s=48&d=retro" class="avatar" border="0" align="default" alt="hzm158" data-uid="289866" /></td>
+        <td width="10" valign="top"></td>
+        <td width="auto" valign="top" align="left">
+            <div class="flex-one-row">
+            <div class="flex-one-row gap10"><strong><a href="/member/hzm158" class="dark">hzm158</a></strong><div class="badges"></div><span class="ago" title="2026-04-01 14:20:43 +08:00">Apr 1</span></div>
+            <div class="flex-one-row gap10"><span class="no">2</span></div>
+            </div>
+            <div class="sep5"></div>
+            
+            <div class="reply_content">看过有很多竞品 app ，很多都是买断制或订阅制，数据要么存本地，要么存在手机商的云空间，但都存在一个问题，手机间数据不互通，像我这种多手机用户，苹果、安卓、华为鸿蒙都有，这个小程序真是能无缝在所有设备上切换，很不错！</div>
+            
+            
+        </td>
+    </tr>
+</table>
+</div>
+    
+
+    <div id="r_17478345" class="cell" data-reply-id="17478345">
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td width="48" valign="top" align="center"><img src="https://cdn.v2ex.com/avatar/9d56/9ce5/164398_normal.png?m=1767594364" class="avatar" border="0" align="default" alt="Xheldon" data-uid="164398" /></td>
+        <td width="10" valign="top"></td>
+        <td width="auto" valign="top" align="left">
+            <div class="flex-one-row">
+            <div class="flex-one-row gap10"><strong><a href="/member/Xheldon" class="dark">Xheldon</a></strong><div class="badges"><div class="badge op">OP</div></div><span class="ago" title="2026-04-01 16:31:01 +08:00">Apr 1</span></div>
+            <div class="flex-one-row gap10"><span class="no">3</span></div>
+            </div>
+            <div class="sep5"></div>
+            
+            <div class="reply_content">@<a href="/member/Gilfoyle26">Gilfoyle26</a> 当然，截图就是我自己的服务。为啥这么问？是有啥反人类的体验吗，说出来，建议采纳的话我送你 Pro 试试<br /><br />不过目前没接广告（用户量不够），Pro 和免费用户之间除了广告没有任何区别，纯支持～～～</div>
+            
+            
+        </td>
+    </tr>
+</table>
+</div>
+    
+
+    <div id="r_17478637" class="cell" data-reply-id="17478637">
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td width="48" valign="top" align="center"><img src="https://cdn.v2ex.com/avatar/fb5f/2e03/66951_normal.png?m=1413945070" class="avatar" border="0" align="default" alt="aero99" data-uid="66951" /></td>
+        <td width="10" valign="top"></td>
+        <td width="auto" valign="top" align="left">
+            <div class="flex-one-row">
+            <div class="flex-one-row gap10"><strong><a href="/member/aero99" class="dark">aero99</a></strong><div class="badges"></div><span class="ago" title="2026-04-01 17:27:02 +08:00">Apr 1</span></div>
+            <div class="flex-one-row gap10"><span class="no">4</span></div>
+            </div>
+            <div class="sep5"></div>
+            
+            <div class="reply_content">如果将来不用了，那个数据能够导出吗？<br />为了方便我可能还要备注一些账号或者管理信息，小程序这种不是很信任，毕竟有些国外的订阅服务是很敏感的。</div>
+            
+            
+        </td>
+    </tr>
+</table>
+</div>
+    
+
+    <div id="r_17478931" class="cell" data-reply-id="17478931">
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td width="48" valign="top" align="center"><img src="https://cdn.v2ex.com/avatar/9d56/9ce5/164398_normal.png?m=1767594364" class="avatar" border="0" align="default" alt="Xheldon" data-uid="164398" /></td>
+        <td width="10" valign="top"></td>
+        <td width="auto" valign="top" align="left">
+            <div class="flex-one-row">
+            <div class="flex-one-row gap10"><strong><a href="/member/Xheldon" class="dark">Xheldon</a></strong><div class="badges"><div class="badge op">OP</div></div><span class="ago" title="2026-04-01 18:36:52 +08:00">Apr 1</span></div>
+            <div class="flex-one-row gap10"><span class="no">5</span></div>
+            </div>
+            <div class="sep5"></div>
+            
+            <div class="reply_content">@<a href="/member/aero99">aero99</a> 导出确实是个麻烦事，因为小程序不能直接保存文件到本地，我准备加个发送数据到邮箱的功能。<br /><br />另外你说的账号和管理信息这些，订阅管理这个场景应该不太合适，账号应该放到 1Password 里面才对...</div>
+            
+            
+        </td>
+    </tr>
+</table>
+</div>
+    
+    <div class="reply-ad"><div style="border-bottom: 1px solid var(--box-border-color);">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5060390720525238"
+        crossorigin="anonymous"></script>
+<ins class="adsbygoogle"
+     style="display: block; height: 72px;"
+     data-ad-format="fluid"
+     data-ad-layout-key="-hs-19-p-2z+is"
+     data-ad-client="ca-pub-5060390720525238"
+     data-ad-slot="1009394990"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div></div>
+    
+
+    <div id="r_17478943" class="cell" data-reply-id="17478943">
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td width="48" valign="top" align="center"><img src="https://cdn.v2ex.com/avatar/bbcc/330f/58083_normal.png?m=1773993307" class="avatar" border="0" align="default" alt="boneyao" data-uid="58083" /></td>
+        <td width="10" valign="top"></td>
+        <td width="auto" valign="top" align="left">
+            <div class="flex-one-row">
+            <div class="flex-one-row gap10"><strong><a href="/member/boneyao" class="dark">boneyao</a></strong><div class="badges"></div><span class="ago" title="2026-04-01 18:43:55 +08:00">Apr 1</span></div>
+            <div class="flex-one-row gap10"><span class="no">6</span></div>
+            </div>
+            <div class="sep5"></div>
+            
+            <div class="reply_content">小程序原生还是 uni</div>
+            
+            
+        </td>
+    </tr>
+</table>
+</div>
+    
+
+    <div id="r_17479152" class="cell" data-reply-id="17479152">
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td width="48" valign="top" align="center"><img src="https://cdn.v2ex.com/avatar/9d56/9ce5/164398_normal.png?m=1767594364" class="avatar" border="0" align="default" alt="Xheldon" data-uid="164398" /></td>
+        <td width="10" valign="top"></td>
+        <td width="auto" valign="top" align="left">
+            <div class="flex-one-row">
+            <div class="flex-one-row gap10"><strong><a href="/member/Xheldon" class="dark">Xheldon</a></strong><div class="badges"><div class="badge op">OP</div></div><span class="ago" title="2026-04-01 20:01:54 +08:00">Apr 1</span><span class="small fade flex-one-row gap5"><img src="/static/img/heart_20250818.png?v=c3415183a0b3e9ab1576251be69d7d6d" width="14" alt="❤️" />1</span></div>
+            <div class="flex-one-row gap10"><span class="no">7</span></div>
+            </div>
+            <div class="sep5"></div>
+            
+            <div class="reply_content">@<a href="/member/boneyao">boneyao</a> 小程序远程，感觉很好用啊，跟写 Vue 差不多</div>
+            
+            
+        </td>
+    </tr>
+</table>
+</div>
+    
+
+    <div id="r_17486640" class="cell" data-reply-id="17486640">
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td width="48" valign="top" align="center"><img src="https://cdn.v2ex.com/gravatar/487555d54ac64d7cbdbc519bed330f02?s=48&d=retro" class="avatar" border="0" align="default" alt="nativeBoy" data-uid="626300" /></td>
+        <td width="10" valign="top"></td>
+        <td width="auto" valign="top" align="left">
+            <div class="flex-one-row">
+            <div class="flex-one-row gap10"><strong><a href="/member/nativeBoy" class="dark">nativeBoy</a></strong><div class="badges"></div><span class="ago" title="2026-04-03 16:31:22 +08:00">Apr 3</span></div>
+            <div class="flex-one-row gap10"><span class="no">8</span></div>
+            </div>
+            <div class="sep5"></div>
+            
+            <div class="reply_content">上一个免费的小程序是有数鸟，后来就🈚️了</div>
+            
+            
+        </td>
+    </tr>
+</table>
+</div>
+    
+
+    <div id="r_17486757" class="cell" data-reply-id="17486757">
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td width="48" valign="top" align="center"><img src="https://cdn.v2ex.com/avatar/9d56/9ce5/164398_normal.png?m=1767594364" class="avatar" border="0" align="default" alt="Xheldon" data-uid="164398" /></td>
+        <td width="10" valign="top"></td>
+        <td width="auto" valign="top" align="left">
+            <div class="flex-one-row">
+            <div class="flex-one-row gap10"><strong><a href="/member/Xheldon" class="dark">Xheldon</a></strong><div class="badges"><div class="badge op">OP</div></div><span class="ago" title="2026-04-03 16:48:06 +08:00">Apr 3</span></div>
+            <div class="flex-one-row gap10"><span class="no">9</span></div>
+            </div>
+            <div class="sep5"></div>
+            
+            <div class="reply_content">@<a href="/member/nativeBoy">nativeBoy</a> 是的，所以这个小程序不免费，正文说了，年费一年 10 块，只要 20 个人付费就够基础服务器成本了，期待使用反馈～ 目前我已经给反馈人员都送了 1 年的 Pro<br />目前因为不够 500 人使用所以无法开通广告功能，所以现在功能上付费跟未付费是完全一样的。但是付费可以让我持续运营这个小程序，后面会增加一些诸如导出订单、反馈历史查询、到期前微信提醒（可能走企业微信接口）的能力～</div>
+            
+            
+        </td>
+    </tr>
+</table>
+</div>
+    
+
+    <div id="r_17491355" class="cell" data-reply-id="17491355">
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td width="48" valign="top" align="center"><img src="https://cdn.v2ex.com/avatar/9d56/9ce5/164398_normal.png?m=1767594364" class="avatar" border="0" align="default" alt="Xheldon" data-uid="164398" /></td>
+        <td width="10" valign="top"></td>
+        <td width="auto" valign="top" align="left">
+            <div class="flex-one-row">
+            <div class="flex-one-row gap10"><strong><a href="/member/Xheldon" class="dark">Xheldon</a></strong><div class="badges"><div class="badge op">OP</div></div><span class="ago" title="2026-04-06 13:59:37 +08:00">Apr 6</span></div>
+            <div class="flex-one-row gap10"><span class="no">10</span></div>
+            </div>
+            <div class="sep5"></div>
+            
+            <div class="reply_content">@<a href="/member/aero99">aero99</a>  添加了导出能力，输入邮箱可以将你的订阅信息导出，在设置界面。如果没看到的话杀掉微信重新进就可以了哈。<br /><br />@<a href="/member/Gilfoyle26">Gilfoyle26</a>  哈哈是的，我稍后会发在少数派说一下开发的过程和历程，和一些交互细节，感兴趣的可以去看看，刚投稿还没给我过。<br /><br />另外根据用户反馈更新了一些功能，更好用了哈</div>
+            
+            
+        </td>
+    </tr>
+</table>
+</div>
+    
+
+    <div id="r_17494431" class="cell" data-reply-id="17494431">
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td width="48" valign="top" align="center"><img src="https://cdn.v2ex.com/avatar/fb5f/2e03/66951_normal.png?m=1413945070" class="avatar" border="0" align="default" alt="aero99" data-uid="66951" /></td>
+        <td width="10" valign="top"></td>
+        <td width="auto" valign="top" align="left">
+            <div class="flex-one-row">
+            <div class="flex-one-row gap10"><strong><a href="/member/aero99" class="dark">aero99</a></strong><div class="badges"></div><span class="ago" title="2026-04-07 12:45:32 +08:00">Apr 7</span></div>
+            <div class="flex-one-row gap10"><span class="no">11</span></div>
+            </div>
+            <div class="sep5"></div>
+            
+            <div class="reply_content">@<a href="/member/Xheldon">Xheldon</a> 导出的是 xlsx excel 格式还是其他的</div>
+            
+            
+        </td>
+    </tr>
+</table>
+</div>
+    
+
+    <div id="r_17495105" class="cell" data-reply-id="17495105">
+<table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td width="48" valign="top" align="center"><img src="https://cdn.v2ex.com/avatar/9d56/9ce5/164398_normal.png?m=1767594364" class="avatar" border="0" align="default" alt="Xheldon" data-uid="164398" /></td>
+        <td width="10" valign="top"></td>
+        <td width="auto" valign="top" align="left">
+            <div class="flex-one-row">
+            <div class="flex-one-row gap10"><strong><a href="/member/Xheldon" class="dark">Xheldon</a></strong><div class="badges"><div class="badge op">OP</div></div><span class="ago" title="2026-04-07 14:45:43 +08:00">Apr 7</span></div>
+            <div class="flex-one-row gap10"><span class="no">12</span></div>
+            </div>
+            <div class="sep5"></div>
+            
+            <div class="reply_content">@<a href="/member/aero99">aero99</a> JSON 格式的，发到邮箱，已经上了，可以试试</div>
+            
+            
+        </td>
+    </tr>
+</table>
+</div>
+    
+    <div class="reply-ad"><div style="border-bottom: 1px solid var(--box-border-color);">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5060390720525238"
+        crossorigin="anonymous"></script>
+<ins class="adsbygoogle"
+     style="display: block; height: 72px;"
+     data-ad-format="fluid"
+     data-ad-layout-key="-hs-19-p-2z+is"
+     data-ad-client="ca-pub-5060390720525238"
+     data-ad-slot="1009394990"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div></div>
+    
+
+
+
+</div>
+<div class="sep20"></div>
+
+</div>
+
+
+
+
+
+            </div>
+            
+            
+        </div>
+        <div class="c"></div>
+        <div class="sep20"></div>
+    </div>
+    <div id="Bottom">
+        <div class="content">
+            <div class="inner">
+                <div class="sep10"></div>
+                    <div class="fr">
+                        <a href="https://www.digitalocean.com/?refcode=1b51f1a7651d" target="_blank"><div id="DigitalOcean"></div></a>
+                    </div>
+                    <strong><a href="/about" class="dark" target="_self">About</a> &nbsp; <span class="snow">·</span> &nbsp; <a href="https://edge.v2ex.com/help" class="dark" target="_self">Help</a> &nbsp; <span class="snow">·</span> &nbsp; <a href="/pro/about" class="dark" target="_self">Advertise</a> &nbsp; <span class="snow">·</span> &nbsp; <a href="https://blog.v2ex.com/" class="dark" target="_blank">Blog</a> &nbsp; <span class="snow">·</span> &nbsp; <a href="https://edge.v2ex.com/help/api" class="dark" target="_self">API</a> &nbsp; <span class="snow">·</span> &nbsp; <a href="/faq" class="dark" target="_self">FAQ</a> &nbsp; <span class="snow">·</span> &nbsp; <a href="/privacy" class="dark" target="_self">Privacy</a> &nbsp; <span class="snow">·</span> &nbsp; <a href="https://edge.v2ex.com/solana" class="dark" target="_self">Solana</a> &nbsp; <span class="snow">·</span> &nbsp; 2494 Online</strong> &nbsp; <span class="fade">Highest 6679</span> &nbsp; <span class="snow">·</span> &nbsp; <a href="/select/language" class="f11"><img src="/static/img/language.png?v=6a5cfa731dc71a3769f6daace6784739" width="16" align="absmiddle" id="ico-select-language" /> &nbsp; Select Language</a>
+                    <div class="sep20"></div>
+                    创意工作者们的社区
+                    <div class="sep5"></div>
+                    World is powered by solitude
+                    <div class="sep20"></div>
+                    <span class="small fade">VERSION: 3.9.8.5 · 31ms · <a href="/worldclock#utc">UTC 12:10</a> · <a href="/worldclock#pvg">PVG 20:10</a> · <a href="/worldclock#lax">LAX 04:10</a> · <a href="/worldclock#jfk">JFK 07:10</a><br />♥ Do have faith in what you're doing.</span>
+                <div class="sep10"></div>
+            </div>
+        </div>
+    </div>
+
+    
+
+    
+
+    
+    <script src="/b/i/cxEcYC75T6GdMLzoJJ53ksIbKWuO4tfnPw1nRAPcuVDZx4SuEHN-_gv3mZVrcEEM8YNBkuthuHdlJFLKXlt1YL1d2n4PfZXPl0J2ukoxfwFd7ewKdDts_ll0VICgxxK1QwS6cj_YT6BCGDsS6kvYt8Ha9l5v3VvKHrvaQ2-J2agtZpLAQmYSLnYOpDzEcbsg"></script>
+    
+
+    
+    <script>
+      (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+      (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+      m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+      })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+      ga('create', 'UA-11940834-2', 'v2ex.com');
+      ga('send', 'pageview');
+      
+
+ga('send', 'event', 'Node', 'topic', 'create');
+
+
+
+    </script>
+    
+
+    
+    <script>document.addEventListener('DOMContentLoaded', function () { setupThemeSwitches(); setupInlineVideos(); });</script>
+<button class="scroll-top" data-scroll="up" type="button"><span>❯<span></button>
+</body>
+</html>

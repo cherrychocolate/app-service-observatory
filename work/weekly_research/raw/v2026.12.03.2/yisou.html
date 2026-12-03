@@ -1,0 +1,502 @@
+<!--
+   _   _                      _                 _
+  | | | |                    | |               | |
+  | |_| | ___  _ __ ___   ___| | __ _ _ __   __| |
+  |  _  |/ _ \| '_ ` _ \ / _ \ |/ _` | '_ \ / _` |
+  | | | | (_) | | | | | |  __/ | (_| | | | | (_| |
+  \_| |_/\___/|_| |_| |_|\___|_|\__,_|_| |_|\__,_|
+  ------------------------------------------------
+                          https://gethomeland.com
+
+  - Ruby:  3.0.1-p64
+  - Rails: 6.1.3.1
+  - Homeland: 3.9.0-dev
+-->
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset='utf-8' />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <meta name="theme" content="auto">
+    <meta name="locale" content="zh-CN">
+    <title>如何开发小程序 3 个月赚 6.18 元 · w2solo - 独立开发者社区</title>
+    <meta name="apple-mobile-web-app-capable" content="no">
+    <meta content='True' name='HandheldFriendly' />
+    <link rel="alternate" type="application/rss+xml" title="订阅最新帖" href="https://www.w2solo.com/topics/feed" />
+    <link rel="stylesheet" media="screen" href="/packs/css/front-791b7567.css" data-turbolinks-track="reload" />
+    
+    
+    <meta name="action-cable-url" content="/cable" />
+    <meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="CKnPRhPi9atMwa6qKgbmtV2R4nGK3j2281HSUp-NECFACojcQ9qmobfJX7WzmNKPsMywTQaoMbhOAhypULlZlA" />
+    <title>IndieHackers - 连接每一个独立开发者</title>
+<meta name="apple-itunes-app" content="app-id=1530936008">
+<meta name="wwads-cn-verify" content="ad61ab143223efbc24c7d2583be69251" />
+<script type="text/javascript" src="https://cdn.wwads.cn/js/makemoney.js" async></script>
+<link rel="icon" href="https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png" />
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?38caacf49332c3832cf45e85040fcb00";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+
+<style>
+.footer{
+    margin-bottom: 0px;
+    padding-top: 24px;
+    padding-bottom: 24px;
+}
+
+.educk-ico {
+    width: 20px;
+    height: 20px;
+}
+
+.bd-navbar .navbar-brand b {
+   color: #EB5424;
+}
+
+.wwads-cn a.block{width:auto!important}
+</style>
+    <meta name="twitter:card" content="summary" />
+    <meta property="twitter:title" content="如何开发小程序 3 个月赚 6.18 元" />
+    <meta property="twitter:description" content="介绍个人开发者如何开发小程序赚取广告费，希望对你有帮助 前言 随着 Ai 的崛起，开发者的就业也越来越困难，好像疫情放开后整个世界都变了，全球都在经历经济下行的压力。那么作为个人开发者如何在工作之余获取额外收入呢？笔者也是个一般开发者..." />
+    <script src="/packs/js/vendors-109d7f2fe5c384c004b6.chunk.js" data-turbolinks-track="reload"></script>
+<script src="/packs/js/application-45f77522e32ca152fdbf.js" data-turbolinks-track="reload"></script>
+    
+  </head>
+  <body class="page-topics" data-controller-name="topics">
+    <div class="header navbar navbar-expand-md">
+      <div class="container">
+        <button class="navbar-toggler d-md-none" type="button" data-toggle="collapse" data-target="#site-left-sidebar" aria-controls="site-left-sidebar" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"><i class="fa fa-bars"></i></span>
+        </button>
+        <div class="navbar-header" data-turbolinks-permanent>
+          <!--
+<a href="/" class="navbar-brand">
+<img src="https://indiehackers.oss-cn-beijing.aliyuncs.com/indiehackers/jgfjt.png" style="height: 36px;">
+</a>
+-->
+
+<a href="/" class="navbar-brand">
+  <b>W2</b>Solo
+</a>
+        </div>
+              <div class="navbar-topic-title">
+        <a href="#" class="topic-title pull-left" title="如何开发小程序 3 个月赚 6.18 元" data-type="top">
+          <h1><span class="node">聊天讨论</span> <span class="title">如何开发小程序 3 个月赚 6.18 元</span></h1>
+        </a>
+      </div>
+
+        <form class="navbar-form d-none d-md-flex form-search active" action="/search" method="GET">
+          <button type="submit" class="btn-search" aria-label="搜索">
+            <i class="fa fa-search"></i>
+          </button>
+          <input type="text" name="q" class="form-control" value="" placeholder="搜索"></input>
+        </form>
+        <div class="navbar-right">
+          <ul class="nav navbar-nav user-bar">
+  <li class="nav-item d-md-none">
+    <a href="/search" class="nav-link" title="搜索"><i class="fa fa-search"></i></a>
+  </li>
+    <li class="nav-item d-none d-md-block"><a class="nav-link" href="/account/sign_in">登录</a></li>
+      <li class="nav-item"><a class="nav-link btn-outlined" href="/account/sign_up">注册</a></li>
+</ul>
+
+        </div>
+      </div>
+    </div>
+    <div id="main" class="main-container container">
+      
+      <div class="site-layout">
+        <aside id="site-left-sidebar" class="site-left-sidebar collapse d-md-block">
+            <div class="left-sidebar-cta d-none d-md-block">
+    <a class="btn btn-outlined btn-block" href="/account/sign_up">注册</a>
+    <a class="btn btn-default btn-block mt-2" href="/account/sign_in">登录</a>
+  </div>
+
+<ul id="main-nav-menu" class="left-nav navbar-nav">
+  <li class="nav-item"><a class="nav-link" href="/"><i class="fa fa-home"></i> 社区</a></li><li class="nav-item"><a class="nav-link" href="/products"><i class="fa fa-rocket"></i> 造船台</a></li><li class="nav-item"><a class="nav-link" href="/sites"><i class="fa fa-puzzle-piece"></i> 酷站</a></li><li class="nav-item"><a class="nav-link" href="/wiki"><i class="fa fa-puzzle-piece"></i> Wiki</a></li><li class="nav-item"><a class="nav-link" href="/jobs"><i class="fa fa-puzzle-piece"></i> 招聘</a></li>
+  
+</ul>
+
+        </aside>
+        <div class="site-main">
+          
+          <div class="row">
+  <div class="col-lg-9">
+    <div class="topic-detail card">
+      <div class="card-header media clearfix">
+  <div class="media-body">
+    <h1 class="media-heading">
+      <a class="node" href="/topics/node65">聊天讨论</a>
+      <span class="title">
+        如何开发小程序 3 个月赚 6.18 元
+      </span>
+      
+    </h1>
+    <div class="info">
+      <a data-author="true" class="user-name" data-name="一搜就学" href="/qqz007">qqz007(一搜就学)</a>
+      <span class="hidden-mobile">
+      </span>
+       ·
+      <abbr class="timeago" title="2023-08-24T18:57:49+08:00">2023年08月24日</abbr>
+      <span class="hidden-mobile">
+         ·
+        最后由 <a class="user-name" data-name="cmlanche" href="/cmlanche">cmlanche</a> 回复于 <abbr class="timeago" title="2023-08-24T20:49:49+08:00">2023年08月24日</abbr>
+      </span>
+       ·
+      958 次阅读
+    </div>
+  </div>
+  <div class="avatar media-right d-md-none">
+    <a title="qqz007 (一搜就学)" href="/qqz007"><img class="media-object avatar-48" src="https://img.way2solo.com/user/avatar/6076/9944ce.jpg?imageView2/3/w/96/h/96/q/100" /></a>
+  </div>
+</div>
+
+      <div class="card-body markdown markdown-toc">
+        
+        <blockquote>
+<p>介绍个人开发者如何开发小程序赚取广告费，希望对你有帮助</p>
+</blockquote>
+<h2 id="前言">前言</h2>
+<p>随着 Ai 的崛起，开发者的就业也越来越困难，好像疫情放开后整个世界都变了，全球都在经历经济下行的压力。那么作为个人开发者如何在工作之余获取额外收入呢？笔者也是个一般开发者，没有牛逼的技术实力，每天也是为以后的收入担忧，一直想着能搞个第二收入来源，以应对未来的危机，前前后后也尝试过很多东西，但都雷声大雨点小。如果你感兴趣的话请关注我，后续会继续更新我尝试过的赚钱副业。</p>
+
+<p>回到正题，今天我们先来说说通过开发小程序来赚广告费，我可以先告诉你结果，只要你稍微有点编程技术完全可以通过开发小程序从腾讯赚到钱，只不过是钱多钱少的问题，文章最后我会公布我的收入，绝对真实。</p>
+<h2 id="小程序赚钱模式">小程序赚钱模式</h2>
+<p>小程序依托微信生态，能很快带来流量，但是也带来了其他方面的问题，它对个人开发者不够友好。你在开发小程序的时候是要选择你的领域的，大部分涉及到在线支付的领域，明着来讲，涉及到好捞钱的领域都是需要企业资质的。因此个人开发者能通过小程序来赚钱的模式也就只剩下 2 种：</p>
+
+<p>•帮有企业资质的人开发小程序，收取报酬
+•开发工具类、资源类的小程序，赚取广告费</p>
+
+<p>第一种要想有不错的收入还是靠熟人介绍，这样一般都能接受你的报价，否则基本上都是千元以内的报价，基本上你手上要是没有成品都很难赚到钱。</p>
+
+<p>第二种算是比较理想的模式了，当你开发的小程序累计独立访客 1000 以上，就可以开通流量主，这样你的小程序就可以赚取广告费了。这个门槛对于个人开发者确实比较难，因为大家都不擅长宣传。淘宝，闲鱼有帮刷访问量的，价格大概在 100 到 300 之间，但是好像容易被封，就是在你开通流量主后，腾讯会封了你的流量主，而且不能再开通。我看有人有成功的，也有失败的，建议还是不要尝试了。有这钱的话，你可以加一些帮点微信群，直接发你的小程序，让大家帮忙点一下，而后发个红包。如果不想花钱，你就每天加各种微信群，直接发你的小程序，坑定有人好奇点击，只要点击就算数。基本上一周内就能满足开通流量主门槛了。</p>
+<h2 id="哪种小程序适合流量主">哪种小程序适合流量主</h2>
+<p>流量主赚钱的方式就是用户点击广告后，腾讯付你广告费。基本上如果用户不点击的话，广告费是很少的，而且通过程序控制强制点击会被判作弊，也会封你的流量主。因此我们更多的还是靠视频广告来赚钱，就是当初羊了个羊的那种模式。微信提供视频激励广告，时长在 30 秒到一分钟，只要用户看完了你就有收入。这种视频广告是你可以程序控制向用户强制展示的，不算作弊。</p>
+
+<p>因此你的小程序必须有某些资源或是功能是用户想要的，为了这些资源或是功能，用户愿意看完广告。基本上做工具类和资源类的个人开发者比较多。工具类比如：</p>
+
+<p>•word 转 pdf
+•图片压缩修改
+•文字转语音
+•AI 绘图
+•AI 对话
+•美化二维码生成</p>
+
+<p>资源类的比如：</p>
+
+<p>•壁纸资源下载
+•行业题库资源
+•曲谱下载
+•ppt 模版下载</p>
+
+<p>选择哪种需要结合自身情况来决定，就拿我来说因为平时网盘保存了好多网友分享的编程课程资源，锁伊我把它做成了小程序，方便大家搜索学习。当大家想要查看网盘链接时，就需要观看广告，这样就能赚取广告费了。小程序叫一搜就学，之前我在我的公众号里分享过。目前包含的功能有：</p>
+
+<p><img src="https://img.way2solo.com/photo/qqz007/72e50ef8-e1e4-485c-8671-e380691fb464.jpg?imageView2/2/w/1920/q/100" title="" alt=""></p>
+
+<p>1.资源搜索
+<img src="https://img.way2solo.com/photo/qqz007/4161e8bf-ea97-4974-83a3-7685979135f1.png?imageView2/2/w/1920/q/100" title="" alt=""></p>
+
+<p>2.资源统计</p>
+
+<p><img src="https://img.way2solo.com/photo/qqz007/c1c49efc-5cf2-4279-929e-309302680880.png?imageView2/2/w/1920/q/100" title="" alt=""></p>
+
+<p>3.掘金热门文章展示</p>
+
+<p><img src="https://img.way2solo.com/photo/qqz007/4d9683b6-8b29-44a4-a20b-bf16654f1940.png?imageView2/2/w/1920/q/100" title="" alt=""></p>
+
+<p>4.外卖券领取（额外贡献收入）</p>
+
+<p><img src="https://img.way2solo.com/photo/qqz007/0bb2cb97-3240-4723-9b81-40b3e1cbbaaf.png?imageView2/2/w/1920/q/100" title="" alt=""></p>
+
+<p>5.编程相关单词学习</p>
+
+<p><img src="https://img.way2solo.com/photo/qqz007/f99efa53-7df1-450d-aa29-0a2d1db4310e.png?imageView2/2/w/1920/q/100" title="" alt=""></p>
+
+<p>6.开发者常用网址导航</p>
+
+<p><img src="https://img.way2solo.com/photo/qqz007/e1aded21-a38a-4269-a9e3-b60b6d2d62f5.png?imageView2/2/w/1920/q/100" title="" alt=""></p>
+
+<p>广告收入
+广告始终是和用户量相关的，用户量越多，赚取的广告费就能更多。目前累计用户数据如下：</p>
+
+<p><img src="https://img.way2solo.com/photo/qqz007/72943469-9e9f-46d6-8186-02983b7e3bb3.png?imageView2/2/w/1920/q/100" title="" alt=""></p>
+
+<p>广告收入如下：</p>
+
+<p><img src="https://img.way2solo.com/photo/qqz007/a4a6e007-8569-44f8-97f9-b4130d515c8d.png?imageView2/2/w/1920/q/100" title="" alt=""></p>
+
+<p>你没有看错小程序上线 3 个月以来赚了 6.18 元，我本来打算的是像羊了个羊一样，躺着赚钱的，可是实际情况是靠这个你得饿死。当然主要是我也没有去宣传，除了前期在一些微信群发过，达到流量主开通门槛后再也没有宣传过。基本上每天也就两三个用户打开，你的小程序必须不断的有新用户进来才能有高的广告费，否则 1000 次展示只有几块钱。而一个新用户观看并点击可能就有几块钱，我目前最高的是一个用户 0.5 元。</p>
+
+<p>除此之外，我小程序里面的外卖券带来了 1.97 元的收入，但是满 10 元才能体现，不像小程序，每个约结算一次广告费，只要大于 0 元就支付，不用担心提不出来。</p>
+<h2 id="值不值得开发小程序">值不值得开发小程序</h2>
+<p>你要是抱着赚大钱的目的，还是不要在小程序上浪费太多时间，虽然着东西没什么技术门槛，但是还是要投资的，一台服务器，一个域名，而且域名要备案。我买了腾讯的云服务器一年 138，加域名 50，备案免费没花钱。如果你不自己搭建后端，还是需要花钱购买腾讯配套的小程序云函数库作为后端，如果纯前端就可以实现零成本。</p>
+
+<p>而且从下个月 9 月开始，APP 和小程序也必须备案，对于个人开发者来说比较困难，可能需要提供一些资质，没有资质就可能会被下架，所以你可能花费了时间到时候什么也得不到。国内的这种封闭生态导致了小程序这种产物的出现，导致各个大平台都搞小程序，抖音、支付宝、快手、京东，为的就是把用户牢牢圈住，防止竞争对手抢用户。</p>
+
+<p>如果你确实想体验一下开发者独立赚钱的感觉，而且不计较赚多赚少，可以等 9 月份以后再尝试，看看备案的流程是怎样的，防止现在开始开发到时无法上架。</p>
+<h2 id="个人感受">个人感受</h2>
+<p>开发小程序确实让我感受到了一丝赚钱的快乐，虽然这份收入还不够一顿饭钱，但是至少让我感受到了要想成为一个独立开发者不依靠任何人赚钱的辛苦。</p>
+
+<p>你一个人要身兼数职，从一开始的铲平构思，到后面的前后端开发设计，测试，到关键的产品宣传，任何一个环节做的不好都会导致产品无法获得收入。幸好自己是在工作之余来做这件事情，如果是失业状态下，真的很难想象面对 6.18 元的收入，该怎么办。所以目前阶段对于个人开发者来说，想要通过自己的想法开发产品赚到钱真的很难很难，即使赚到钱也是小钱无法实现财富自由。</p>
+
+<p>国内开发者我觉得就前端框架 vue 的作者尤雨溪实现了成功，其他开发者还是处于廉价劳动力的阶段，可恨自己不是天赋出众的那一群人，只能慢慢寻找适合自己的开发方向。</p>
+
+<hr>
+
+<p><a href="https://mp.weixin.qq.com/s/vORuTnz7ZiZBfRRsfZI08A" rel="nofollow" target="_blank" title="">程序员危机</a></p>
+        <div id="open-by-app" style="display:none">
+</div>
+<script>
+    postId = location.href.substring(location.href.indexOf("/topics/") + "/topics/".length)
+    var config = {
+        /*scheme:必须*/
+        scheme_IOS: 'w2solo://topics?id=' + postId,
+        scheme_Adr: 'gdrs://test.com/index',
+        download_url: 'https://apps.apple.com/cn/app/w2solo/id1530936008',
+        timeout: 3000
+    };
+
+    var browser={
+        versions:function(){
+            var u = navigator.userAgent, app = navigator.appVersion;
+            return {//移动终端浏览器版本信息
+                trident: u.indexOf('Trident') > -1, //IE内核
+                presto: u.indexOf('Presto') > -1, //opera内核
+                webKit: u.indexOf('AppleWebKit') > -1, //苹果、谷歌内核
+                gecko: u.indexOf('Gecko') > -1 && u.indexOf('KHTML') == -1, //火狐内核
+                mobile: !!u.match(/AppleWebKit.*Mobile.*/)||!!u.match(/AppleWebKit/), //是否为移动终端
+                ios: !!u.match(/\(i[^;]+;( U;)? CPU.+Mac OS X/), //ios终端
+                android: u.indexOf('Android') > -1 || u.indexOf('Linux') > -1, //android终端或者uc浏览器
+                iPhone: u.indexOf('iPhone') > -1 || u.indexOf('Mac') > -1, //是否为iPhone或者QQ HD浏览器
+                iPad: u.indexOf('iPad') > -1, //是否iPad
+                webApp: u.indexOf('Safari') == -1 //是否web应该程序，没有头部与底部
+            };
+        }(),
+        language:(navigator.browserLanguage || navigator.language).toLowerCase()
+    }
+
+    var is_ios = browser.versions.ios || browser.versions.iPad || browser.versions.iPhone
+    console.log(" ios终端: "+is_ios + "<br>");
+
+    function openclient() {
+        var startTime = Date.now();
+
+        var ifr = document.createElement('iframe');
+        ifr.src = is_ios ? config.scheme_IOS : config.scheme_Adr;
+        ifr.style.display = 'none';
+        document.body.appendChild(ifr);
+
+        var t = setTimeout(function () {
+            var endTime = Date.now();
+
+            if (!startTime || endTime - startTime < config.timeout + 200) {
+                window.location = config.download_url;
+            } else {
+
+            }
+        }, config.timeout);
+    }
+
+    if (is_ios) {
+        const appBar = $("#open-by-app")
+        appBar.html("<button id='openAppBtn' class='btn btn-success' style='width: 100%;' _target='blank' role='button'>打开APP阅读此文章</a>")
+        $("#openAppBtn").click(function(){
+            openclient()
+        })
+    }
+</script>
+      </div>
+      <div class="card-footer clearfix">
+        <div class="opts">
+    <a title="取消赞" data-count="0" data-state="deactive" data-type="Topic" data-id="4086" class="likeable deactive" href="#"><i class='icon fa fa-heart'></i> <span></span></a>
+    
+    
+
+  <div class="pull-right">
+    <div class="dropdown">
+      <a href="#" data-toggle="dropdown">
+        <i class='icon fa fa-ellipsis-v'></i>
+      </a>
+      <div class="dropdown-menu dropdown-menu-right">
+</div>
+    </div>
+  </div>
+</div>
+
+      </div>
+    </div>
+    
+      <div id="replies" class="card" data-last-floor="1">
+        <div class="items card-body">
+            <div class="reply" data-id="11524" id="reply2">
+    <div id="reply-11524" data-floor="2">
+        <div class="avatar"><a title="cmlanche" href="/cmlanche"><img class="media-object avatar-48" src="https://img.way2solo.com/user/avatar/1/7bd245.png?imageView2/3/w/96/h/96/q/100" /></a></div>
+        <div class="infos">
+          <div class="info">
+            <span class="name">
+              <a class="user-name" data-name="" href="/cmlanche">cmlanche</a>
+            </span>
+            <span class="sub-info">
+              <span class='floor'>#2</span>
+              <a class="time" href="#reply-11524"><abbr class="timeago" title="2023-08-24T20:49:49+08:00">2023年08月24日</abbr></a>
+            </span>
+          </div>
+          
+          <div class="markdown">
+            <p>我还有一千块的流量主广告收益没找腾讯要，太散了，要开发发票很麻烦</p>
+          </div>
+          <div class="actions opts">
+            <div class="hideable">
+              <a data-id="11524" data-login="cmlanche" title="回复此楼" class="btn-reply fa fa-reply" href="#"></a>
+              <a class="edit fa fa-edit" title="修改" data-uid="1" data-prefetch="false" href="/topics/4086/replies/11524/edit"></a>
+            </div>
+            <div class="actions-left">
+              <a title="取消赞" data-count="0" data-state="deactive" data-type="Reply" data-id="11524" class="likeable deactive" href="#"><i class='icon fa fa-heart'></i> <span></span></a>
+            </div>
+          </div>
+        </div>
+    </div>
+  </div>
+
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <div id="reply" class="form box">
+            <div style="padding:20px;" data-turbolinks-action="replace">
+              需要 <a href="/account/sign_in" class="btn btn-primary">登录</a> 后方可回复, 如果你还没有账号请 <a href="/account/sign_up">注册新账号</a>
+            </div>
+          </div>
+        </div>
+      </div>
+  </div>
+    <div class="sidebar hidden-mobile col-lg-3">
+      <div id="topic-sidebar" data-spy="affix" data-offset-bottom="65">
+  <div class="card">
+    <div class="card-body">
+      <div class="user-profile-card">
+  <div class="media">
+    <div class="avatar-box">
+      <a title="qqz007 (一搜就学)" href="/qqz007"><img class="media-object avatar-48" src="https://img.way2solo.com/user/avatar/6076/9944ce.jpg?imageView2/3/w/96/h/96/q/100" /></a>
+    </div>
+    <div class="media-meta">
+      <a class="name-box" href="/qqz007">
+        <div class="fullname">
+          一搜就学
+        </div>
+        <div class="login">
+          @qqz007
+        </div>
+</a>    </div>
+  </div>
+    <div class="item tagline">个人小程序：一搜就学</div>
+  <hr />
+  <div class="item social">
+  </div>
+    <hr />
+    <div class="item buttons flex aic">
+      
+    </div>
+</div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-body">
+      <div class="buttons">
+        <div class="group likes opts">
+          <a title="取消赞" data-count="0" data-state="deactive" data-type="Topic" data-id="4086" class="likeable deactive" href="#"><i class='icon fa fa-heart'></i> <span></span></a>
+        </div>
+        <div class="group">
+          <div class="opts">
+            
+            
+          </div>
+        </div>
+      </div>
+      <hr />
+      <div class="group">
+        <div class='social-share-button' data-title='如何开发小程序 3 个月赚 6.18 元' data-img=''
+data-url='' data-desc='' data-via=''>
+<a rel="nofollow " data-site="twitter" class="ssb-icon ssb-twitter" onclick="return SocialShareButton.share(this);" title="分享到 Twitter" href="#"></a>
+<a rel="nofollow " data-site="weibo" class="ssb-icon ssb-weibo" onclick="return SocialShareButton.share(this);" title="分享到 新浪微博" href="#"></a>
+<a rel="nofollow " data-site="facebook" class="ssb-icon ssb-facebook" onclick="return SocialShareButton.share(this);" title="分享到 Facebook" href="#"></a>
+<a rel="nofollow " data-site="wechat" class="ssb-icon ssb-wechat" onclick="return SocialShareButton.share(this);" title="分享到 微信" data-wechat-footer="打开微信，点击底部的 “发现”，&lt;br/&gt; 使用 “扫一扫” 即可将网页分享至朋友圈。" href="#"></a>
+</div>
+      </div>
+      <hr />
+      <div class="reply-buttons">
+        <div class="total">
+          共收到 <b>1</b> 条回复
+        </div>
+        
+      </div>
+    </div>
+  </div>
+  <div class="notify-updated">
+    <a class="update" href="#"><i class="fa fa-bell-o"></i> 收到新回复，点击立即加载</a>
+  </div>
+</div>
+
+    </div>
+</div>
+
+        </div>
+      </div>
+    </div>
+    <footer class="footer" id="footer" data-turbolinks-permanent>
+      <div class="container">
+        <div class="row">
+  <div class="col-sm-9">
+    <div class="media">
+      <div class="media-left">
+        <img class="media-object" src="https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png" style="width: 64px;">
+      </div>
+      <div class="media-body">
+        <div class="links">
+          <a href="/topics/1">社群规则</a> / <a href="/topics/40">加入社群</a> / <a href="/users">活跃会员</a> / <a href="/topics/2">产品列表</a>  / <a href="/sites">友链</a> / <a href="/topics/feed">RSS</a> / <a href="https://documenter.getpostman.com/view/1837823/TVK5dMZ1" target='_blank'>API</a>
+        </div>
+        <div class="copyright" style="font-size:14px; color:#9CA4A9;margin-top:0px;margin-bottom:5px">
+          「w2solo.com」独立开发者社区，始于2018.10，由众多独立开发者维护，致力于搭建和维护好国内独立开发者圈子和氛围。<br>
+          本站由<a href="https://homeland.ruby-china.org">Homeland</a> 构建，服务器由<a href="https://www.ucloud.cn/site/active/kuaijiesale.html?ytag=w2solo_%E8%B5%9E%E5%8A%A9">UCloud</a>倾情赞助
+        </div>
+        <div class="links" style="margin-top:0px" data-no-turbolink="">
+          <a href="?locale=zh-CN" rel="nofollow">简体中文</a> / <a href="?locale=zh-TW" rel="nofollow">正體中文</a> / <a href="?locale=en" rel="nofollow">English</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-3 friends">
+<a href="https://www.ucloud.cn/site/active/kuaijiesale.html?ytag=w2solo_%E8%B5%9E%E5%8A%A9" target="_blank" rel="twipsy" style="display:inline-block;margin-right:5px;" data-original-title="2020、2021、2022、2024、2025年服务器赞助商UCloud"><img src="https://img.way2solo.com/photo/cmlanche/0681f3e8-d621-4161-a4f6-9d1434d9498c.png?imageView2/2/w/1920/q/100" style="height:48px; margin-top: 4px;"></a>
+<a href="https://www.powerby.com.cn/?utm_source=w2solo" target="_blank" rel="twipsy" style="display:inline-block;margin-right:5px;" data-original-title="2023年服务器赞助商赋技之力"><img src="https://img.way2solo.com/photo/cmlanche/8969d921-64d4-4aae-854b-cb9bc80bbc51.png?imageView2/2/w/1920/q/100" style="height:48px"></a>
+  </div>
+</div>
+      </div>
+    </footer>
+  <script type="text/javascript" data-turbolinks-eval="false">
+    App.root_url = "https://www.w2solo.com/";
+    App.asset_url = "https://img.way2solo.com";
+    App.twemoji_url = "https://twemoji.ruby-china.com/2";
+    App.locale = "zh-CN";
+  </script>
+    <script type="text/javascript">
+    Topics.topic_id = 4086;
+    $(document).ready(function(){
+
+      $.post("/topics/4086/read");
+    })
+  </script>
+
+  <script>
+    ga('create', '', 'auto');
+    ga('require', 'displayfeatures');
+    ga('send', 'pageview');
+  </script>
+  <div class="zoom-overlay"></div>
+</body>
+</html>

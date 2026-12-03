@@ -4,13 +4,14 @@
 
 - 稳定页面（已验证可访问）：https://cherrychocolate.github.io/app-service-observatory/
 - 小程序研究：https://cherrychocolate.github.io/app-service-observatory/微信小程序_生态全景与持续榜单.html
+- 每轮新增、榜单变化与付费证据：https://cherrychocolate.github.io/app-service-observatory/每周更新.html
 - 历史版本：在线versions.html；每版数据在docs/releases/；全站历史由Git标签追溯。
 - 更新：每周五09:00（Asia/Taipei）由当前Codex会话的定时研究任务执行。
 
 ## 更新和版本管理
 
-1. 检查`work/weekly_research/source_registry.json`中的公开来源，保存本次原文与访问状态。不能绕过登录、付费或反爬限制。
-2. 修改本轮新增证据与服务功能，保留原统计期间。`weekly_research/update.py`当前仅对引力公开JSON-LD榜进行确定性解析；其他来源需研究核验，不能宣称全自动数据库接入。
+1. 以`docs/latest.json`为前版，更新`work/weekly_research/round.json`的version/date/previous_version与经过核查的items；按版本新建raw目录。检查`work/weekly_research/source_registry.json`中的公开来源，保存本次原文与访问状态。不能绕过登录、付费或反爬限制。
+2. 修改本轮新增证据与服务功能，保留原统计期间。`weekly_research/update.py`当前仅对引力公开HTML中的rank-initial-state榜单进行确定性解析；其他来源需研究核验，不能宣称全自动数据库接入。
 3. `python3 scripts/release.py --version vYYYY.MM.DD.N --notes '具体新增、变化、限制与失败来源'`
 4. 检查页面、数据覆盖、筛选与导出；确认无凭据、私人文件或本地路径进入发布内容。
 5. `git add . && git commit`；创建同名Git标签；正常推送main和该标签，再运行`python3 scripts/publish.py`更新gh-pages。禁止force push、删除旧版本、改写历史。
@@ -29,3 +30,9 @@
 GitHub Pages使用gh-pages根目录。经用户确认旧博客域名已停用，已从账号站点移除`blog.cherrychocolate.wang`，项目恢复默认HTTPS地址。已验证首页正常呈现v2026.12.03.1，全彩600×800／30°＋控制器为默认对象，生态分析默认折叠；小程序全景、versions.html和latest.json均返回HTTP 200，在线版本与本地一致。每周更新继续使用稳定github.io链接，并在发布后验证版本。
 
 部署修复只改变域名配置与说明，不覆盖v2026.12.03.1的数据快照或版本标签。
+
+## 每轮变更展示
+
+每周更新页按版本读取不可覆盖的changes.json，列新增、补证、榜单进退与位置变化；初次基线、同日复核与相邻榜期分开。榜单原始公开字段包括AppID、发行商和stat_datetime，周起止日取页面选择器。发行商不能当作独立研发身份。不同机构、不同榜种和窗口不合成增长率。
+
+开发者产品记录developer/source_date/usage_evidence/monetization/payment_verdict/historical等字段；定价、广告、混合收入与用户直接付费分别呈现。旧案例的日期不改成本轮，标为历史。未取得付费人数或实付规模时，高付费意愿保持未证实。新版档案同时保存round.json和changes.json；每轮仍需研究和核验，不能只重复构建。

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <title>【Code with SOLO】ai证件照-简忆——用TRAE SOLO全程辅助全栈开发 - SOLO挑战赛专区 - TRAE 官方中文社区</title>
+    <meta name="description" content="一、摘要
+本项目是一款名为「ai证件照-简忆」的AI证件照微信小程序，支持直接拍摄/相册上传、AI人像抠图、证件照检测、回执办理、换装等功能。开发过程中全程使用 TRAE SOLO 辅助全栈开发，从后端代码修改、前端界面设计到服务器部署，大…">
+    <meta name="generator" content="Discourse 2026.8.0-latest - https://github.com/discourse/discourse version 8ff0214fd963ded78d0d9541ad170ca450f3a073">
+<link rel="icon" type="image/png" href="https://trae-forum-cdn.trae.com.cn/prod/optimized/1X/d9765b8b97a534fd27692b53d6a606609b015051_2_32x32.png">
+<link rel="apple-touch-icon" type="image/png" href="https://trae-forum-cdn.trae.com.cn/prod/optimized/1X/d9765b8b97a534fd27692b53d6a606609b015051_2_180x180.png">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#1A1B1D">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1A1B1D">
+
+<meta name="color-scheme" content="light dark">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, viewport-fit=cover">
+<link rel="canonical" href="https://forum.trae.cn/t/topic/16170" />
+
+<meta name="discourse-track-view-session-id" content="wk6Jgo81TST3nZdgi3RaPTeL7ohH9B7B"><meta name="discourse-beacon-pageview-enabled" content="true"><meta name="discourse-engagement-tracking-enabled" content="true">
+<link rel="search" type="application/opensearchdescription+xml" href="https://forum.trae.cn/opensearch.xml" title="TRAE 官方中文社区 Search">
+
+    
+    <link href="/stylesheets/color_definitions_scheme_21_-1_99974c499138a36e5f6b607a8936635cc2d91337.css?__ws=forum.trae.cn" media="all" rel="stylesheet" class="light-scheme" data-scheme-id="21"/>
+
+<link href="/stylesheets/common_7049ebe4c865b42c8ef36f8e41556eef7aa481ad.css?__ws=forum.trae.cn" media="all" rel="stylesheet" data-target="common"  />
+
+
+
+  <link href="/stylesheets/chat_7049ebe4c865b42c8ef36f8e41556eef7aa481ad.css?__ws=forum.trae.cn" media="all" rel="stylesheet" data-target="chat"  />
+  <link href="/stylesheets/checklist_7049ebe4c865b42c8ef36f8e41556eef7aa481ad.css?__ws=forum.trae.cn" media="all" rel="stylesheet" data-target="checklist"  />
+  <link href="/stylesheets/discourse-ai_7049ebe4c865b42c8ef36f8e41556eef7aa481ad.css?__ws=forum.trae.cn" media="all" rel="stylesheet" data-target="discourse-ai"  />
+  <link href="/stylesheets/discourse-data-explorer_7049ebe4c865b42c8ef36f8e41556eef7aa481ad.css?__ws=forum.trae.cn" media="all" rel="stylesheet" data-target="discourse-data-explorer"  />
+  <link href="/stylesheets/discourse-details_7049ebe4c865b42c8ef36f8e41556eef7aa481ad.css?__ws=forum.trae.cn" media="all" rel="stylesheet" data-target="discourse-details"  />
+  <link href="/stylesheets/discourse-gamification_7049ebe4c865b42c8ef36f8e41556eef7aa481ad.css?__ws=forum.trae.cn" media="all" rel="stylesheet" data-target="discourse-gamification"  />
+  <link href="/stylesheets/discourse-lazy-videos_7049ebe4c865b42c8ef36f8e41556eef7aa481ad.css?__ws=forum.trae.cn" media="all" rel="stylesheet" data-target="discourse-lazy-videos"  />
+  <link href="/stylesheets/discourse-local-dates_7049ebe4c865b42c8ef36f8e41556eef7aa481ad.css?__ws=forum.trae.cn" media="all" rel="stylesheet" data-target="discourse-local-dates"  />
+  <link href="/stylesheets/discourse-narrative-bot_7049ebe4c865b42c8ef36f8e41556eef7aa481ad.css?__ws=forum.trae.cn" media="all" rel="stylesheet" data-target="discourse-narrative-bot"  />
+  <link href="/stylesheets/discourse-presence_7049ebe4c865b42c8ef36f8e41556eef7aa481ad.css?__ws=forum.trae.cn" media="all" rel="stylesheet" data-target="discourse-presence"  />
+  <link href="/stylesheets/discourse-reactions_7049ebe4c865b42c8ef36f8e41556eef7aa481ad.css?__ws=forum.trae.cn" media="all" rel="stylesheet" data-target="discourse-reactions"  />
+  <link href="/stylesheets/discourse-solved_7049ebe4c865b42c8ef36f8e41556eef7aa481ad.css?__ws=forum.trae.cn" media="all" rel="stylesheet" data-target="discourse-solved"  />
+  <link href="/stylesheets/discourse-templates_7049ebe4c865b42c8ef36f8e41556eef7aa481ad.css?__ws=forum.trae.cn" media="all" rel="stylesheet" data-target="discourse-templates"  />
+  <link href="/stylesheets/discourse-topic-voting_7049ebe4c865b42c8ef36f8e41556eef7aa481ad.css?__ws=forum.trae.cn" media="all" rel="stylesheet" data-target="discourse-topic-voting"  />
+  <link href="/stylesheets/footnote_7049ebe4c865b42c8ef36f8e41556eef7aa481ad.css?__ws=forum.trae.cn" media="all" rel="stylesheet" data-target="footnote"  />
+  <link href="/stylesheets/poll_7049ebe4c865b42c8ef36f8e41556eef7aa481ad.css?__ws=forum.trae.cn" media="all" rel="stylesheet" data-target="poll"  />
+  <link href="/stylesheets/spoiler-alert_7049ebe4c865b42c8ef36f8e41556eef7aa481ad.css?__ws=forum.trae.cn" media="all" rel="stylesheet" data-target="spoiler-alert"  />
+  <link href="/stylesheets/chat_mobile_7049ebe4c865b42c8ef36f8e41556eef7aa481ad.css?__ws=forum.trae.cn" media="(width < 40rem)" rel="stylesheet" data-target="chat_mobile"  />
+  <link href="/stylesheets/discourse-ai_mobile_7049ebe4c865b42c8ef36f8e41556eef7aa481ad.css?__ws=forum.trae.cn" media="(width < 40rem)" rel="stylesheet" data-target="discourse-ai_mobile"  />
+  <link href="/stylesheets/discourse-gamification_mobile_7049ebe4c865b42c8ef36f8e41556eef7aa481ad.css?__ws=forum.trae.cn" media="(width < 40rem)" rel="stylesheet" data-target="discourse-gamification_mobile"  />
+  <link href="/stylesheets/discourse-reactions_mobile_7049ebe4c865b42c8ef36f8e41556eef7aa481ad.css?__ws=forum.trae.cn" media="(width < 40rem)" rel="stylesheet" data-target="discourse-reactions_mobile"  />
+  <link href="/stylesheets/chat_desktop_7049ebe4c865b42c8ef36f8e41556eef7aa481ad.css?__ws=forum.trae.cn" media="(width >= 40rem)" rel="stylesheet" data-target="chat_desktop"  />
+  <link href="/stylesheets/discourse-ai_desktop_7049ebe4c865b42c8ef36f8e41556eef7aa481ad.css?__ws=forum.trae.cn" media="(width >= 40rem)" rel="stylesheet" data-target="discourse-ai_desktop"  />
+  <link href="/stylesheets/discourse-gamification_desktop_7049ebe4c865b42c8ef36f8e41556eef7aa481ad.css?__ws=forum.trae.cn" media="(width >= 40rem)" rel="stylesheet" data-target="discourse-gamification_desktop"  />
+  <link href="/stylesheets/discourse-reactions_desktop_7049ebe4c865b42c8ef36f8e41556eef7aa481ad.css?__ws=forum.trae.cn" media="(width >= 40rem)" rel="stylesheet" data-target="discourse-reactions_desktop"  />
+  <link href="/stylesheets/poll_desktop_7049ebe4c865b42c8ef36f8e41556eef7aa481ad.css?__ws=forum.trae.cn" media="(width >= 40rem)" rel="stylesheet" data-target="poll_desktop"  />
+
+  <link href="/stylesheets/common_theme_21_1197795c2f358ea1deb460895fcc6a011f76ea61.css?__ws=forum.trae.cn" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="21" data-theme-name="dropdown header"/>
+<link href="/stylesheets/common_theme_15_84fff9ce9748c115cb972e3f89c3fbf139345ac8.css?__ws=forum.trae.cn" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="15" data-theme-name="featured topics_阴影"/>
+<link href="/stylesheets/common_theme_1_3ec2da33910d164367b0869d1edfba8513f40f9f.css?__ws=forum.trae.cn" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="1" data-theme-name="hide_email"/>
+<link href="/stylesheets/common_theme_17_68aff0d15e88f6dc33ccb35f4c2f829f69c8344b.css?__ws=forum.trae.cn" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="17" data-theme-name="trae chat entry"/>
+<link href="/stylesheets/common_theme_20_d57171433e67617c2fc8c64207de95b410607d69.css?__ws=forum.trae.cn" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="20" data-theme-name="trae 下载按钮样式"/>
+<link href="/stylesheets/common_theme_24_2ed5752fe28844a15ce8cbd1761009e8bf03e4f9.css?__ws=forum.trae.cn" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="24" data-theme-name="trae-forum-ui"/>
+<link href="/stylesheets/common_theme_3_0cb98b331d240bf6af68c86f8f0e9ed389d4b375.css?__ws=forum.trae.cn" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="3" data-theme-name="versatile banner"/>
+  <link href="/stylesheets/mobile_theme_21_f17aa5cb389bddc0a243837484144d3a5011ba70.css?__ws=forum.trae.cn" media="(width < 40rem)" rel="stylesheet" data-target="mobile_theme" data-theme-id="21" data-theme-name="dropdown header"/>
+<link href="/stylesheets/mobile_theme_15_e721c4363a31972fe8c276bae6b958cf488bedec.css?__ws=forum.trae.cn" media="(width < 40rem)" rel="stylesheet" data-target="mobile_theme" data-theme-id="15" data-theme-name="featured topics_阴影"/>
+  <link href="/stylesheets/desktop_theme_21_5f43381c6244d4d29778f0b2e8f33f9a894940a0.css?__ws=forum.trae.cn" media="(width >= 40rem)" rel="stylesheet" data-target="desktop_theme" data-theme-id="21" data-theme-name="dropdown header"/>
+
+    
+    
+        <link rel="alternate nofollow" type="application/rss+xml" title="&#39;【Code with SOLO】ai证件照-简忆——用TRAE SOLO全程辅助全栈开发&#39; 的 RSS Feed" href="https://forum.trae.cn/t/topic/16170.rss" />
+    <meta property="og:site_name" content="TRAE 官方中文社区" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:image" content="https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/0/b/0b40faf14e851b59805e00786ac6279c78eed343_2_460x1024.jpeg" />
+<meta property="og:image" content="https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/0/b/0b40faf14e851b59805e00786ac6279c78eed343_2_460x1024.jpeg" />
+<meta property="og:image:width" content="1220" />
+<meta property="og:image:height" content="2712" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:url" content="https://forum.trae.cn/t/topic/16170" />
+<meta name="twitter:url" content="https://forum.trae.cn/t/topic/16170" />
+<meta property="og:title" content="【Code with SOLO】ai证件照-简忆——用TRAE SOLO全程辅助全栈开发" />
+<meta name="twitter:title" content="【Code with SOLO】ai证件照-简忆——用TRAE SOLO全程辅助全栈开发" />
+<meta property="og:description" content="一、摘要 本项目是一款名为「ai证件照-简忆」的AI证件照微信小程序，支持直接拍摄/相册上传、AI人像抠图、证件照检测、回执办理、换装等功能。开发过程中全程使用 TRAE SOLO 辅助全栈开发，从后端代码修改、前端界面设计到服务器部署，大幅提升了开发效率。  二、背景 我是一名前端开发工程师，负责开发「ai证件照-简忆」这款AI证件照微信小程序。技术栈如下：  • 后端：若依(RuoYi)框架 + Java + Spring Boot  • 前端：UniApp X + Cool-Unix 组件库  • 外部API：可立图AI API（人像抠图、证件照制作/检测/回执/换装）  在开发过程中，需要完成服务器申请与配置、后端接口开发、前端界面设计、小程序端功能实现等全栈工作。本次开发全程借助 TRAE SOLO 辅助，涵盖从环境配置到代码编写、部署上线的完整流程。  三、实践过程 3.1 任务拆解 将整个项目拆解为以下核心模块：  • 服务器环境配置（Java 17、Maven 3.6.3+、Git安装）  • 后端代码开发与部署（若依框架 + 可立图API对接）  • 前端界面设计（首..." />
+<meta name="twitter:description" content="一、摘要 本项目是一款名为「ai证件照-简忆」的AI证件照微信小程序，支持直接拍摄/相册上传、AI人像抠图、证件照检测、回执办理、换装等功能。开发过程中全程使用 TRAE SOLO 辅助全栈开发，从后端代码修改、前端界面设计到服务器部署，大幅提升了开发效率。  二、背景 我是一名前端开发工程师，负责开发「ai证件照-简忆」这款AI证件照微信小程序。技术栈如下：  • 后端：若依(RuoYi)框架 + Java + Spring Boot  • 前端：UniApp X + Cool-Unix 组件库  • 外部API：可立图AI API（人像抠图、证件照制作/检测/回执/换装）  在开发过程中，需要完成服务器申请与配置、后端接口开发、前端界面设计、小程序端功能实现等全栈工作。本次开发全程借助 TRAE SOLO 辅助，涵盖从环境配置到代码编写、部署上线的完整流程。  三、实践过程 3.1 任务拆解 将整个项目拆解为以下核心模块：  • 服务器环境配置（Java 17、Maven 3.6.3+、Git安装）  • 后端代码开发与部署（若依框架 + 可立图API对接）  • 前端界面设计（首..." />
+<meta property="og:article:section" content="SOLO挑战赛专区" />
+<meta property="og:article:section:color" content="0088CC" />
+<meta property="og:article:tag" content="Code-with-SOLO" />
+<meta name="twitter:label1" value="阅读时间" />
+<meta name="twitter:data1" value="1 分钟 🕑" />
+<meta name="twitter:label2" value="赞" />
+<meta name="twitter:data2" value="3 ❤" />
+<meta property="article:published_time" content="2026-05-09T12:59:54+00:00" />
+<meta property="og:ignore_canonical" content="true" />
+
+
+    
+  </head>
+  <body class="crawler ">
+    
+    <header>
+  <a href="/">TRAE 官方中文社区</a>
+</header>
+
+    <div id="main-outlet" class="wrap" role="main">
+        <div id="topic-title">
+    <h1>
+      <a href="/t/topic/16170">【Code with SOLO】ai证件照-简忆——用TRAE SOLO全程辅助全栈开发</a>
+    </h1>
+
+      <div class="topic-category" itemscope itemtype="http://schema.org/BreadcrumbList">
+          <span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+            <a href="/c/35-category/35" class="badge-wrapper bullet" itemprop="item">
+              <span class='badge-category-bg' style='background-color: #0088CC'></span>
+              <span class='badge-category clear-badge'>
+                <span class='category-name' itemprop='name'>SOLO挑战赛专区</span>
+              </span>
+            </a>
+            <meta itemprop="position" content="1" />
+          </span>
+      </div>
+
+      <div class="topic-category">
+        <div class='discourse-tags list-tags'>
+            <a href='https://forum.trae.cn/tag/Code-with-SOLO' class='discourse-tag' rel="tag">Code-with-SOLO</a>
+        </div>
+      </div>
+  </div>
+
+  
+
+    <div itemscope="itemscope" itemtype="http://schema.org/DiscussionForumPosting">
+      <meta itemprop='headline' content='【Code with SOLO】ai证件照-简忆——用TRAE SOLO全程辅助全栈开发'>
+      <link itemprop='url' href='https://forum.trae.cn/t/topic/16170'>
+      <meta itemprop='datePublished' content='2026-05-09T12:59:54Z'>
+      <meta itemprop='keywords' content='Code-with-SOLO'>
+          <meta itemprop='articleSection' content='SOLO挑战赛专区'>
+        <div itemprop='publisher' itemscope itemtype="http://schema.org/Organization">
+          <meta itemprop='name' content='TRAE 官方中文社区'>
+            <div itemprop='logo' itemscope itemtype="http://schema.org/ImageObject">
+              <meta itemprop='url' content='https://trae-forum-cdn.trae.com.cn/prod/original/1X/01bd4a3b72205b995bdb9a553ec95fe74e1badcd.png'>
+            </div>
+        </div>
+
+
+
+          <div id='post_1'  class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://forum.trae.cn/u/深空月球'><span itemprop="name">深空月球</span></a>
+                  <meta itemprop='url' content='https://forum.trae.cn/u/深空月球'>
+                
+              </span>
+
+                <link itemprop="mainEntityOfPage" href="https://forum.trae.cn/t/topic/16170">
+
+                <link itemprop="image" href="https://trae-forum-cdn.trae.com.cn/prod/original/3X/0/b/0b40faf14e851b59805e00786ac6279c78eed343.jpeg">
+
+              <span class="crawler-post-infos">
+                  <time  datetime='2026-05-09T12:59:54Z' class='post-time'>
+                    2026 年5 月 9 日 12:59
+                  </time>
+                  <meta itemprop='dateModified' content='2026-05-09T12:59:54Z'>
+              <span itemprop="position">1</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <h1><a name="p-75964-h-1" class="anchor" href="#p-75964-h-1" aria-label="标题链接"></a><strong>一、摘要</strong></h1>
+<p>本项目是一款名为「ai证件照-简忆」的AI证件照微信小程序，支持直接拍摄/相册上传、AI人像抠图、证件照检测、回执办理、换装等功能。开发过程中全程使用 TRAE SOLO 辅助全栈开发，从后端代码修改、前端界面设计到服务器部署，大幅提升了开发效率。</p>
+<h1><a name="p-75964-h-2" class="anchor" href="#p-75964-h-2" aria-label="标题链接"></a><strong>二、背景</strong></h1>
+<p>我是一名前端开发工程师，负责开发「ai证件照-简忆」这款AI证件照微信小程序。技术栈如下：</p>
+<p>• 后端：若依(RuoYi)框架 + Java + Spring Boot</p>
+<p>• 前端：UniApp X + Cool-Unix 组件库</p>
+<p>• 外部API：可立图AI API（人像抠图、证件照制作/检测/回执/换装）</p>
+<p>在开发过程中，需要完成服务器申请与配置、后端接口开发、前端界面设计、小程序端功能实现等全栈工作。本次开发<strong>全程借助 TRAE SOLO 辅助</strong>，涵盖从环境配置到代码编写、部署上线的完整流程。</p>
+<h1><a name="p-75964-h-3" class="anchor" href="#p-75964-h-3" aria-label="标题链接"></a><strong>三、实践过程</strong></h1>
+<h2><a name="p-75964-h-31-4" class="anchor" href="#p-75964-h-31-4" aria-label="标题链接"></a><strong>3.1 任务拆解</strong></h2>
+<p>将整个项目拆解为以下核心模块：</p>
+<p>• 服务器环境配置（Java 17、Maven 3.6.3+、Git安装）</p>
+<p>• 后端代码开发与部署（若依框架 + 可立图API对接）</p>
+<p>• 前端界面设计（首页、规格选择页、拍摄/上传页）</p>
+<p>• 小程序端功能开发（UniApp X + Cool-Unix组件库）</p>
+<p>• Nginx 反向代理配置（/api/app/aicard/… → 8080端口）</p>
+<p>• 全链路测试与优化</p>
+<h2><a name="p-75964-h-32-trae-solo-5" class="anchor" href="#p-75964-h-32-trae-solo-5" aria-label="标题链接"></a><strong>3.2 使用 TRAE SOLO 的能力</strong></h2>
+<p>在开发过程中，TRAE SOLO 主要提供了以下辅助能力：</p>
+<p>• <strong>代码生成</strong>：根据需求描述自动生成前端组件代码和后端API接口代码</p>
+<p>• <strong>代码修改</strong>：快速修复bug、调整样式、优化逻辑</p>
+<p>• <strong>部署辅助</strong>：提供服务器环境配置和部署流程指导</p>
+<p>• <strong>文档生成</strong>：自动生成接口文档和项目说明</p>
+<h2><a name="p-75964-h-33-6" class="anchor" href="#p-75964-h-33-6" aria-label="标题链接"></a><strong>3.3 关键技术实现</strong></h2>
+<p>• <strong>后端</strong>：采用若依框架，使用 Java + Spring Boot 技术栈，对接可立图API实现核心AI功能</p>
+<p>• <strong>前端</strong>：采用 UniApp X 框架，配合 Cool-Unix 组件库快速搭建UI</p>
+<p>• <strong>外部API</strong>：对接可立图AI API，实现人像抠图、证件照检测、回执办理等核心功能</p>
+<p>• <strong>小程序端</strong>：使用 uni.createCameraContext().takePhoto() 实现真实拍照功能</p>
+<h2><a name="p-75964-h-34-7" class="anchor" href="#p-75964-h-34-7" aria-label="标题链接"></a><strong>3.4 开发过程中的关键步骤</strong></h2>
+<p>• <strong>服务器配置</strong>：通过 TRAE SOLO 获取详细的服务器环境配置步骤，安装 Java 17、Maven 3.6.3+ 等必要组件</p>
+<p>• <strong>后端开发</strong>：在若依框架基础上开发可立图API对接接口，使用 TRAE SOLO 辅助生成接口代码</p>
+<p>• <strong>前端设计</strong>：使用 TRAE SOLO 根据设计需求生成 UniApp X + Cool-Unix 界面代码</p>
+<p>• <strong>联调测试</strong>：通过 TRAE SOLO 辅助排查前后端联调中的问题，优化API调用逻辑</p>
+<h1><a name="p-75964-h-8" class="anchor" href="#p-75964-h-8" aria-label="标题链接"></a><strong>四、成果展示</strong></h1>
+<h2><a name="p-75964-h-41-9" class="anchor" href="#p-75964-h-41-9" aria-label="标题链接"></a><strong>4.1 小程序界面截图</strong></h2>
+<p><strong>首页 — AI证件照主界面</strong></p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://trae-forum-cdn.trae.com.cn/prod/original/3X/0/b/0b40faf14e851b59805e00786ac6279c78eed343.jpeg" data-download-href="/uploads/short-url/1BytfeWkpQluwqqsLTe85mQbHKb.jpeg?dl=1" title="20260509-181051" rel="noopener nofollow ugc"><img src="https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/0/b/0b40faf14e851b59805e00786ac6279c78eed343_2_224x500.jpeg" alt="20260509-181051" data-base62-sha1="1BytfeWkpQluwqqsLTe85mQbHKb" width="224" height="500" srcset="https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/0/b/0b40faf14e851b59805e00786ac6279c78eed343_2_224x500.jpeg, https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/0/b/0b40faf14e851b59805e00786ac6279c78eed343_2_336x750.jpeg 1.5x, https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/0/b/0b40faf14e851b59805e00786ac6279c78eed343_2_448x1000.jpeg 2x" data-dominant-color="DFD8F9"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">20260509-181051</span><span class="informations">1220×2712 202 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://trae-forum-cdn.trae.com.cn/prod/original/3X/c/4/c4e781fb0a8e2d2dbc0daf9fbac89242e24a2360.jpeg" data-download-href="/uploads/short-url/s5TApnjHvJm73L7ol2dV7e01OBG.jpeg?dl=1" title="20260509-181044" rel="noopener nofollow ugc"><img src="https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/c/4/c4e781fb0a8e2d2dbc0daf9fbac89242e24a2360_2_224x500.jpeg" alt="20260509-181044" data-base62-sha1="s5TApnjHvJm73L7ol2dV7e01OBG" width="224" height="500" srcset="https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/c/4/c4e781fb0a8e2d2dbc0daf9fbac89242e24a2360_2_224x500.jpeg, https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/c/4/c4e781fb0a8e2d2dbc0daf9fbac89242e24a2360_2_336x750.jpeg 1.5x, https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/c/4/c4e781fb0a8e2d2dbc0daf9fbac89242e24a2360_2_448x1000.jpeg 2x" data-dominant-color="F3F5FB"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">20260509-181044</span><span class="informations">1220×2712 89.7 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://trae-forum-cdn.trae.com.cn/prod/original/3X/d/8/d85afa8ec1a206089886e634d9fadd5a8ed558ad.jpeg" data-download-href="/uploads/short-url/uRY3o9qOdBqVoKabDao8tGDes9f.jpeg?dl=1" title="20260509-181038" rel="noopener nofollow ugc"><img src="https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/d/8/d85afa8ec1a206089886e634d9fadd5a8ed558ad_2_224x500.jpeg" alt="20260509-181038" data-base62-sha1="uRY3o9qOdBqVoKabDao8tGDes9f" width="224" height="500" srcset="https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/d/8/d85afa8ec1a206089886e634d9fadd5a8ed558ad_2_224x500.jpeg, https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/d/8/d85afa8ec1a206089886e634d9fadd5a8ed558ad_2_336x750.jpeg 1.5x, https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/d/8/d85afa8ec1a206089886e634d9fadd5a8ed558ad_2_448x1000.jpeg 2x" data-dominant-color="EDECFA"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">20260509-181038</span><span class="informations">1220×2712 177 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://trae-forum-cdn.trae.com.cn/prod/original/3X/b/4/b4003a3c65a3fe4e6efada2ee1b9ed5c305fbbe9.jpeg" data-download-href="/uploads/short-url/pGmqMQLxbZeLUwleHrPWIuqkIZP.jpeg?dl=1" title="20260509-181028" rel="noopener nofollow ugc"><img src="https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/b/4/b4003a3c65a3fe4e6efada2ee1b9ed5c305fbbe9_2_139x500.jpeg" alt="20260509-181028" data-base62-sha1="pGmqMQLxbZeLUwleHrPWIuqkIZP" width="139" height="500" srcset="https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/b/4/b4003a3c65a3fe4e6efada2ee1b9ed5c305fbbe9_2_139x500.jpeg, https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/b/4/b4003a3c65a3fe4e6efada2ee1b9ed5c305fbbe9_2_208x750.jpeg 1.5x, https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/b/4/b4003a3c65a3fe4e6efada2ee1b9ed5c305fbbe9_2_278x1000.jpeg 2x" data-dominant-color="DFD3E1"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">20260509-181028</span><span class="informations">1220×4359 366 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<h2><a name="p-75964-h-42-trae-solo-10" class="anchor" href="#p-75964-h-42-trae-solo-10" aria-label="标题链接"></a><strong>4.2 TRAE SOLO 代码生成界面</strong></h2>
+<p><strong>使用 TRAE SOLO 进行代码生成和修改</strong></p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://trae-forum-cdn.trae.com.cn/prod/original/3X/d/8/d8485d59d7fc394a7acef2da75bdd82e6839f990.png" data-download-href="/uploads/short-url/uRkaNvoCCcBrHay99kOBHseBqE0.png?dl=1" title="20260509-201804" rel="noopener nofollow ugc"><img src="https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/d/8/d8485d59d7fc394a7acef2da75bdd82e6839f990_2_690x366.png" alt="20260509-201804" data-base62-sha1="uRkaNvoCCcBrHay99kOBHseBqE0" width="690" height="366" srcset="https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/d/8/d8485d59d7fc394a7acef2da75bdd82e6839f990_2_690x366.png, https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/d/8/d8485d59d7fc394a7acef2da75bdd82e6839f990_2_1035x549.png 1.5x, https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/d/8/d8485d59d7fc394a7acef2da75bdd82e6839f990_2_1380x732.png 2x" data-dominant-color="212224"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">20260509-201804</span><span class="informations">1918×1020 126 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://trae-forum-cdn.trae.com.cn/prod/original/3X/2/a/2a20bc42fb316a98c31e435fdd385232767e999c.png" data-download-href="/uploads/short-url/60GbIBBZN4GobTLgulwrER73y7G.png?dl=1" title="image_316171823055998" rel="noopener nofollow ugc"><img src="https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/2/a/2a20bc42fb316a98c31e435fdd385232767e999c_2_690x366.png" alt="image_316171823055998" data-base62-sha1="60GbIBBZN4GobTLgulwrER73y7G" width="690" height="366" srcset="https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/2/a/2a20bc42fb316a98c31e435fdd385232767e999c_2_690x366.png, https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/2/a/2a20bc42fb316a98c31e435fdd385232767e999c_2_1035x549.png 1.5x, https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/2/a/2a20bc42fb316a98c31e435fdd385232767e999c_2_1380x732.png 2x" data-dominant-color="242526"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">image_316171823055998</span><span class="informations">1918×1020 190 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://trae-forum-cdn.trae.com.cn/prod/original/3X/c/1/c11190605f1a9f5a342a87916d21af342affb5f6.png" data-download-href="/uploads/short-url/rxXMvEXGcHmsc0y8PO0gU9jGz6S.png?dl=1" title="20260509-201849" rel="noopener nofollow ugc"><img src="https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/c/1/c11190605f1a9f5a342a87916d21af342affb5f6_2_690x366.png" alt="20260509-201849" data-base62-sha1="rxXMvEXGcHmsc0y8PO0gU9jGz6S" width="690" height="366" srcset="https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/c/1/c11190605f1a9f5a342a87916d21af342affb5f6_2_690x366.png, https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/c/1/c11190605f1a9f5a342a87916d21af342affb5f6_2_1035x549.png 1.5x, https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/c/1/c11190605f1a9f5a342a87916d21af342affb5f6_2_1380x732.png 2x" data-dominant-color="212C2B"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">20260509-201849</span><span class="informations">1918×1020 168 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://trae-forum-cdn.trae.com.cn/prod/original/3X/9/1/918b1c4f15e1a8cd7c0cf4c06f2fd67cf949269b.png" data-download-href="/uploads/short-url/kLxh7WXnTFoefvbUmxzadIeWyCf.png?dl=1" title="20260509-201843" rel="noopener nofollow ugc"><img src="https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/9/1/918b1c4f15e1a8cd7c0cf4c06f2fd67cf949269b_2_690x366.png" alt="20260509-201843" data-base62-sha1="kLxh7WXnTFoefvbUmxzadIeWyCf" width="690" height="366" srcset="https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/9/1/918b1c4f15e1a8cd7c0cf4c06f2fd67cf949269b_2_690x366.png, https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/9/1/918b1c4f15e1a8cd7c0cf4c06f2fd67cf949269b_2_1035x549.png 1.5x, https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/9/1/918b1c4f15e1a8cd7c0cf4c06f2fd67cf949269b_2_1380x732.png 2x" data-dominant-color="282A2A"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">20260509-201843</span><span class="informations">1918×1020 176 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://trae-forum-cdn.trae.com.cn/prod/original/3X/d/e/de7b1358def57a5279f847ef9efe59b1a7c02e61.png" data-download-href="/uploads/short-url/vK9Gzs9Ucs0pSJizYr8SMax3qdr.png?dl=1" title="20260509-201836" rel="noopener nofollow ugc"><img src="https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/d/e/de7b1358def57a5279f847ef9efe59b1a7c02e61_2_690x366.png" alt="20260509-201836" data-base62-sha1="vK9Gzs9Ucs0pSJizYr8SMax3qdr" width="690" height="366" srcset="https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/d/e/de7b1358def57a5279f847ef9efe59b1a7c02e61_2_690x366.png, https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/d/e/de7b1358def57a5279f847ef9efe59b1a7c02e61_2_1035x549.png 1.5x, https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/d/e/de7b1358def57a5279f847ef9efe59b1a7c02e61_2_1380x732.png 2x" data-dominant-color="212325"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">20260509-201836</span><span class="informations">1918×1020 151 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://trae-forum-cdn.trae.com.cn/prod/original/3X/4/7/47a7075942809202f0d3faa13a1a52bb3f37e6c7.png" data-download-href="/uploads/short-url/adRKYNSFgDBxY4jmY11ddLzt7Lx.png?dl=1" title="20260509-201829" rel="noopener nofollow ugc"><img src="https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/4/7/47a7075942809202f0d3faa13a1a52bb3f37e6c7_2_690x366.png" alt="20260509-201829" data-base62-sha1="adRKYNSFgDBxY4jmY11ddLzt7Lx" width="690" height="366" srcset="https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/4/7/47a7075942809202f0d3faa13a1a52bb3f37e6c7_2_690x366.png, https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/4/7/47a7075942809202f0d3faa13a1a52bb3f37e6c7_2_1035x549.png 1.5x, https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/4/7/47a7075942809202f0d3faa13a1a52bb3f37e6c7_2_1380x732.png 2x" data-dominant-color="222325"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">20260509-201829</span><span class="informations">1918×1020 162 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://trae-forum-cdn.trae.com.cn/prod/original/3X/b/9/b9bc135ae8f1c39b1e1e824044bc14e673045b91.png" data-download-href="/uploads/short-url/qv5huCIDWAYcYstfvIx1eHsxx73.png?dl=1" title="20260509-201824" rel="noopener nofollow ugc"><img src="https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/b/9/b9bc135ae8f1c39b1e1e824044bc14e673045b91_2_690x366.png" alt="20260509-201824" data-base62-sha1="qv5huCIDWAYcYstfvIx1eHsxx73" width="690" height="366" srcset="https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/b/9/b9bc135ae8f1c39b1e1e824044bc14e673045b91_2_690x366.png, https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/b/9/b9bc135ae8f1c39b1e1e824044bc14e673045b91_2_1035x549.png 1.5x, https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/b/9/b9bc135ae8f1c39b1e1e824044bc14e673045b91_2_1380x732.png 2x" data-dominant-color="212325"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">20260509-201824</span><span class="informations">1918×1020 112 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://trae-forum-cdn.trae.com.cn/prod/original/3X/a/f/af47fc7abd128a5fccb3d0f4e416546d5460c443.png" data-download-href="/uploads/short-url/p0BMNOFqjqMEHYOiFddwZZZC0kH.png?dl=1" title="20260509-201818" rel="noopener nofollow ugc"><img src="https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/a/f/af47fc7abd128a5fccb3d0f4e416546d5460c443_2_690x366.png" alt="20260509-201818" data-base62-sha1="p0BMNOFqjqMEHYOiFddwZZZC0kH" width="690" height="366" srcset="https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/a/f/af47fc7abd128a5fccb3d0f4e416546d5460c443_2_690x366.png, https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/a/f/af47fc7abd128a5fccb3d0f4e416546d5460c443_2_1035x549.png 1.5x, https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/a/f/af47fc7abd128a5fccb3d0f4e416546d5460c443_2_1380x732.png 2x" data-dominant-color="202124"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">20260509-201818</span><span class="informations">1918×1020 101 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://trae-forum-cdn.trae.com.cn/prod/original/3X/2/8/283752109c5b99f87f79e911e3b6557758fb7e9f.png" data-download-href="/uploads/short-url/5JLCBdaZcIz39nAgvLprMrQ2UXB.png?dl=1" title="20260509-201811" rel="noopener nofollow ugc"><img src="https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/2/8/283752109c5b99f87f79e911e3b6557758fb7e9f_2_690x366.png" alt="20260509-201811" data-base62-sha1="5JLCBdaZcIz39nAgvLprMrQ2UXB" width="690" height="366" srcset="https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/2/8/283752109c5b99f87f79e911e3b6557758fb7e9f_2_690x366.png, https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/2/8/283752109c5b99f87f79e911e3b6557758fb7e9f_2_1035x549.png 1.5x, https://trae-forum-cdn.trae.com.cn/prod/optimized/3X/2/8/283752109c5b99f87f79e911e3b6557758fb7e9f_2_1380x732.png 2x" data-dominant-color="222425"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">20260509-201811</span><span class="informations">1918×1020 165 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<h1><a name="p-75964-h-11" class="anchor" href="#p-75964-h-11" aria-label="标题链接"></a><strong>五、效果与总结</strong></h1>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://trae-forum-cdn.trae.com.cn/prod/original/3X/a/5/a543bc810d19f5adf4459141466dd240102f302d.jpeg" data-download-href="/uploads/short-url/nzZUeMH0AGYUy81WTtiGHBWzeCp.jpeg?dl=1" title="gh_5e299c6bb86c_344" rel="noopener nofollow ugc"><img src="https://trae-forum-cdn.trae.com.cn/prod/original/3X/a/5/a543bc810d19f5adf4459141466dd240102f302d.jpeg" alt="gh_5e299c6bb86c_344" data-base62-sha1="nzZUeMH0AGYUy81WTtiGHBWzeCp" width="344" height="344"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">gh_5e299c6bb86c_344</span><span class="informations">344×344 59.5 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<h2><a name="p-75964-h-51-12" class="anchor" href="#p-75964-h-51-12" aria-label="标题链接"></a><strong>5.1 提效效果</strong></h2>
+<p>通过使用 TRAE SOLO 辅助开发，开发效率得到显著提升：</p>
+<p>• <strong>前端界面设计</strong>：原本需要数天的界面开发工作量，通过 TRAE SOLO 的代码生成能力大幅缩短</p>
+<p>• <strong>后端接口开发</strong>：若依框架与可立图API的对接代码通过 TRAE SOLO 快速生成</p>
+<p>• <strong>服务器部署</strong>：从环境配置到项目部署的完整流程通过 TRAE SOLO 的指导顺利完成</p>
+<p>• <strong>问题排查</strong>：开发过程中遇到的bug通过 TRAE SOLO 快速定位和修复</p>
+<h2><a name="p-75964-h-52-13" class="anchor" href="#p-75964-h-52-13" aria-label="标题链接"></a><strong>5.2 可复用经验</strong></h2>
+<p>本次开发中积累的经验可以复用于其他 UniApp X 项目的开发：</p>
+<p>• 使用 TRAE SOLO 可以快速生成基于 Cool-Unix 组件的界面代码</p>
+<p>• 对接外部API时，可让 SOLO 辅助生成接口封装代码</p>
+<p>• 服务器部署流程可通过 SOLO 获取详细的操作步骤</p>
+<p>• 全栈开发中，SOLO 可以同时辅助前后端代码的编写</p>
+<h2><a name="p-75964-h-53-14" class="anchor" href="#p-75964-h-53-14" aria-label="标题链接"></a><strong>5.3 总结</strong></h2>
+<p>本次AI证件照小程序的开发全程借助 TRAE SOLO 辅助，从需求分析到最终上线，TRAE SOLO 在代码生成、bug修复、部署指导等环节提供了全方位的辅助。通过合理利用 AI 编程工具，可以大幅提升全栈开发的效率和体验。</p>
+<p><strong>补充说明</strong></p>
+<p>本项目自本次赛事开启首日便完成报名，然而在项目推进过程中，因域名备案、小程序备案流程耗时较长，导致项目的上线进度有所拖延。</p>
+<p>目前项目核心功能仍在完善中，尚未完全开发完毕，在此也希望能得到各位前辈与伙伴的指导与建议，帮助我们更好地推进项目落地与优化。</p>
+            </div>
+
+              <div itemprop="interactionStatistic" itemscope="itemscope" itemtype="http://schema.org/InteractionCounter">
+                  <meta itemprop="interactionType" content="http://schema.org/LikeAction"/>
+                  <meta itemprop="userInteractionCount" content="0" />
+                <span class='post-likes'></span>
+              </div>
+
+
+            
+
+
+          </div>
+          <div id='post_2' itemprop="comment" itemscope="itemscope" itemtype="http://schema.org/Comment" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://forum.trae.cn/u/用户52888'><span itemprop="name">用户52888</span></a>
+                  <meta itemprop='url' content='https://forum.trae.cn/u/用户52888'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2026-05-09T13:05:58Z' class='post-time'>
+                    2026 年5 月 9 日 13:05
+                  </time>
+                  <meta itemprop='dateModified' content='2026-05-09T13:05:58Z'>
+              <span itemprop="position">2</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>有点厉害</p>
+<p>强强强</p>
+            </div>
+
+              <div itemprop="interactionStatistic" itemscope="itemscope" itemtype="http://schema.org/InteractionCounter">
+                  <meta itemprop="interactionType" content="http://schema.org/LikeAction"/>
+                  <meta itemprop="userInteractionCount" content="2" />
+                <span class='post-likes'>2 个赞</span>
+              </div>
+
+
+            
+
+
+          </div>
+          <div id='post_3' itemprop="comment" itemscope="itemscope" itemtype="http://schema.org/Comment" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://forum.trae.cn/u/用户52894'><span itemprop="name">用户52894</span></a>
+                  <meta itemprop='url' content='https://forum.trae.cn/u/用户52894'>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2026-05-09T13:11:33Z' class='post-time'>
+                    2026 年5 月 9 日 13:11
+                  </time>
+                  <meta itemprop='dateModified' content='2026-05-09T13:11:33Z'>
+              <span itemprop="position">3</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>很好的创意，还需完善</p>
+            </div>
+
+              <div itemprop="interactionStatistic" itemscope="itemscope" itemtype="http://schema.org/InteractionCounter">
+                  <meta itemprop="interactionType" content="http://schema.org/LikeAction"/>
+                  <meta itemprop="userInteractionCount" content="1" />
+                <span class='post-likes'>1 个赞</span>
+              </div>
+
+
+            
+
+
+          </div>
+
+    </div>
+
+
+    
+
+
+
+
+    </div>
+    <footer class="container wrap">
+  <nav class='crawler-nav'>
+    <ul>
+      <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+        <span itemprop='name'>
+          <a href='/' itemprop="url">首页 </a>
+        </span>
+      </li>
+      <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+        <span itemprop='name'>
+          <a href='/categories' itemprop="url">类别 </a>
+        </span>
+      </li>
+      <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+        <span itemprop='name'>
+          <a href='/guidelines' itemprop="url">准则 </a>
+        </span>
+      </li>
+    </ul>
+  </nav>
+  <p class='powered-by-link'>由 <a href="https://www.discourse.org">Discourse</a> 提供技术支持，启用 JavaScript 以获得最佳体验</p>
+</footer>
+
+    
+    
+  </body>
+  
+</html>
