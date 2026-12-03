@@ -1,5 +1,23 @@
 [
   {
+    "version": "v2026.12.03.2",
+    "released_at": "2026-12-03T20:16:06.892358+08:00",
+    "data_check_date": "2026-12-03",
+    "counts": {
+      "iOS / watchOS": 17366,
+      "微信小程序": 291,
+      "Web / Product Hunt": 185
+    },
+    "rank_records": 660,
+    "notes": "新增30项小程序（23项开发者一手命名案例：14工具、9小游戏），共291项；新增60条日榜记录共660条；补齐周/月榜榜期、AppID与发行商；增加每周新增、版本选择、榜单快照比较及付费证据分层。本轮同日周/月榜位次均未变，不能推断周增长；未证实独立工具高直接付费转化。",
+    "hashes": {
+      "sources.json": "e9ed9b61a7706bfb7746ff040d705eefa76df231e2f1e4630ac07ddea6c46f11",
+      "demand.json": "9a46f1f3a2aeaf1f81e5dbf67e33b8713473dc744d46dcb0cf8cd3b2c4d0ef71",
+      "changes.json": "824f6e1f9c49f38daf942f6d756dee2202693b9991d2d29fb28d7ae40925fea0",
+      "round.json": "2b419d0ac462d6c4dc9f6225fd057afa157cb86aa5fc55b9a30d5b81b63e8d89"
+    }
+  },
+  {
     "version": "v2026.12.03.1",
     "released_at": "2026-12-03T17:13:19.677270+08:00",
     "data_check_date": "2026-12-03",
