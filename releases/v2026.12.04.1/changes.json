@@ -1,0 +1,903 @@
+{
+  "version": "v2026.12.04.1",
+  "date": "2026-12-04",
+  "previous_version": "v2026.12.03.2",
+  "week_key": "2026-W49",
+  "round_label": "每周五巡检／同周第三轮",
+  "added": [
+    "松果专注力训练",
+    "睡前故事来啦",
+    "画地为牢大作战",
+    "叮叮运动计时器",
+    "随手词卡",
+    "牌友迹",
+    "易报销助手",
+    "羽球轮转记分助手",
+    "无限堆叠"
+  ],
+  "updated": [
+    "点点合数",
+    "fun16工具集合",
+    "捞火锅啊",
+    "羊了个羊：星球",
+    "沉浸式清洁达人",
+    "腾讯欢乐斗地主",
+    "QQ经典农场",
+    "甄嬛传：归来",
+    "疯狂收杂物",
+    "抓大鹅",
+    "一箭又一箭",
+    "老司机花式停车",
+    "开心消消乐",
+    "拼图我最行",
+    "向末日开炮",
+    "不停找找找",
+    "欢乐麻将",
+    "天天斗地主真人版",
+    "天天象棋",
+    "砖了个砖",
+    "跳一跳",
+    "赵云与阿斗",
+    "三国：冰河时代",
+    "向僵尸开炮",
+    "灵画师",
+    "镇魂街：破晓",
+    "我叫MT：崛起",
+    "青云诀之伏魔",
+    "梦幻消除战",
+    "向往的生活",
+    "浪漫餐厅",
+    "我在古代有座城",
+    "无尽冬日",
+    "疯狂水世界",
+    "我的花园世界",
+    "奔奔王国",
+    "工匠小能手",
+    "永远的蔚蓝星球",
+    "武侠大明星",
+    "打个螺丝",
+    "几何大作战",
+    "上个了车",
+    "解压闯一关",
+    "指尖快消",
+    "猪了个猪",
+    "对子乐消消",
+    "掼蛋",
+    "益智闯一关",
+    "整理师竞争",
+    "看谁先上车",
+    "砸墙模拟器小游戏",
+    "吸管吸干海水",
+    "动物搬搬砖",
+    "灾难模拟器游戏",
+    "砸墙模拟器手游",
+    "上课偷吃作弊模拟器",
+    "造化仙府",
+    "保卫向日葵",
+    "跃动小子",
+    "空格之境",
+    "解压打毛线",
+    "躺平发育",
+    "一找一个准",
+    "通关八百关",
+    "九霄仙府",
+    "上课偷吃模拟器",
+    "永夜起源",
+    "精英军团",
+    "原始征途",
+    "草料二维码"
+  ],
+  "added_count": 9,
+  "curated_count": 10,
+  "curated_tools": 7,
+  "curated_games": 3,
+  "new_board_records": 60,
+  "comparisons": [
+    {
+      "cadence": "日榜",
+      "kind": "小游戏人气榜",
+      "period": "2026-12-04",
+      "previous_version": "v2026.12.03.2",
+      "status": "相邻采集榜期比较（公开前20）",
+      "previous_period": "2026-12-03",
+      "entered": [],
+      "exited": [],
+      "moves": [],
+      "unchanged": 20,
+      "url": "https://rank.gravity-engine.com/wechat/day/"
+    },
+    {
+      "cadence": "日榜",
+      "kind": "小游戏畅销榜",
+      "period": "2026-12-04",
+      "previous_version": "v2026.12.03.2",
+      "status": "相邻采集榜期比较（公开前20）",
+      "previous_period": "2026-12-03",
+      "entered": [],
+      "exited": [],
+      "moves": [],
+      "unchanged": 20,
+      "url": "https://rank.gravity-engine.com/wechat/day/"
+    },
+    {
+      "cadence": "日榜",
+      "kind": "小游戏畅玩榜",
+      "period": "2026-12-04",
+      "previous_version": "v2026.12.03.2",
+      "status": "相邻采集榜期比较（公开前20）",
+      "previous_period": "2026-12-03",
+      "entered": [
+        "老司机花式停车"
+      ],
+      "exited": [
+        "消了个球"
+      ],
+      "moves": [
+        {
+          "name": "抓大鹅",
+          "old": 6,
+          "new": 5,
+          "delta": 1
+        },
+        {
+          "name": "赵云与阿斗",
+          "old": 5,
+          "new": 6,
+          "delta": -1
+        },
+        {
+          "name": "对子乐消消",
+          "old": 15,
+          "new": 16,
+          "delta": -1
+        },
+        {
+          "name": "益智闯一关",
+          "old": 16,
+          "new": 18,
+          "delta": -2
+        }
+      ],
+      "unchanged": 15,
+      "url": "https://rank.gravity-engine.com/wechat/day/"
+    },
+    {
+      "cadence": "周榜",
+      "kind": "小游戏人气榜",
+      "period": "2026-11-23 至 2026-11-29",
+      "previous_version": "v2026.12.03.2",
+      "status": "同榜期复核，非周环比",
+      "previous_period": "2026-11-23 至 2026-11-29",
+      "entered": [],
+      "exited": [],
+      "moves": [],
+      "unchanged": 20,
+      "url": "https://rank.gravity-engine.com/wechat/week/"
+    },
+    {
+      "cadence": "周榜",
+      "kind": "小游戏畅销榜",
+      "period": "2026-11-23 至 2026-11-29",
+      "previous_version": "v2026.12.03.2",
+      "status": "同榜期复核，非周环比",
+      "previous_period": "2026-11-23 至 2026-11-29",
+      "entered": [],
+      "exited": [],
+      "moves": [],
+      "unchanged": 20,
+      "url": "https://rank.gravity-engine.com/wechat/week/"
+    },
+    {
+      "cadence": "周榜",
+      "kind": "小游戏畅玩榜",
+      "period": "2026-11-23 至 2026-11-29",
+      "previous_version": "v2026.12.03.2",
+      "status": "同榜期复核，非周环比",
+      "previous_period": "2026-11-23 至 2026-11-29",
+      "entered": [],
+      "exited": [],
+      "moves": [],
+      "unchanged": 20,
+      "url": "https://rank.gravity-engine.com/wechat/week/"
+    },
+    {
+      "cadence": "月榜",
+      "kind": "小游戏人气榜",
+      "period": "2026-11",
+      "previous_version": "v2026.12.03.2",
+      "status": "同榜期复核，非周环比",
+      "previous_period": "2026-11",
+      "entered": [],
+      "exited": [],
+      "moves": [],
+      "unchanged": 20,
+      "url": "https://rank.gravity-engine.com/wechat/month/"
+    },
+    {
+      "cadence": "月榜",
+      "kind": "小游戏畅销榜",
+      "period": "2026-11",
+      "previous_version": "v2026.12.03.2",
+      "status": "同榜期复核，非周环比",
+      "previous_period": "2026-11",
+      "entered": [],
+      "exited": [],
+      "moves": [],
+      "unchanged": 20,
+      "url": "https://rank.gravity-engine.com/wechat/month/"
+    },
+    {
+      "cadence": "月榜",
+      "kind": "小游戏畅玩榜",
+      "period": "2026-11",
+      "previous_version": "v2026.12.03.2",
+      "status": "同榜期复核，非周环比",
+      "previous_period": "2026-11",
+      "entered": [],
+      "exited": [],
+      "moves": [],
+      "unchanged": 20,
+      "url": "https://rank.gravity-engine.com/wechat/month/"
+    }
+  ],
+  "shortlist": [
+    {
+      "name": "向僵尸开炮",
+      "periods": [
+        {
+          "cadence": "日榜",
+          "period": "2026-12-04",
+          "rank": 2,
+          "url": "https://rank.gravity-engine.com/wechat/day/"
+        },
+        {
+          "cadence": "周榜",
+          "period": "2026-11-23 至 2026-11-29",
+          "rank": 1,
+          "url": "https://rank.gravity-engine.com/wechat/week/"
+        },
+        {
+          "cadence": "月榜",
+          "period": "2026-11",
+          "rank": 1,
+          "url": "https://rank.gravity-engine.com/wechat/month/"
+        }
+      ],
+      "publisher": "海南盛昌网络科技有限公司",
+      "reason": "日／周／月畅销榜均前10",
+      "identity": "公司发行；独立开发者身份未证实",
+      "payment": "相对付费需求候选；无可核实金额／付费率"
+    },
+    {
+      "name": "三国：冰河时代",
+      "periods": [
+        {
+          "cadence": "日榜",
+          "period": "2026-12-04",
+          "rank": 1,
+          "url": "https://rank.gravity-engine.com/wechat/day/"
+        },
+        {
+          "cadence": "周榜",
+          "period": "2026-11-23 至 2026-11-29",
+          "rank": 2,
+          "url": "https://rank.gravity-engine.com/wechat/week/"
+        },
+        {
+          "cadence": "月榜",
+          "period": "2026-11",
+          "rank": 2,
+          "url": "https://rank.gravity-engine.com/wechat/month/"
+        }
+      ],
+      "publisher": "欢游互动（北京）科技有限公司",
+      "reason": "日／周／月畅销榜均前10",
+      "identity": "公司发行；独立开发者身份未证实",
+      "payment": "相对付费需求候选；无可核实金额／付费率"
+    },
+    {
+      "name": "向末日开炮",
+      "periods": [
+        {
+          "cadence": "日榜",
+          "period": "2026-12-04",
+          "rank": 4,
+          "url": "https://rank.gravity-engine.com/wechat/day/"
+        },
+        {
+          "cadence": "周榜",
+          "period": "2026-11-23 至 2026-11-29",
+          "rank": 5,
+          "url": "https://rank.gravity-engine.com/wechat/week/"
+        },
+        {
+          "cadence": "月榜",
+          "period": "2026-11",
+          "rank": 3,
+          "url": "https://rank.gravity-engine.com/wechat/month/"
+        }
+      ],
+      "publisher": "海南易多量科技有限公司",
+      "reason": "日／周／月畅销榜均前10",
+      "identity": "公司发行；独立开发者身份未证实",
+      "payment": "相对付费需求候选；无可核实金额／付费率"
+    },
+    {
+      "name": "我叫MT：崛起",
+      "periods": [
+        {
+          "cadence": "日榜",
+          "period": "2026-12-04",
+          "rank": 6,
+          "url": "https://rank.gravity-engine.com/wechat/day/"
+        },
+        {
+          "cadence": "周榜",
+          "period": "2026-11-23 至 2026-11-29",
+          "rank": 4,
+          "url": "https://rank.gravity-engine.com/wechat/week/"
+        },
+        {
+          "cadence": "月榜",
+          "period": "2026-11",
+          "rank": 4,
+          "url": "https://rank.gravity-engine.com/wechat/month/"
+        }
+      ],
+      "publisher": "海南祺曜互动娱乐有限公司",
+      "reason": "日／周／月畅销榜均前10",
+      "identity": "公司发行；独立开发者身份未证实",
+      "payment": "相对付费需求候选；无可核实金额／付费率"
+    },
+    {
+      "name": "无尽冬日",
+      "periods": [
+        {
+          "cadence": "日榜",
+          "period": "2026-12-04",
+          "rank": 13,
+          "url": "https://rank.gravity-engine.com/wechat/day/"
+        },
+        {
+          "cadence": "周榜",
+          "period": "2026-11-23 至 2026-11-29",
+          "rank": 3,
+          "url": "https://rank.gravity-engine.com/wechat/week/"
+        },
+        {
+          "cadence": "月榜",
+          "period": "2026-11",
+          "rank": 5,
+          "url": "https://rank.gravity-engine.com/wechat/month/"
+        }
+      ],
+      "publisher": "点点互动（北京）科技有限公司",
+      "reason": "多周期畅销榜上榜",
+      "identity": "公司发行；独立开发者身份未证实",
+      "payment": "相对付费需求候选；无可核实金额／付费率"
+    },
+    {
+      "name": "浪漫餐厅",
+      "periods": [
+        {
+          "cadence": "日榜",
+          "period": "2026-12-04",
+          "rank": 10,
+          "url": "https://rank.gravity-engine.com/wechat/day/"
+        },
+        {
+          "cadence": "周榜",
+          "period": "2026-11-23 至 2026-11-29",
+          "rank": 7,
+          "url": "https://rank.gravity-engine.com/wechat/week/"
+        },
+        {
+          "cadence": "月榜",
+          "period": "2026-11",
+          "rank": 6,
+          "url": "https://rank.gravity-engine.com/wechat/month/"
+        }
+      ],
+      "publisher": "北京柠檬微趣科技股份有限公司",
+      "reason": "日／周／月畅销榜均前10",
+      "identity": "公司发行；独立开发者身份未证实",
+      "payment": "相对付费需求候选；无可核实金额／付费率"
+    },
+    {
+      "name": "梦幻消除战",
+      "periods": [
+        {
+          "cadence": "日榜",
+          "period": "2026-12-04",
+          "rank": 8,
+          "url": "https://rank.gravity-engine.com/wechat/day/"
+        },
+        {
+          "cadence": "周榜",
+          "period": "2026-11-23 至 2026-11-29",
+          "rank": 8,
+          "url": "https://rank.gravity-engine.com/wechat/week/"
+        },
+        {
+          "cadence": "月榜",
+          "period": "2026-11",
+          "rank": 9,
+          "url": "https://rank.gravity-engine.com/wechat/month/"
+        }
+      ],
+      "publisher": "广州喜势网络科技有限公司",
+      "reason": "日／周／月畅销榜均前10",
+      "identity": "公司发行；独立开发者身份未证实",
+      "payment": "相对付费需求候选；无可核实金额／付费率"
+    },
+    {
+      "name": "向往的生活",
+      "periods": [
+        {
+          "cadence": "日榜",
+          "period": "2026-12-04",
+          "rank": 9,
+          "url": "https://rank.gravity-engine.com/wechat/day/"
+        },
+        {
+          "cadence": "周榜",
+          "period": "2026-11-23 至 2026-11-29",
+          "rank": 9,
+          "url": "https://rank.gravity-engine.com/wechat/week/"
+        },
+        {
+          "cadence": "月榜",
+          "period": "2026-11",
+          "rank": 8,
+          "url": "https://rank.gravity-engine.com/wechat/month/"
+        }
+      ],
+      "publisher": "深圳市必凡娱乐科技有限公司",
+      "reason": "日／周／月畅销榜均前10",
+      "identity": "公司发行；独立开发者身份未证实",
+      "payment": "相对付费需求候选；无可核实金额／付费率"
+    },
+    {
+      "name": "灵画师",
+      "periods": [
+        {
+          "cadence": "日榜",
+          "period": "2026-12-04",
+          "rank": 3,
+          "url": "https://rank.gravity-engine.com/wechat/day/"
+        },
+        {
+          "cadence": "周榜",
+          "period": "2026-11-23 至 2026-11-29",
+          "rank": 14,
+          "url": "https://rank.gravity-engine.com/wechat/week/"
+        },
+        {
+          "cadence": "月榜",
+          "period": "2026-11",
+          "rank": 10,
+          "url": "https://rank.gravity-engine.com/wechat/month/"
+        }
+      ],
+      "publisher": "广州光游网络科技有限公司",
+      "reason": "多周期畅销榜上榜",
+      "identity": "公司发行；独立开发者身份未证实",
+      "payment": "相对付费需求候选；无可核实金额／付费率"
+    },
+    {
+      "name": "我的花园世界",
+      "periods": [
+        {
+          "cadence": "日榜",
+          "period": "2026-12-04",
+          "rank": 15,
+          "url": "https://rank.gravity-engine.com/wechat/day/"
+        },
+        {
+          "cadence": "周榜",
+          "period": "2026-11-23 至 2026-11-29",
+          "rank": 6,
+          "url": "https://rank.gravity-engine.com/wechat/week/"
+        },
+        {
+          "cadence": "月榜",
+          "period": "2026-11",
+          "rank": 11,
+          "url": "https://rank.gravity-engine.com/wechat/month/"
+        }
+      ],
+      "publisher": "厦门麟贝互娱科技有限公司",
+      "reason": "多周期畅销榜上榜",
+      "identity": "公司发行；独立开发者身份未证实",
+      "payment": "相对付费需求候选；无可核实金额／付费率"
+    },
+    {
+      "name": "疯狂水世界",
+      "periods": [
+        {
+          "cadence": "日榜",
+          "period": "2026-12-04",
+          "rank": 14,
+          "url": "https://rank.gravity-engine.com/wechat/day/"
+        },
+        {
+          "cadence": "周榜",
+          "period": "2026-11-23 至 2026-11-29",
+          "rank": 12,
+          "url": "https://rank.gravity-engine.com/wechat/week/"
+        },
+        {
+          "cadence": "月榜",
+          "period": "2026-11",
+          "rank": 7,
+          "url": "https://rank.gravity-engine.com/wechat/month/"
+        }
+      ],
+      "publisher": "益世界网络科技有限公司",
+      "reason": "多周期畅销榜上榜",
+      "identity": "公司发行；独立开发者身份未证实",
+      "payment": "相对付费需求候选；无可核实金额／付费率"
+    },
+    {
+      "name": "青云诀之伏魔",
+      "periods": [
+        {
+          "cadence": "日榜",
+          "period": "2026-12-04",
+          "rank": 7,
+          "url": "https://rank.gravity-engine.com/wechat/day/"
+        },
+        {
+          "cadence": "周榜",
+          "period": "2026-11-23 至 2026-11-29",
+          "rank": 18,
+          "url": "https://rank.gravity-engine.com/wechat/week/"
+        },
+        {
+          "cadence": "月榜",
+          "period": "2026-11",
+          "rank": 16,
+          "url": "https://rank.gravity-engine.com/wechat/month/"
+        }
+      ],
+      "publisher": "海南元游信息技术有限公司",
+      "reason": "多周期畅销榜上榜",
+      "identity": "公司发行；独立开发者身份未证实",
+      "payment": "相对付费需求候选；无可核实金额／付费率"
+    },
+    {
+      "name": "奔奔王国",
+      "periods": [
+        {
+          "cadence": "日榜",
+          "period": "2026-12-04",
+          "rank": 16,
+          "url": "https://rank.gravity-engine.com/wechat/day/"
+        },
+        {
+          "cadence": "周榜",
+          "period": "2026-11-23 至 2026-11-29",
+          "rank": 13,
+          "url": "https://rank.gravity-engine.com/wechat/week/"
+        },
+        {
+          "cadence": "月榜",
+          "period": "2026-11",
+          "rank": 13,
+          "url": "https://rank.gravity-engine.com/wechat/month/"
+        }
+      ],
+      "publisher": "福州点点松云网络有限公司",
+      "reason": "多周期畅销榜上榜",
+      "identity": "公司发行；独立开发者身份未证实",
+      "payment": "相对付费需求候选；无可核实金额／付费率"
+    },
+    {
+      "name": "腾讯欢乐斗地主",
+      "periods": [
+        {
+          "cadence": "日榜",
+          "period": "2026-12-04",
+          "rank": 17,
+          "url": "https://rank.gravity-engine.com/wechat/day/"
+        },
+        {
+          "cadence": "周榜",
+          "period": "2026-11-23 至 2026-11-29",
+          "rank": 15,
+          "url": "https://rank.gravity-engine.com/wechat/week/"
+        },
+        {
+          "cadence": "月榜",
+          "period": "2026-11",
+          "rank": 15,
+          "url": "https://rank.gravity-engine.com/wechat/month/"
+        }
+      ],
+      "publisher": "深圳市腾讯计算机系统有限公司",
+      "reason": "多周期畅销榜上榜",
+      "identity": "公司发行；独立开发者身份未证实",
+      "payment": "相对付费需求候选；无可核实金额／付费率"
+    },
+    {
+      "name": "造化仙府",
+      "periods": [
+        {
+          "cadence": "周榜",
+          "period": "2026-11-23 至 2026-11-29",
+          "rank": 10,
+          "url": "https://rank.gravity-engine.com/wechat/week/"
+        },
+        {
+          "cadence": "月榜",
+          "period": "2026-11",
+          "rank": 12,
+          "url": "https://rank.gravity-engine.com/wechat/month/"
+        }
+      ],
+      "publisher": "上海沛炫网络科技有限公司",
+      "reason": "多周期畅销榜上榜",
+      "identity": "公司发行；独立开发者身份未证实",
+      "payment": "相对付费需求候选；无可核实金额／付费率"
+    },
+    {
+      "name": "甄嬛传：归来",
+      "periods": [
+        {
+          "cadence": "日榜",
+          "period": "2026-12-04",
+          "rank": 12,
+          "url": "https://rank.gravity-engine.com/wechat/day/"
+        },
+        {
+          "cadence": "周榜",
+          "period": "2026-11-23 至 2026-11-29",
+          "rank": 16,
+          "url": "https://rank.gravity-engine.com/wechat/week/"
+        }
+      ],
+      "publisher": "深圳市拾光筑梦文化传媒有限公司",
+      "reason": "多周期畅销榜上榜",
+      "identity": "公司发行；独立开发者身份未证实",
+      "payment": "相对付费需求候选；无可核实金额／付费率"
+    },
+    {
+      "name": "跃动小子",
+      "periods": [
+        {
+          "cadence": "周榜",
+          "period": "2026-11-23 至 2026-11-29",
+          "rank": 17,
+          "url": "https://rank.gravity-engine.com/wechat/week/"
+        },
+        {
+          "cadence": "月榜",
+          "period": "2026-11",
+          "rank": 14,
+          "url": "https://rank.gravity-engine.com/wechat/month/"
+        }
+      ],
+      "publisher": "波克科技集团有限公司",
+      "reason": "多周期畅销榜上榜",
+      "identity": "公司发行；独立开发者身份未证实",
+      "payment": "相对付费需求候选；无可核实金额／付费率"
+    },
+    {
+      "name": "空格之境",
+      "periods": [
+        {
+          "cadence": "周榜",
+          "period": "2026-11-23 至 2026-11-29",
+          "rank": 19,
+          "url": "https://rank.gravity-engine.com/wechat/week/"
+        },
+        {
+          "cadence": "月榜",
+          "period": "2026-11",
+          "rank": 18,
+          "url": "https://rank.gravity-engine.com/wechat/month/"
+        }
+      ],
+      "publisher": "江西启游互动科技有限公司",
+      "reason": "多周期畅销榜上榜",
+      "identity": "公司发行；独立开发者身份未证实",
+      "payment": "相对付费需求候选；无可核实金额／付费率"
+    },
+    {
+      "name": "工匠小能手",
+      "periods": [
+        {
+          "cadence": "日榜",
+          "period": "2026-12-04",
+          "rank": 18,
+          "url": "https://rank.gravity-engine.com/wechat/day/"
+        },
+        {
+          "cadence": "周榜",
+          "period": "2026-11-23 至 2026-11-29",
+          "rank": 20,
+          "url": "https://rank.gravity-engine.com/wechat/week/"
+        }
+      ],
+      "publisher": "深圳市飞鸟与鱼科技开发有限公司",
+      "reason": "多周期畅销榜上榜",
+      "identity": "公司发行；独立开发者身份未证实",
+      "payment": "相对付费需求候选；无可核实金额／付费率"
+    }
+  ],
+  "indie_high_pay_confirmed": 0,
+  "limits": "本轮未找到足够一手证据确认独立工具高付费转化；保留定价、广告、混合收入层级。周榜仅一完整周，暂不能判断周环比。",
+  "source_checks": [
+    {
+      "key": "gravity_day",
+      "url": "https://rank.gravity-engine.com/wechat/day/",
+      "final_url": "https://rank.gravity-engine.com/wechat/day/",
+      "status": 200,
+      "sha256": "13ac455987b01214139fc25d8ba88731932c029f5b252eaf02d67f990e50f9df",
+      "bytes": 508475,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "gravity_week",
+      "url": "https://rank.gravity-engine.com/wechat/week/",
+      "final_url": "https://rank.gravity-engine.com/wechat/week/",
+      "status": 200,
+      "sha256": "aca178027e440531f591a7de17f466c50653e180401a5228e09925179a6e989a",
+      "bytes": 527518,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "gravity_month",
+      "url": "https://rank.gravity-engine.com/wechat/month/",
+      "final_url": "https://rank.gravity-engine.com/wechat/month/",
+      "status": 200,
+      "sha256": "118879daec8ff3c403b7584b008d6134feecd4304eb2c57c547e013cbd1b49e4",
+      "bytes": 527628,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "quest",
+      "url": "https://www.questmobile.com.cn/research/report/2127621687717494785/",
+      "final_url": "https://www.questmobile.com.cn/research/reports/",
+      "status": 200,
+      "sha256": "eaa1cb4986249f6f9b64cd25537e91e93466e1f028f54796b0a9418bc5c222bf",
+      "bytes": 111924,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "moonfox",
+      "url": "https://www.moonfox.cn/insight/trending/",
+      "final_url": "https://www.moonfox.cn/insight/trending",
+      "status": 200,
+      "sha256": "caf056ed77bd34cac3e8fdcb53c4e6ff0b84827e376e275c1f2f3bbdbd6e88ba",
+      "bytes": 91128,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "w2solo",
+      "url": "https://www.w2solo.com/products",
+      "final_url": "https://www.w2solo.com/products",
+      "status": 200,
+      "sha256": "a3d6873dfb3ed3520437a82104fa68357d196bbc0bc145f33ed24e634dabec5c",
+      "bytes": 72673,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "v2_games",
+      "url": "https://www.v2ex.com/tag/%E5%B0%8F%E6%B8%B8%E6%88%8F",
+      "final_url": "https://www.v2ex.com/tag/%E5%B0%8F%E6%B8%B8%E6%88%8F",
+      "status": 200,
+      "sha256": "7e8076d54b948b2965e996d25ab9b8413f3ef57b24678b0eba1e0cc704fd0c07",
+      "bytes": 147549,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "v2_tools",
+      "url": "https://www.v2ex.com/tag/%E5%B0%8F%E7%A8%8B%E5%BA%8F",
+      "final_url": "https://www.v2ex.com/tag/%E5%B0%8F%E7%A8%8B%E5%BA%8F",
+      "status": 200,
+      "sha256": "5913ac0d01ba090e25ba3beb5ede2bdb7165fc1576e26398bacc46d080269562",
+      "bytes": 142649,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "fun16",
+      "url": "https://solo.xin/product/1032",
+      "final_url": "https://solo.xin/product/1032",
+      "status": 200,
+      "sha256": "bd887c2698ff41a18973a9ccb3a1e6b232b454ca35f29ca1cb52b556bad789d6",
+      "bytes": 80210,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "cli_price",
+      "url": "https://cli.im/price",
+      "final_url": "https://cli.im/price",
+      "status": 200,
+      "sha256": "c9f1956460ba3b826c0aa6959da88b37f8ce24038e2347cdd38f55316da0bb78",
+      "bytes": 96984,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "badminton",
+      "url": "https://www.v2ex.com/t/1175789",
+      "final_url": "https://www.v2ex.com/t/1175789",
+      "status": 200,
+      "sha256": "6a1c95a7713c52c5855447b39c6681c5423c3310978f34dbafc770be645261eb",
+      "bytes": 48226,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "case-1260968.html",
+      "url": "https://www.v2ex.com/t/1260968",
+      "final_url": "https://www.v2ex.com/t/1260968",
+      "status": 200,
+      "sha256": "46de62fc07272867df22aeb6bfe006a99f86d4613d024e7f54ff8e4fcae56737",
+      "bytes": 38249,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "case-1261196.html",
+      "url": "https://www.v2ex.com/t/1261196",
+      "final_url": "https://www.v2ex.com/t/1261196",
+      "status": 200,
+      "sha256": "04bf7ac755eb35fd2374e4d7f0405174ba9c5ad03107b90cca8dd4698811d4ae",
+      "bytes": 33426,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "case-1260397.html",
+      "url": "https://www.v2ex.com/t/1260397",
+      "final_url": "https://www.v2ex.com/t/1260397",
+      "status": 200,
+      "sha256": "e185b349547fed0263dcf46a65a14a28c60ef6bbc223d17dd93455b3f396c4fd",
+      "bytes": 34299,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "case-1259873.html",
+      "url": "https://www.v2ex.com/t/1259873",
+      "final_url": "https://www.v2ex.com/t/1259873",
+      "status": 200,
+      "sha256": "32bb4bd97767d7fd056ecb5ea131b1edb987dbc4b28dc45eb0b323ca41013600",
+      "bytes": 33029,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "case-1260772.html",
+      "url": "https://www.v2ex.com/t/1260772",
+      "final_url": "https://www.v2ex.com/t/1260772",
+      "status": 200,
+      "sha256": "e709803a6ddb8189c98962ce0fe2111a2aa4e472004dc5427d7360408a8f502b",
+      "bytes": 30004,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "case-1259996.html",
+      "url": "https://www.v2ex.com/t/1259996",
+      "final_url": "https://www.v2ex.com/t/1259996",
+      "status": 200,
+      "sha256": "48a2358aa8149d015caad3467cd10636e31914d0dd744da9a62c0684d47f0764",
+      "bytes": 29778,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "case-1260876.html",
+      "url": "https://www.v2ex.com/t/1260876",
+      "final_url": "https://www.v2ex.com/t/1260876",
+      "status": 200,
+      "sha256": "b9f8f6d4ac81d9836fb1628d6c229f0b8bf2eab174f663e127081b3eae69a30f",
+      "bytes": 53249,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "case-1260352.html",
+      "url": "https://www.v2ex.com/t/1260352",
+      "final_url": "https://www.v2ex.com/t/1260352",
+      "status": 200,
+      "sha256": "4bce22e3c8d34d36d3ea39563f7b9bac8938d9d2dcacebf1f3272352569d58a2",
+      "bytes": 35030,
+      "collected_at": "2026-12-04"
+    }
+  ]
+}
