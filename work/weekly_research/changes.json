@@ -1,52 +1,35 @@
 {
-  "version": "v2026.12.03.2",
-  "date": "2026-12-03",
-  "previous_version": "v2026.12.03.1",
+  "version": "v2026.12.04.1",
+  "date": "2026-12-04",
+  "previous_version": "v2026.12.03.2",
   "week_key": "2026-W49",
-  "round_label": "同周第二轮扩充",
+  "round_label": "每周五巡检／同周第三轮",
   "added": [
-    "Xheldon订阅管理（名称未公开）",
-    "订阅精灵",
-    "小团A账",
-    "九宫格极简拼",
-    "超级AI（guyskk合作项目）",
-    "一搜就学",
-    "佑佑记账",
-    "佑佑摄影助手",
-    "清印",
-    "心情记录员",
-    "有用工具盒",
-    "免冠照片",
-    "ai证件照-简忆",
-    "记账蛙",
-    "点点合数",
-    "果连萌",
-    "下班叠叠消",
-    "苍穹方块",
-    "糖葫芦摊",
-    "太空流浪者",
-    "像素推箱",
-    "忍者疾风转",
-    "奶蛙割草",
-    "沉浸式清洁达人",
-    "老司机花式停车",
-    "拼图我最行",
-    "镇魂街：破晓",
-    "我在古代有座城",
-    "武侠大明星",
-    "消了个球"
+    "松果专注力训练",
+    "睡前故事来啦",
+    "画地为牢大作战",
+    "叮叮运动计时器",
+    "随手词卡",
+    "牌友迹",
+    "易报销助手",
+    "羽球轮转记分助手",
+    "无限堆叠"
   ],
   "updated": [
+    "点点合数",
     "fun16工具集合",
     "捞火锅啊",
     "羊了个羊：星球",
+    "沉浸式清洁达人",
     "腾讯欢乐斗地主",
     "QQ经典农场",
     "甄嬛传：归来",
     "疯狂收杂物",
     "抓大鹅",
     "一箭又一箭",
+    "老司机花式停车",
     "开心消消乐",
+    "拼图我最行",
     "向末日开炮",
     "不停找找找",
     "欢乐麻将",
@@ -58,17 +41,20 @@
     "三国：冰河时代",
     "向僵尸开炮",
     "灵画师",
+    "镇魂街：破晓",
     "我叫MT：崛起",
     "青云诀之伏魔",
     "梦幻消除战",
     "向往的生活",
     "浪漫餐厅",
+    "我在古代有座城",
     "无尽冬日",
     "疯狂水世界",
     "我的花园世界",
     "奔奔王国",
     "工匠小能手",
     "永远的蔚蓝星球",
+    "武侠大明星",
     "打个螺丝",
     "几何大作战",
     "上个了车",
@@ -76,8 +62,8 @@
     "指尖快消",
     "猪了个猪",
     "对子乐消消",
-    "益智闯一关",
     "掼蛋",
+    "益智闯一关",
     "整理师竞争",
     "看谁先上车",
     "砸墙模拟器小游戏",
@@ -101,58 +87,87 @@
     "原始征途",
     "草料二维码"
   ],
-  "added_count": 30,
-  "curated_count": 23,
-  "curated_tools": 14,
-  "curated_games": 9,
+  "added_count": 9,
+  "curated_count": 10,
+  "curated_tools": 7,
+  "curated_games": 3,
   "new_board_records": 60,
   "comparisons": [
     {
       "cadence": "日榜",
       "kind": "小游戏人气榜",
-      "period": "2026-12-03",
-      "previous_version": "v2026.12.03.1",
-      "status": "首次建立基线",
-      "previous_period": null,
+      "period": "2026-12-04",
+      "previous_version": "v2026.12.03.2",
+      "status": "相邻采集榜期比较（公开前20）",
+      "previous_period": "2026-12-03",
       "entered": [],
       "exited": [],
       "moves": [],
-      "unchanged": 0,
+      "unchanged": 20,
       "url": "https://rank.gravity-engine.com/wechat/day/"
     },
     {
       "cadence": "日榜",
       "kind": "小游戏畅销榜",
-      "period": "2026-12-03",
-      "previous_version": "v2026.12.03.1",
-      "status": "首次建立基线",
-      "previous_period": null,
+      "period": "2026-12-04",
+      "previous_version": "v2026.12.03.2",
+      "status": "相邻采集榜期比较（公开前20）",
+      "previous_period": "2026-12-03",
       "entered": [],
       "exited": [],
       "moves": [],
-      "unchanged": 0,
+      "unchanged": 20,
       "url": "https://rank.gravity-engine.com/wechat/day/"
     },
     {
       "cadence": "日榜",
       "kind": "小游戏畅玩榜",
-      "period": "2026-12-03",
-      "previous_version": "v2026.12.03.1",
-      "status": "首次建立基线",
-      "previous_period": null,
-      "entered": [],
-      "exited": [],
-      "moves": [],
-      "unchanged": 0,
+      "period": "2026-12-04",
+      "previous_version": "v2026.12.03.2",
+      "status": "相邻采集榜期比较（公开前20）",
+      "previous_period": "2026-12-03",
+      "entered": [
+        "老司机花式停车"
+      ],
+      "exited": [
+        "消了个球"
+      ],
+      "moves": [
+        {
+          "name": "抓大鹅",
+          "old": 6,
+          "new": 5,
+          "delta": 1
+        },
+        {
+          "name": "赵云与阿斗",
+          "old": 5,
+          "new": 6,
+          "delta": -1
+        },
+        {
+          "name": "对子乐消消",
+          "old": 15,
+          "new": 16,
+          "delta": -1
+        },
+        {
+          "name": "益智闯一关",
+          "old": 16,
+          "new": 18,
+          "delta": -2
+        }
+      ],
+      "unchanged": 15,
       "url": "https://rank.gravity-engine.com/wechat/day/"
     },
     {
       "cadence": "周榜",
       "kind": "小游戏人气榜",
       "period": "2026-11-23 至 2026-11-29",
-      "previous_version": "v2026.12.03.1",
-      "status": "同日快照复核，非周环比",
-      "previous_period": "采集2026-12-03，榜期未核实",
+      "previous_version": "v2026.12.03.2",
+      "status": "同榜期复核，非周环比",
+      "previous_period": "2026-11-23 至 2026-11-29",
       "entered": [],
       "exited": [],
       "moves": [],
@@ -163,9 +178,9 @@
       "cadence": "周榜",
       "kind": "小游戏畅销榜",
       "period": "2026-11-23 至 2026-11-29",
-      "previous_version": "v2026.12.03.1",
-      "status": "同日快照复核，非周环比",
-      "previous_period": "采集2026-12-03，榜期未核实",
+      "previous_version": "v2026.12.03.2",
+      "status": "同榜期复核，非周环比",
+      "previous_period": "2026-11-23 至 2026-11-29",
       "entered": [],
       "exited": [],
       "moves": [],
@@ -176,9 +191,9 @@
       "cadence": "周榜",
       "kind": "小游戏畅玩榜",
       "period": "2026-11-23 至 2026-11-29",
-      "previous_version": "v2026.12.03.1",
-      "status": "同日快照复核，非周环比",
-      "previous_period": "采集2026-12-03，榜期未核实",
+      "previous_version": "v2026.12.03.2",
+      "status": "同榜期复核，非周环比",
+      "previous_period": "2026-11-23 至 2026-11-29",
       "entered": [],
       "exited": [],
       "moves": [],
@@ -189,9 +204,9 @@
       "cadence": "月榜",
       "kind": "小游戏人气榜",
       "period": "2026-11",
-      "previous_version": "v2026.12.03.1",
-      "status": "同日快照复核，非周环比",
-      "previous_period": "采集2026-12-03，榜期未核实",
+      "previous_version": "v2026.12.03.2",
+      "status": "同榜期复核，非周环比",
+      "previous_period": "2026-11",
       "entered": [],
       "exited": [],
       "moves": [],
@@ -202,9 +217,9 @@
       "cadence": "月榜",
       "kind": "小游戏畅销榜",
       "period": "2026-11",
-      "previous_version": "v2026.12.03.1",
-      "status": "同日快照复核，非周环比",
-      "previous_period": "采集2026-12-03，榜期未核实",
+      "previous_version": "v2026.12.03.2",
+      "status": "同榜期复核，非周环比",
+      "previous_period": "2026-11",
       "entered": [],
       "exited": [],
       "moves": [],
@@ -215,9 +230,9 @@
       "cadence": "月榜",
       "kind": "小游戏畅玩榜",
       "period": "2026-11",
-      "previous_version": "v2026.12.03.1",
-      "status": "同日快照复核，非周环比",
-      "previous_period": "采集2026-12-03，榜期未核实",
+      "previous_version": "v2026.12.03.2",
+      "status": "同榜期复核，非周环比",
+      "previous_period": "2026-11",
       "entered": [],
       "exited": [],
       "moves": [],
@@ -231,7 +246,7 @@
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-03",
+          "period": "2026-12-04",
           "rank": 2,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
@@ -258,7 +273,7 @@
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-03",
+          "period": "2026-12-04",
           "rank": 1,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
@@ -285,7 +300,7 @@
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-03",
+          "period": "2026-12-04",
           "rank": 4,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
@@ -312,7 +327,7 @@
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-03",
+          "period": "2026-12-04",
           "rank": 6,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
@@ -339,7 +354,7 @@
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-03",
+          "period": "2026-12-04",
           "rank": 13,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
@@ -366,7 +381,7 @@
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-03",
+          "period": "2026-12-04",
           "rank": 10,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
@@ -393,7 +408,7 @@
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-03",
+          "period": "2026-12-04",
           "rank": 8,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
@@ -420,7 +435,7 @@
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-03",
+          "period": "2026-12-04",
           "rank": 9,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
@@ -447,7 +462,7 @@
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-03",
+          "period": "2026-12-04",
           "rank": 3,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
@@ -474,7 +489,7 @@
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-03",
+          "period": "2026-12-04",
           "rank": 15,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
@@ -501,7 +516,7 @@
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-03",
+          "period": "2026-12-04",
           "rank": 14,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
@@ -528,7 +543,7 @@
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-03",
+          "period": "2026-12-04",
           "rank": 7,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
@@ -555,7 +570,7 @@
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-03",
+          "period": "2026-12-04",
           "rank": 16,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
@@ -582,7 +597,7 @@
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-03",
+          "period": "2026-12-04",
           "rank": 17,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
@@ -630,7 +645,7 @@
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-03",
+          "period": "2026-12-04",
           "rank": 12,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
@@ -693,7 +708,7 @@
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-03",
+          "period": "2026-12-04",
           "rank": 18,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
@@ -718,144 +733,171 @@
       "url": "https://rank.gravity-engine.com/wechat/day/",
       "final_url": "https://rank.gravity-engine.com/wechat/day/",
       "status": 200,
-      "sha256": "fc48bc88c203308bd5f1a716a7400bcc3483bfc5fc5f5a53756891f5465821b2",
-      "bytes": 523076
+      "sha256": "13ac455987b01214139fc25d8ba88731932c029f5b252eaf02d67f990e50f9df",
+      "bytes": 508475,
+      "collected_at": "2026-12-04"
     },
     {
       "key": "gravity_week",
       "url": "https://rank.gravity-engine.com/wechat/week/",
       "final_url": "https://rank.gravity-engine.com/wechat/week/",
       "status": 200,
-      "sha256": "fcc25401b22906c3eff66dc79a37aa8b3912c8bb195fe738090a02562bc30b9a",
-      "bytes": 527518
+      "sha256": "aca178027e440531f591a7de17f466c50653e180401a5228e09925179a6e989a",
+      "bytes": 527518,
+      "collected_at": "2026-12-04"
     },
     {
       "key": "gravity_month",
       "url": "https://rank.gravity-engine.com/wechat/month/",
       "final_url": "https://rank.gravity-engine.com/wechat/month/",
       "status": 200,
-      "sha256": "8d595c9944503d5827bf007683874aa453ec0c86db98674b01be284da881298d",
-      "bytes": 527628
+      "sha256": "118879daec8ff3c403b7584b008d6134feecd4304eb2c57c547e013cbd1b49e4",
+      "bytes": 527628,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "quest",
+      "url": "https://www.questmobile.com.cn/research/report/2127621687717494785/",
+      "final_url": "https://www.questmobile.com.cn/research/reports/",
+      "status": 200,
+      "sha256": "eaa1cb4986249f6f9b64cd25537e91e93466e1f028f54796b0a9418bc5c222bf",
+      "bytes": 111924,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "moonfox",
+      "url": "https://www.moonfox.cn/insight/trending/",
+      "final_url": "https://www.moonfox.cn/insight/trending",
+      "status": 200,
+      "sha256": "caf056ed77bd34cac3e8fdcb53c4e6ff0b84827e376e275c1f2f3bbdbd6e88ba",
+      "bytes": 91128,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "w2solo",
+      "url": "https://www.w2solo.com/products",
+      "final_url": "https://www.w2solo.com/products",
+      "status": 200,
+      "sha256": "a3d6873dfb3ed3520437a82104fa68357d196bbc0bc145f33ed24e634dabec5c",
+      "bytes": 72673,
+      "collected_at": "2026-12-04"
     },
     {
       "key": "v2_games",
       "url": "https://www.v2ex.com/tag/%E5%B0%8F%E6%B8%B8%E6%88%8F",
       "final_url": "https://www.v2ex.com/tag/%E5%B0%8F%E6%B8%B8%E6%88%8F",
       "status": 200,
-      "sha256": "b387b70e4dbabec15b5acba42c27fc0c4e71e8d70704b9d5a7bb42629d82ba2d",
-      "bytes": 147549
+      "sha256": "7e8076d54b948b2965e996d25ab9b8413f3ef57b24678b0eba1e0cc704fd0c07",
+      "bytes": 147549,
+      "collected_at": "2026-12-04"
     },
     {
-      "key": "subscription",
-      "url": "https://www.v2ex.com/t/1202739",
-      "final_url": "https://www.v2ex.com/t/1202739",
+      "key": "v2_tools",
+      "url": "https://www.v2ex.com/tag/%E5%B0%8F%E7%A8%8B%E5%BA%8F",
+      "final_url": "https://www.v2ex.com/tag/%E5%B0%8F%E7%A8%8B%E5%BA%8F",
       "status": 200,
-      "sha256": "6ec5afd6b159d666aaeee0155116b7fb30159f391ed352a96809813e27fed552",
-      "bytes": 57576
-    },
-    {
-      "key": "subsprite",
-      "url": "https://www.w2solo.com/topics/8582",
-      "final_url": "https://www.w2solo.com/topics/8582",
-      "status": 200,
-      "sha256": "a993b405ef036261458a5d8fd600d7aed8b6f27f9bf005e284089fbd486f1619",
-      "bytes": 22439
-    },
-    {
-      "key": "aa",
-      "url": "https://www.v2ex.com/t/1242626",
-      "final_url": "https://www.v2ex.com/t/1242626",
-      "status": 200,
-      "sha256": "0150cd29075d9073f95d3f25b65a25cb0585458403b829d3c38b0bb1ea5d27a1",
-      "bytes": 174769
-    },
-    {
-      "key": "jiugong",
-      "url": "https://www.w2solo.com/topics/5969",
-      "final_url": "https://www.w2solo.com/topics/5969",
-      "status": 200,
-      "sha256": "87e4b59817173ca4ab2cad0265dc01cadf0659c99235840057682731c03376d0",
-      "bytes": 54429
-    },
-    {
-      "key": "superai",
-      "url": "https://www.w2solo.com/topics/3722",
-      "final_url": "https://www.w2solo.com/topics/3722",
-      "status": 200,
-      "sha256": "6034e608dc79341a9453eb2ead38a5d5a4397e164dd5cfda5e67d6ca08145891",
-      "bytes": 35622
-    },
-    {
-      "key": "yisou",
-      "url": "https://www.w2solo.com/topics/4086",
-      "final_url": "https://www.w2solo.com/topics/4086",
-      "status": 200,
-      "sha256": "e94d7495fa1ddb31cc9cfa8a8c217eda10445b526e89ed1cdd0efe6cf57fed9f",
-      "bytes": 27054
-    },
-    {
-      "key": "youyou",
-      "url": "https://www.v2ex.com/t/1211809",
-      "final_url": "https://www.v2ex.com/t/1211809",
-      "status": 200,
-      "sha256": "eb264b7818441282d6d5861954df06fa586aff5f5f145acf62e6a9a083ebf9ec",
-      "bytes": 115102
-    },
-    {
-      "key": "numbers",
-      "url": "https://www.v2ex.com/t/1259523",
-      "final_url": "https://www.v2ex.com/t/1259523",
-      "status": 200,
-      "sha256": "b880e5f3064cf409d49157c081d2ce28267f49aef7a4254881e882e6c29b1df5",
-      "bytes": 34815
-    },
-    {
-      "key": "fruit",
-      "url": "https://www.v2ex.com/t/1257726",
-      "final_url": "https://www.v2ex.com/t/1257726",
-      "status": 200,
-      "sha256": "542f3176b81397b8f22fcd0ef6fc1e89e0d1c47db5fc8dab29f9d4a81a74113a",
-      "bytes": 33911
-    },
-    {
-      "key": "afterwork",
-      "url": "https://www.v2ex.com/t/1256211",
-      "final_url": "https://www.v2ex.com/t/1256211",
-      "status": 200,
-      "sha256": "eb8a4170cab4c0fbebffaf643028effb652443cafb30133a2ab0431a4d6c74af",
-      "bytes": 28823
-    },
-    {
-      "key": "sky",
-      "url": "https://www.v2ex.com/t/1258692",
-      "final_url": "https://www.v2ex.com/t/1258692",
-      "status": 200,
-      "sha256": "619cbc59186b53840e898215660024e94a5dd75ddb96eb381c88da90e945465b",
-      "bytes": 68020
-    },
-    {
-      "key": "pixel",
-      "url": "https://www.v2ex.com/t/948528",
-      "final_url": "https://www.v2ex.com/t/948528",
-      "status": 200,
-      "sha256": "b1ba3513bad7aaa7fe5bf78b614e8269f4f08d9f13434b75f8436fc71594e0fc",
-      "bytes": 88646
-    },
-    {
-      "key": "qingyin",
-      "url": "https://www.maynor1024.live/article/qingyin-workbuddy-miniapp",
-      "final_url": "https://www.maynor1024.live/article/qingyin-workbuddy-miniapp",
-      "status": 200,
-      "sha256": "09da704231b29e903ede8e500e9957e83a03c348b7e1a85f6168925d5e350a8b",
-      "bytes": 619048
+      "sha256": "5913ac0d01ba090e25ba3beb5ede2bdb7165fc1576e26398bacc46d080269562",
+      "bytes": 142649,
+      "collected_at": "2026-12-04"
     },
     {
       "key": "fun16",
       "url": "https://solo.xin/product/1032",
       "final_url": "https://solo.xin/product/1032",
       "status": 200,
-      "sha256": "2984b6af776fc170cbc8b83b9558a739b9d66fb59339dbe8ff6d51f90025ea92",
-      "bytes": 80210
+      "sha256": "bd887c2698ff41a18973a9ccb3a1e6b232b454ca35f29ca1cb52b556bad789d6",
+      "bytes": 80210,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "cli_price",
+      "url": "https://cli.im/price",
+      "final_url": "https://cli.im/price",
+      "status": 200,
+      "sha256": "c9f1956460ba3b826c0aa6959da88b37f8ce24038e2347cdd38f55316da0bb78",
+      "bytes": 96984,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "badminton",
+      "url": "https://www.v2ex.com/t/1175789",
+      "final_url": "https://www.v2ex.com/t/1175789",
+      "status": 200,
+      "sha256": "6a1c95a7713c52c5855447b39c6681c5423c3310978f34dbafc770be645261eb",
+      "bytes": 48226,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "case-1260968.html",
+      "url": "https://www.v2ex.com/t/1260968",
+      "final_url": "https://www.v2ex.com/t/1260968",
+      "status": 200,
+      "sha256": "46de62fc07272867df22aeb6bfe006a99f86d4613d024e7f54ff8e4fcae56737",
+      "bytes": 38249,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "case-1261196.html",
+      "url": "https://www.v2ex.com/t/1261196",
+      "final_url": "https://www.v2ex.com/t/1261196",
+      "status": 200,
+      "sha256": "04bf7ac755eb35fd2374e4d7f0405174ba9c5ad03107b90cca8dd4698811d4ae",
+      "bytes": 33426,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "case-1260397.html",
+      "url": "https://www.v2ex.com/t/1260397",
+      "final_url": "https://www.v2ex.com/t/1260397",
+      "status": 200,
+      "sha256": "e185b349547fed0263dcf46a65a14a28c60ef6bbc223d17dd93455b3f396c4fd",
+      "bytes": 34299,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "case-1259873.html",
+      "url": "https://www.v2ex.com/t/1259873",
+      "final_url": "https://www.v2ex.com/t/1259873",
+      "status": 200,
+      "sha256": "32bb4bd97767d7fd056ecb5ea131b1edb987dbc4b28dc45eb0b323ca41013600",
+      "bytes": 33029,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "case-1260772.html",
+      "url": "https://www.v2ex.com/t/1260772",
+      "final_url": "https://www.v2ex.com/t/1260772",
+      "status": 200,
+      "sha256": "e709803a6ddb8189c98962ce0fe2111a2aa4e472004dc5427d7360408a8f502b",
+      "bytes": 30004,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "case-1259996.html",
+      "url": "https://www.v2ex.com/t/1259996",
+      "final_url": "https://www.v2ex.com/t/1259996",
+      "status": 200,
+      "sha256": "48a2358aa8149d015caad3467cd10636e31914d0dd744da9a62c0684d47f0764",
+      "bytes": 29778,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "case-1260876.html",
+      "url": "https://www.v2ex.com/t/1260876",
+      "final_url": "https://www.v2ex.com/t/1260876",
+      "status": 200,
+      "sha256": "b9f8f6d4ac81d9836fb1628d6c229f0b8bf2eab174f663e127081b3eae69a30f",
+      "bytes": 53249,
+      "collected_at": "2026-12-04"
+    },
+    {
+      "key": "case-1260352.html",
+      "url": "https://www.v2ex.com/t/1260352",
+      "final_url": "https://www.v2ex.com/t/1260352",
+      "status": 200,
+      "sha256": "4bce22e3c8d34d36d3ea39563f7b9bac8938d9d2dcacebf1f3272352569d58a2",
+      "bytes": 35030,
+      "collected_at": "2026-12-04"
     }
   ]
 }

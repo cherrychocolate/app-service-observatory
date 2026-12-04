@@ -1,0 +1,18 @@
+{
+  "version": "v2026.12.04.1",
+  "released_at": "2026-12-04T09:21:27.263269+08:00",
+  "data_check_date": "2026-12-04",
+  "counts": {
+    "iOS / watchOS": 17366,
+    "微信小程序": 300,
+    "Web / Product Hunt": 185
+  },
+  "rank_records": 720,
+  "notes": "每周五巡检：新增9项开发者小程序/小游戏，共300项；核验10项开发者案例，更新点点合数11月23–29日广告24.26元、平均DAU26（自述，与旧收入窗口重叠不可相加）；新增12月4日日榜60条，共720条。日榜畅玩榜4项位次变化、1进1出；周/月榜为原榜期复核。测试/搜索不可见与更名入口单列；直接高付费意愿仍未证实，QuestMobile原链接仍重定向，未合入索引数字。",
+  "hashes": {
+    "sources.json": "fd3f1e7155734a339daa4c5c954905d7a7bc0e4bf8c7aac63e89cf36563a061d",
+    "demand.json": "fb8f821063f23ccc46880b95ef8b95f7464c797c37af8d9002af455ad9792325",
+    "changes.json": "42314fae97a48680b13009c1a287d8a34185ab9b45edda4ff2852a8f1da37207",
+    "round.json": "c8fc3f06745c27cef3e80ee415cde5e755d2e8d48beb930f3bcf20829cce3665"
+  }
+}
