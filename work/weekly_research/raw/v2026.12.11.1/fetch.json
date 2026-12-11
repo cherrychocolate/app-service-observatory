@@ -1,0 +1,254 @@
+[
+  {
+    "name": "gravity_day",
+    "url": "https://rank.gravity-engine.com/wechat/day/",
+    "final_url": "https://rank.gravity-engine.com/wechat/day/",
+    "status": 200,
+    "collected_at": "2026-12-11T08:58:24.851009+08:00",
+    "sha256": "5693c80b4c62febb9843c077900f2cce778538c9f7228b58902c4d7b7fd4ddfe",
+    "bytes": 510617
+  },
+  {
+    "name": "gravity_week",
+    "url": "https://rank.gravity-engine.com/wechat/week/",
+    "final_url": "https://rank.gravity-engine.com/wechat/week/",
+    "status": 200,
+    "collected_at": "2026-12-11T08:58:25.037929+08:00",
+    "sha256": "3914fbe338b1df73b17807b74ff089c7861ebf02c009759a71e6962a78c13e5b",
+    "bytes": 530150
+  },
+  {
+    "name": "gravity_month",
+    "url": "https://rank.gravity-engine.com/wechat/month/",
+    "final_url": "https://rank.gravity-engine.com/wechat/month/",
+    "status": 200,
+    "collected_at": "2026-12-11T08:58:25.159122+08:00",
+    "sha256": "68559311ccfdbafdd3ac224b0a6c232fef550e40ccb009c3344ad12804d41b1b",
+    "bytes": 527800
+  },
+  {
+    "name": "moonfox",
+    "url": "https://www.moonfox.cn/insight/trending/",
+    "final_url": "https://www.moonfox.cn/insight/trending",
+    "status": 200,
+    "collected_at": "2026-12-11T08:58:24.856519+08:00",
+    "sha256": "d56eb2eaf22683642ad54556f39b5f3fb97fbae012b406977291da03552ad87a",
+    "bytes": 91119
+  },
+  {
+    "name": "quest",
+    "url": "https://www.questmobile.com.cn/research/report/2127621687717494785/",
+    "final_url": "https://www.questmobile.com.cn/research/report/2127621687717494785/",
+    "status": 200,
+    "collected_at": "2026-12-11T08:58:26.224724+08:00",
+    "sha256": "b1e8f9f53cbd99a2f21e8b4bf29f65319f1cc2c5a91a47024da4e7e94d9bc0cb",
+    "bytes": 126102
+  },
+  {
+    "name": "w2solo",
+    "url": "https://www.w2solo.com/products",
+    "final_url": "https://www.w2solo.com/products",
+    "status": 200,
+    "collected_at": "2026-12-11T08:58:24.214654+08:00",
+    "sha256": "7b7e0097bdb3dc9960d58c15aafb03338f30b272a54c3d1442420c5942039891",
+    "bytes": 46890
+  },
+  {
+    "name": "v2_tools",
+    "url": "https://www.v2ex.com/go/miniprogram",
+    "final_url": "https://www.v2ex.com/go/miniprogram",
+    "status": 200,
+    "collected_at": "2026-12-11T08:58:22.759674+08:00",
+    "sha256": "0fe54e1c66fb90da86f16d491f77be084f29207ab924a90a5681b88331890799",
+    "bytes": 20527
+  },
+  {
+    "name": "v2_games",
+    "url": "https://www.v2ex.com/go/create",
+    "final_url": "https://www.v2ex.com/go/create",
+    "status": 200,
+    "collected_at": "2026-12-11T08:58:23.498321+08:00",
+    "sha256": "bfdff8e37388028231fdee6af8b2ebae10d6779f01201f1dff45d0a5cce68f7d",
+    "bytes": 76004
+  },
+  {
+    "name": "fun16",
+    "url": "https://solo.xin/product/1032",
+    "final_url": "https://solo.xin/product/1032",
+    "status": 200,
+    "collected_at": "2026-12-11T08:58:26.493094+08:00",
+    "sha256": "5b3bd5d20779ad48c746491999f116e4882fb09836b2e0f4f2e0a451cab737fd",
+    "bytes": 80210
+  },
+  {
+    "name": "cli_price",
+    "url": "https://cli.im/price",
+    "final_url": "https://cli.im/price",
+    "status": 200,
+    "collected_at": "2026-12-11T08:58:27.392123+08:00",
+    "sha256": "db1e9365e25687b729e04ae32c562f1dddb500ebab3c80e2ca9de1799dc82680",
+    "bytes": 101106
+  },
+  {
+    "name": "v2_tag",
+    "url": "https://www.v2ex.com/tag/%E5%B0%8F%E7%A8%8B%E5%BA%8F",
+    "final_url": "https://www.v2ex.com/tag/%E5%B0%8F%E7%A8%8B%E5%BA%8F",
+    "status": 200,
+    "collected_at": "2026-12-11T08:59:24.526308+08:00",
+    "sha256": "cf38c55b03724cf77d5be38a5b35e441c11bf558428bb69164a746afd217d559",
+    "bytes": 136436
+  },
+  {
+    "name": "case-1262185",
+    "url": "https://www.v2ex.com/t/1262185",
+    "final_url": "https://www.v2ex.com/t/1262185",
+    "status": 200,
+    "collected_at": "2026-12-11T08:59:23.756605+08:00",
+    "sha256": "81e78600b0727d279751137379bd740520f84c63e8cf8fdb0d257986a5851a40",
+    "bytes": 30174
+  },
+  {
+    "name": "case-1262364",
+    "url": "https://www.v2ex.com/t/1262364",
+    "final_url": "https://www.v2ex.com/t/1262364",
+    "status": 200,
+    "collected_at": "2026-12-11T08:59:23.751273+08:00",
+    "sha256": "5e8cbac0f0e4f4615d3e083379e2d47cbd23b16b2cd91bbb06a536a82b2fbfa3",
+    "bytes": 31061
+  },
+  {
+    "name": "case-1262696",
+    "url": "https://www.v2ex.com/t/1262696",
+    "final_url": "https://www.v2ex.com/t/1262696",
+    "status": 200,
+    "collected_at": "2026-12-11T08:59:23.879312+08:00",
+    "sha256": "1e36410849d2eeaf90adf08f9cd2cf89c740accada671eeb4ed2111e32a921de",
+    "bytes": 36515
+  },
+  {
+    "name": "moonfox_oct",
+    "url": "https://www.moonfox.cn/insight/trending/2193",
+    "final_url": "https://www.moonfox.cn/insight/trending/2193",
+    "status": 200,
+    "collected_at": "2026-12-11T08:59:24.414035+08:00",
+    "sha256": "2cb1ee4c68167d9a7d8d6e0d8ef1aaf717d1142a1bd9515765ae39a697517a38",
+    "bytes": 95398
+  },
+  {
+    "name": "v2_dec7",
+    "url": "https://news.liujiacai.net/v2ex/2026-12-07/",
+    "final_url": "https://news.liujiacai.net/v2ex/2026-12-07/",
+    "status": 200,
+    "collected_at": "2026-12-11T08:59:24.208304+08:00",
+    "sha256": "b0235dc6929c9c9d2c0dff9ff024bf91fc3f5cf681bd1fbb72769035ebdf03ec",
+    "bytes": 46679
+  },
+  {
+    "name": "case-1262841",
+    "url": "https://www.v2ex.com/t/1262841",
+    "final_url": "https://www.v2ex.com/t/1262841",
+    "status": 200,
+    "collected_at": "2026-12-11T08:59:57.466890+08:00",
+    "sha256": "9a0488eac2a431a4cc6498d606dd2bae7d3f31e971127738683c31b7fe9baebf",
+    "bytes": 171236
+  },
+  {
+    "name": "case-1262823",
+    "url": "https://www.v2ex.com/t/1262823",
+    "final_url": "https://www.v2ex.com/t/1262823",
+    "status": 200,
+    "collected_at": "2026-12-11T08:59:56.414578+08:00",
+    "sha256": "d73ed14befa6453e0d676af6801256dc09b28c794ba24cbd1e7329784a649768",
+    "bytes": 33154
+  },
+  {
+    "name": "case-1262182",
+    "url": "https://www.v2ex.com/t/1262182",
+    "final_url": "https://www.v2ex.com/t/1262182",
+    "status": 200,
+    "collected_at": "2026-12-11T08:59:56.385484+08:00",
+    "sha256": "c884285756098e9405babe9ee70bc0c023777d5e8e049546f883a05231baef7d",
+    "bytes": 30415
+  },
+  {
+    "name": "case-1262076",
+    "url": "https://www.v2ex.com/t/1262076",
+    "final_url": "https://www.v2ex.com/t/1262076",
+    "status": 200,
+    "collected_at": "2026-12-11T08:59:56.533663+08:00",
+    "sha256": "0ee4c9c8ae76ca37a0c3955760cbe8f5b17ed2403f0de1d18dfdacde05954957",
+    "bytes": 39645
+  },
+  {
+    "name": "case-1261977",
+    "url": "https://www.v2ex.com/t/1261977",
+    "final_url": "https://www.v2ex.com/t/1261977",
+    "status": 200,
+    "collected_at": "2026-12-11T08:59:56.389682+08:00",
+    "sha256": "1417992646c38b9f035b441eac5aeb73223697b43a543dc9dd362a3482b18399",
+    "bytes": 30482
+  },
+  {
+    "name": "case-1261874",
+    "url": "https://www.v2ex.com/t/1261874",
+    "final_url": "https://www.v2ex.com/t/1261874",
+    "status": 200,
+    "collected_at": "2026-12-11T08:59:56.471239+08:00",
+    "sha256": "619dff875ac3270ba770f254c73d78a012dff247a2339ab2af4065fbf29ff3c3",
+    "bytes": 33691
+  },
+  {
+    "name": "case-1261747",
+    "url": "https://www.v2ex.com/t/1261747",
+    "final_url": "https://www.v2ex.com/t/1261747",
+    "status": 200,
+    "collected_at": "2026-12-11T08:59:56.998460+08:00",
+    "sha256": "3b904353669a24cc56ff7f38eb54a4b75b40cc2ad3e0b8a38806df8862d7798a",
+    "bytes": 68834
+  },
+  {
+    "name": "case-1261620",
+    "url": "https://www.v2ex.com/t/1261620",
+    "final_url": "https://www.v2ex.com/t/1261620",
+    "status": 200,
+    "collected_at": "2026-12-11T08:59:56.461166+08:00",
+    "sha256": "ff440ace7950138e90cc8bb2cb7cacd04f3df9fb313580d6f6bae5a22659a17f",
+    "bytes": 35380
+  },
+  {
+    "name": "case-1261479",
+    "url": "https://www.v2ex.com/t/1261479",
+    "final_url": "https://www.v2ex.com/t/1261479",
+    "status": 200,
+    "collected_at": "2026-12-11T08:59:58.480069+08:00",
+    "sha256": "35f922c630df1533aab79c26927c238b3587303d1cfebd89274a3630927f5656",
+    "bytes": 40600
+  },
+  {
+    "name": "case-1262973",
+    "url": "https://www.v2ex.com/t/1262973",
+    "final_url": "https://www.v2ex.com/t/1262973",
+    "status": 200,
+    "collected_at": "2026-12-11T08:59:58.368388+08:00",
+    "sha256": "c377498078939cd29a57365b9acf8baf32d988db617cd06770ad8514b01cd71a",
+    "bytes": 32017
+  },
+  {
+    "name": "case-1263197",
+    "url": "https://www.v2ex.com/t/1263197",
+    "final_url": "https://www.v2ex.com/t/1263197",
+    "status": 200,
+    "collected_at": "2026-12-11T08:59:58.480005+08:00",
+    "sha256": "5fdd4f4abf66fbcd8f4699c8c554a6c10d32269f0956a407ed316f4ec04a39ad",
+    "bytes": 33242
+  },
+  {
+    "name": "moonfox_oct_top100",
+    "url": "https://iappicon.jiguang.cn/email/1795428089252/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E9%9D%9E%E6%B8%B8%E6%88%8F%E6%A6%9C100.png",
+    "final_url": "https://iappicon.jiguang.cn/email/1795428089252/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E9%9D%9E%E6%B8%B8%E6%88%8F%E6%A6%9C100.png",
+    "status": 200,
+    "collected_at": "2026-12-11T09:00:45.372019+08:00",
+    "sha256": "9931c66a9bb2742d4a4a2c7cba97f3bcfd9274eebaea41bda5760cb2dd5d7558",
+    "bytes": 6597968
+  }
+]

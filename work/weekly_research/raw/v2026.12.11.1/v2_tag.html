@@ -1,0 +1,1917 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-site-theme="auto">
+<head>
+    <meta name="Content-Type" content="text/html;charset=utf-8">
+    <meta name="Referrer" content="unsafe-url">
+    <meta content="True" name="HandheldFriendly">
+    
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="detectify-verification" content="d0264f228155c7a1f72c3d91c17ce8fb" />
+<meta name="p:domain_verify" content="b87e3b55b409494aab88c1610b05a5f0"/>
+<meta name="alexaVerifyID" content="OFc8dmwZo7ttU4UCnDh1rKDtLlY" />
+<meta name="baidu-site-verification" content="D00WizvYyr" />
+<meta name="msvalidate.01" content="D9B08FEA08E3DA402BF07ABAB61D77DE" />
+<meta property="wb:webmaster" content="f2f4cb229bda06a4" />
+<meta name="google-site-verification" content="LM_cJR94XJIqcYJeOCscGVMWdaRUvmyz6cVOqkFplaU" />
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5060390720525238"
+     crossorigin="anonymous"></script>
+<script defer data-site="388d5c063206" src="https://stats.v2core.com/js/s.js"></script>
+    
+    <title>V2EX › 小程序</title>
+    <link rel="dns-prefetch" href="https://static.v2ex.com/" />
+<link rel="dns-prefetch" href="https://cdn.v2ex.com/" />
+<link rel="dns-prefetch" href="https://i.v2ex.co/" />
+<link rel="dns-prefetch" href="https://www.google-analytics.com/" />    
+    <style>
+        body {
+            min-width: 820px;
+            font-family: "Helvetica Neue", "Luxi Sans", "Segoe UI", "Hiragino Sans GB", "Microsoft Yahei", sans-serif, "Apple Logo";
+        }
+    </style>
+    <link rel="stylesheet" type="text/css" media="screen" href="/assets/129c1f8e1b06fbb34b19c93d63f13ea9a5dfb7d5-combo.css?t=1796950200">
+    
+
+
+
+
+
+<link rel="preload" as="style" href="/assets/f9850128dd1d7f883428653d64416cf3e377e219-night.css?t=1796950200">
+<link rel="preload" as="style" href="/static/css/vendor/tomorrow-night.css?v=b0e517e91324470337a008bd08305fec">
+<link rel="preload" as="style" href="/static/css/vendor/tomorrow.css?v=3c006808236080a5d98ba4e64b8f323f">
+
+<script>
+    function siteThemeMedia(theme) {
+        return {
+            light: {light: 'all', dark: 'not all'},
+            dark: {light: 'not all', dark: 'screen'},
+            auto: {light: '(prefers-color-scheme: light)', dark: 'screen and (prefers-color-scheme: dark)'},
+        }[theme];
+    }
+    function setSiteThemeMedia(theme) {
+        const media = siteThemeMedia(theme);
+        document.documentElement.dataset.siteTheme = theme;
+        document.querySelectorAll('[data-theme-scheme]').forEach(function(element) {
+            element.setAttribute('media', media[element.dataset.themeScheme]);
+        });
+        return window.matchMedia(media.dark).matches;
+    }
+    function storedSiteTheme() {
+        let theme = null;
+        try {
+            theme = localStorage.getItem('siteTheme');
+        } catch (error) {
+            // Storage is blocked: auto.
+        }
+        
+        return ['light', 'dark', 'auto'].includes(theme) ? theme : 'auto';
+    }
+    function storeSiteTheme(theme) {
+        try {
+            localStorage.setItem('siteTheme', theme);
+        } catch (error) {
+            // Storage is blocked: the choice lasts for this page.
+        }
+    }
+    document.documentElement.dataset.siteTheme = storedSiteTheme();
+    
+    document.write("\u003cmeta name=\"theme-color\" content=\"#ffffff\" media=\"$light\" data-theme-scheme=\"light\"\u003e\n\u003cmeta name=\"theme-color\" content=\"#18222d\" media=\"$dark\" data-theme-scheme=\"dark\"\u003e\n\u003clink rel=\"stylesheet\" type=\"text/css\" media=\"$dark\" href=\"/assets/f9850128dd1d7f883428653d64416cf3e377e219-night.css?t=1796950200\" data-theme-scheme=\"dark\"\u003e\n\u003clink rel=\"stylesheet\" type=\"text/css\" media=\"$dark\" href=\"/static/css/vendor/tomorrow-night.css?v=b0e517e91324470337a008bd08305fec\" data-theme-scheme=\"dark\"\u003e\n\u003clink rel=\"stylesheet\" type=\"text/css\" media=\"$light\" href=\"/static/css/vendor/tomorrow.css?v=3c006808236080a5d98ba4e64b8f323f\" data-theme-scheme=\"light\"\u003e"
+        .replace(/\$light/g, siteThemeMedia(document.documentElement.dataset.siteTheme).light)
+        .replace(/\$dark/g, siteThemeMedia(document.documentElement.dataset.siteTheme).dark));
+    const SITE_NIGHT = window.matchMedia(siteThemeMedia(document.documentElement.dataset.siteTheme).dark).matches ? 1 : 0;
+    
+</script>
+
+<noscript><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" data-theme-scheme="light">
+<meta name="theme-color" content="#18222d" media="screen and (prefers-color-scheme: dark)" data-theme-scheme="dark">
+<link rel="stylesheet" type="text/css" media="screen and (prefers-color-scheme: dark)" href="/assets/f9850128dd1d7f883428653d64416cf3e377e219-night.css?t=1796950200" data-theme-scheme="dark">
+<link rel="stylesheet" type="text/css" media="screen and (prefers-color-scheme: dark)" href="/static/css/vendor/tomorrow-night.css?v=b0e517e91324470337a008bd08305fec" data-theme-scheme="dark">
+<link rel="stylesheet" type="text/css" media="(prefers-color-scheme: light)" href="/static/css/vendor/tomorrow.css?v=3c006808236080a5d98ba4e64b8f323f" data-theme-scheme="light"></noscript>
+
+    <link rel="icon" sizes="192x192" href="/static/icon-192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/static/apple-touch-icon-180.png?v=91e795b8b5d9e2cbf2d886c3d4b7d63c">
+    
+    <link rel="shortcut icon" href="/static/favicon.ico" type="image/png">
+    
+    
+    <link rel="manifest" href="/manifest.webmanifest">
+    <script>
+        const LANG = 'enus';
+        const FEATURES = ['search', 'favorite-nodes-sort'];
+        const SOLANA_WEB3_URL = '/assets/f6493ddb7835bc10ae580acdd2e161e012a316e4-solana-web3.js?t=1796950200';
+    </script>
+    <script src="/assets/2496f4331fb35541e3ecc76144dd5ed92dbeac9d-combo.js?t=1796950200" defer></script>
+    <meta name="description" content="">
+    
+    
+    
+    
+    
+</head>
+<body>
+    
+    
+    <div id="Top">
+        <div class="content">
+            <div class="site-nav">
+                <a href="/" name="top" title="way to explore"><div id="Logo"></div></a>
+                <div id="search-container">
+                    <input id="search" type="text" maxlength="128" autocomplete="off" tabindex="1">
+                    <div id="search-result" class="box"></div>
+                </div>
+                <div class="tools" style="font-size: 13px;">
+                
+                    <a href="/" class="top">Home</a>
+                    <a href="https://edge.v2ex.com/signup" class="top">Sign Up</a>
+                    <a href="https://edge.v2ex.com/signin" class="top">Sign In</a>
+                
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div id="Wrapper">
+    <script>if (SITE_NIGHT) document.getElementById('Wrapper').classList.add('Night');</script>
+        <div class="content">
+            
+            <div id="Leftbar"></div>
+            <div id="Rightbar">
+                <div class="sep20"></div>
+                
+                    
+                    <div class="box">
+                        <div class="cell">
+                            <strong>V2EX = way to explore</strong>
+                            <div class="sep5"></div>
+                            <span class="fade">V2EX 是一个关于分享和探索的地方</span>
+                        </div>
+                        <div class="inner">
+                            <div class="sep5"></div>
+                            <div align="center"><a href="/signup" class="super normal button">Sign Up Now</a>
+                            <div class="sep5"></div>
+                            <div class="sep10"></div>
+                            For Existing Member &nbsp;<a href="/signin">Sign In</a></div>
+                        </div>
+                    </div>
+                    
+                    
+                    
+                    
+                    <div class="sep20"></div>
+                    <div class="box" id="pro-campaign-container">
+    <!-- Campaign content will be loaded here -->
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    function escapeHtml(text) {
+        if (text === null || text === undefined) return '';
+        return String(text)
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+    }
+
+    function safeHttpsUrl(url) {
+        if (url === null || url === undefined) return '';
+        var value = String(url);
+        if (!/^https:\/\//i.test(value)) return '';
+        try {
+            var parsed = new URL(value);
+            if (parsed.protocol !== 'https:') return '';
+            return parsed.href;
+        } catch (e) {
+            return '';
+        }
+    }
+
+    function safeMemberUsername(username) {
+        if (username === null || username === undefined) return '';
+        username = String(username);
+        if (!/^[A-Za-z0-9_-]+$/.test(username)) return '';
+        return username;
+    }
+
+    function bindCampaignLinks(container) {
+        var items = container.querySelectorAll('[data-pro-link]');
+        for (var i = 0; i < items.length; i++) {
+            items[i].addEventListener('click', function() {
+                var link = this.getAttribute('data-pro-link');
+                if (link) {
+                    window.open(link, '_blank', 'noopener');
+                }
+            });
+        }
+    }
+
+    function renderCampaign(campaign) {
+        let html = '';
+        let displayFormat = campaign.display_format || 'text-only';
+        let linkUrl = safeHttpsUrl(campaign.link);
+        if (!linkUrl) return '';
+
+        let title = escapeHtml(campaign.title);
+        let description = escapeHtml(campaign.description);
+        let callToAction = escapeHtml(campaign.call_to_action);
+        let link = escapeHtml(linkUrl);
+        let imgSmallUrl = safeHttpsUrl(campaign.img_small_url);
+        let imgBannerUrl = safeHttpsUrl(campaign.img_banner_url);
+        let imgBigUrl = safeHttpsUrl(campaign.img_big_url);
+        let memberUsername = safeMemberUsername(campaign.member && campaign.member.username);
+        let promotedBy = memberUsername ? `Promoted by <a href="/member/${encodeURIComponent(memberUsername)}" target="_blank" rel="noopener noreferrer">${escapeHtml(memberUsername)}</a>` : 'Promoted by V2EX member';
+
+        if (displayFormat === 'small-with-description' && !imgSmallUrl) {
+            displayFormat = 'text-only';
+        } else if (displayFormat === 'banner-only' && !imgBannerUrl) {
+            displayFormat = 'text-only';
+        } else if ((displayFormat === 'big-only' || displayFormat === 'big-with-description' || displayFormat === 'big-with-title-description-button') && !imgBigUrl) {
+            displayFormat = 'text-only';
+        }
+
+        html = `<div class="pro-unit-title">${title}</div>`;
+        switch(displayFormat) {
+            case 'text-only':
+                html += `
+                    <div class="pro-unit">
+                    <div class="pro-unit-description flex-one-row gap10">
+                        <div data-pro-link="${link}">${description}</div>
+                        <div><a href="${link}" class="pro-unit-go" target="_blank" rel="noopener noreferrer">›</a>
+                        </div>
+                    </div>
+                    </div>
+                `;
+                break;
+
+            case 'small-with-description':
+                html += `<div class="pro-unit flex-one-row">
+                    ${imgSmallUrl ? `<div class="pro-unit-small-image">
+                        <a href="${link}" target="_blank" rel="noopener noreferrer"><img src="${escapeHtml(imgSmallUrl)}" class="pro-unit-img" style="max-width: 130px; max-height: 100px;" alt="" /></a>
+                    </div>` : ''}
+                    <div data-pro-link="${link}" class="pro-unit-description">${description}</div>
+                </div>`;
+                break;
+
+            case 'banner-only':
+                html += `<div class="cell"><a href="${link}" target="_blank" rel="noopener noreferrer"><img src="${escapeHtml(imgBannerUrl)}" class="pro-unit-img" style="max-width: 250px; max-height: 60px; display: block; vertical-align: bottom;" alt="" /></a></div>`;
+                break;
+
+            case 'big-only':
+                html += `<div class="cell"><a href="${link}" target="_blank" rel="noopener noreferrer"><img src="${escapeHtml(imgBigUrl)}" class="pro-unit-img" style="max-width: 500px; max-height: 500px; width: 100%; display: block; vertical-align: bottom;" alt="" /></a></div>`;
+                break;
+
+            case 'big-with-description':
+                html += `<div class="inner" style="padding-bottom: 0px;"><a href="${link}" target="_blank" rel="noopener noreferrer"><img src="${escapeHtml(imgBigUrl)}" class="pro-unit-img" style="max-width: 500px; max-height: 500px; width: 100%; display: block; vertical-align: bottom;" alt="" /></a></div>`;
+                html += `<div class="pro-unit-description flex-one-row gap10">
+                    <div data-pro-link="${link}">${description}</div>
+                    <div><a href="${link}" class="pro-unit-go" target="_blank" rel="noopener noreferrer">›</a></div></div>`;
+                break;
+
+            case 'big-with-title-description-button':
+                html += `<div class="inner" style="padding-bottom: 0px;"><a href="${link}" target="_blank" rel="noopener noreferrer"><img src="${escapeHtml(imgBigUrl)}" class="pro-unit-img" style="max-width: 500px; max-height: 500px; width: 100%; display: block; vertical-align: bottom;" alt="" /></a></div>`;
+                html += `<div class="pro-unit-description">
+                    <div style="text-align: center" data-pro-link="${link}">${description}</div>
+                    </div>`;
+                html += `<div class="pro-unit-cta-container"><a href="${link}" target="_blank" rel="noopener noreferrer" class="pro-unit-cta">${callToAction}</a></div>`;
+                break;
+
+            default:
+                html += `
+                    <div class="pro-unit-description flex-one-row gap10">
+                        <div data-pro-link="${link}">${description}</div>
+                        <div><a href="${link}" class="pro-unit-go" target="_blank" rel="noopener noreferrer">›</a></div>
+                    </div>
+                `;
+        }
+
+        html += `<div class="pro-unit-from flex-one-row gap10">
+        <div>${promotedBy}</div>
+        <div><a href="/pro/about" target="_blank" rel="noopener noreferrer" class="fade"><i class="fa fa-question-circle fade"></i> <span style="font-size: 12px; color: var(--color-fade)">PRO</span></a></div>
+        </div>`
+
+        return html;
+    }
+
+    // Load campaign from emitter
+    var emitterUrl = '/pro/emitter';
+    var proFormat = null;
+    if (proFormat) {
+        emitterUrl += '?format=' + encodeURIComponent(proFormat);
+    }
+    var proMemberId = null;
+    if (proMemberId) {
+        emitterUrl += (proFormat ? '&' : '?') + 'member_id=' + encodeURIComponent(proMemberId);
+    }
+    var xhr = new XMLHttpRequest();
+    xhr.open('GET', emitterUrl, true);
+    xhr.setRequestHeader('Content-Type', 'application/json');
+
+    xhr.onreadystatechange = function() {
+        if (xhr.readyState === 4) {
+            if (xhr.status === 200) {
+                try {
+                    var campaign = JSON.parse(xhr.responseText);
+                    if (campaign && campaign.id) {
+                        var html = renderCampaign(campaign);
+                        var container = document.getElementById('pro-campaign-container');
+                        if (html) {
+                            container.innerHTML = html;
+                            bindCampaignLinks(container);
+                            container.style.display = '';
+                        } else {
+                            container.style.display = 'none';
+                        }
+                    } else {
+                        document.getElementById('pro-campaign-container').style.display = 'none';
+                    }
+                } catch (e) {
+                    document.getElementById('pro-campaign-container').style.display = 'none';
+                    console.log('Error parsing campaign data: ' + e.message);
+                }
+            } else {
+                document.getElementById('pro-campaign-container').style.display = 'none';
+                console.log('Error loading campaign: HTTP ' + xhr.status);
+            }
+        }
+    };
+
+    xhr.send();
+});
+</script>
+                    <div class="sep20"></div>
+                    
+                    
+                    
+                
+            </div>
+            <div id="Main">
+                <div class="sep20"></div>
+                
+<div class="box">
+    
+    <div class="header flex-one-row"><span><a href="/">V2EX</a> <span class="chevron">&nbsp;›&nbsp;</span> 小程序</span><span class="fade f12"><!--共 96 个主题--></span></div>
+    
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/lyxxxh2"><img src="https://cdn.v2ex.com/avatar/683e/710d/583505_xlarge.png?m=1776159443" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="lyxxxh2" data-uid="583505" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1263197#reply2" class="topic-link" id="topic-link-1263197">才发现自己小程序路线走错了,以前全在自嗨的。</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/share">分享发现</a> &nbsp;•&nbsp; <strong><a href="/member/lyxxxh2">lyxxxh2</a></strong> &nbsp;•&nbsp; <span title="2026-12-09 17:25:08 +08:00">1 day ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/Musong">Musong</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1263197#reply2" class="count_livid">2</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/Sezxy"><img src="https://cdn.v2ex.com/avatar/d6ca/4972/312242_xlarge.png?m=1780449117" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="Sezxy" data-uid="312242" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1263130#reply2" class="topic-link" id="topic-link-1263130">现在医院小程序的检查报告都有 AI 解析功能了</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/share">分享发现</a> &nbsp;•&nbsp; <strong><a href="/member/Sezxy">Sezxy</a></strong> &nbsp;•&nbsp; <span title="2026-12-09 13:54:27 +08:00">1 day ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/VWWWWWWW">VWWWWWWW</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1263130#reply2" class="count_livid">2</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/wtg2023"><img src="https://cdn.v2ex.com/avatar/0e3f/6f70/662005_xlarge.png?m=1754354782" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="wtg2023" data-uid="662005" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1262973#reply0" class="topic-link" id="topic-link-1262973">从一坨屎，到一个小程序。</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/product">产品发布</a> &nbsp;•&nbsp; <strong><a href="/member/wtg2023">wtg2023</a></strong> &nbsp;•&nbsp; <span title="2026-12-08 10:24:07 +08:00">2 days ago</span></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/limitlimiter"><img src="https://cdn.v2ex.com/gravatar/ef60bdb4869b8cfa0d170c5659b3b005?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="limitlimiter" data-uid="755673" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1262841#reply148" class="topic-link" id="topic-link-1262841">送 50 个终身 Pro 码：把村驴家常菜谱做成了小程序「饭喜」，支持按预算一键配菜</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/limitlimiter">limitlimiter</a></strong> &nbsp;•&nbsp; <span title="2026-12-08 23:51:16 +08:00">2 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/edsion996">edsion996</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1262841#reply148" class="count_livid">148</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/hobbyliu"><img src="https://cdn.v2ex.com/avatar/4a5d/0346/111151_large.png?m=1739868215" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="hobbyliu" data-uid="111151" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1262823#reply0" class="topic-link" id="topic-link-1262823">写了一个 Freebuddy 微信小程序端，国内直连远程管理 codex, agy, cc, cursor, dsh 等 14 家主流 agent</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/hobbyliu">hobbyliu</a></strong> &nbsp;•&nbsp; <span title="2026-12-07 17:04:45 +08:00">3 days ago</span></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/jinglakers"><img src="https://cdn.v2ex.com/gravatar/1d155748df52a2078a2037c398d9d0e9?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="jinglakers" data-uid="315691" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1262540#reply2" class="topic-link" id="topic-link-1262540">AI 颜值分析工具有哪些？聊聊个人形象分析的功能与体验</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/promotions">推广</a> &nbsp;•&nbsp; <strong><a href="/member/jinglakers">jinglakers</a></strong> &nbsp;•&nbsp; <span title="2026-12-09 16:38:26 +08:00">1 day ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/jinglakers">jinglakers</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1262540#reply2" class="count_livid">2</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/WebCat4"><img src="https://cdn.v2ex.com/gravatar/0ad2291122a453d70d4312be12e808a4?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="WebCat4" data-uid="714140" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1262182#reply0" class="topic-link" id="topic-link-1262182">上次在 V 站分享「老外这么读」，有朋友问：做出来之后，真的会有人用吗？</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/share">分享发现</a> &nbsp;•&nbsp; <strong><a href="/member/WebCat4">WebCat4</a></strong> &nbsp;•&nbsp; <span title="2026-12-04 15:11:16 +08:00">6 days ago</span></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/sayid"><img src="https://cdn.v2ex.com/gravatar/6315607e76a21b308ae0aac340abb877?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="sayid" data-uid="246740" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1262076#reply3" class="topic-link" id="topic-link-1262076">做了一个马拉松/越野跑备赛日历，还配了块墨水屏，想听听 V2EX 跑友意见</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/sayid">sayid</a></strong> &nbsp;•&nbsp; <span title="2026-12-04 10:34:18 +08:00">6 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/sayid">sayid</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1262076#reply3" class="count_livid">3</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/thx2u"><img src="https://cdn.v2ex.com/avatar/adf0/61be/531986_large.png?m=1791031514" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="thx2u" data-uid="531986" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1261998#reply38" class="topic-link" id="topic-link-1261998">微信适配 iPhone Duo</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/apple">Apple</a> &nbsp;•&nbsp; <strong><a href="/member/thx2u">thx2u</a></strong> &nbsp;•&nbsp; <span title="2026-12-07 22:18:49 +08:00">3 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/KevinChan">KevinChan</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1261998#reply38" class="count_livid">38</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/dottieworks"><img src="https://cdn.v2ex.com/avatar/9b63/4e34/321085_large.png?m=1589011956" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="dottieworks" data-uid="321085" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1261977#reply1" class="topic-link" id="topic-link-1261977">业余折腾了一个干净的微信小程序「奇趣小口袋」，顺手搓了个高清防抖版合成大西瓜，欢迎提建议</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/wechat">微信</a> &nbsp;•&nbsp; <strong><a href="/member/dottieworks">dottieworks</a></strong> &nbsp;•&nbsp; <span title="2026-12-04 10:14:52 +08:00">6 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/dottieworks">dottieworks</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1261977#reply1" class="count_livid">1</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/289396212"><img src="https://cdn.v2ex.com/gravatar/9102c9a79751e53a01fb4f460c0d8bc1?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="289396212" data-uid="509968" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1261943#reply5" class="topic-link" id="topic-link-1261943">家人们，如果我用 Claude code 开发微信小程序会被封号吗？</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/wechat">微信</a> &nbsp;•&nbsp; <strong><a href="/member/289396212">289396212</a></strong> &nbsp;•&nbsp; <span title="2026-12-04 02:26:31 +08:00">7 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/cense">cense</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1261943#reply5" class="count_livid">5</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/zk98"><img src="https://cdn.v2ex.com/avatar/28f0/63f6/642269_xlarge.png?m=1743663316" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="zk98" data-uid="642269" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1261874#reply1" class="topic-link" id="topic-link-1261874">vibe coding 了一个查看贵金属行情的小程序——观金序，支持各种贵金属及历史价格查询 欢迎各位使用</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/zk98">zk98</a></strong> &nbsp;•&nbsp; <span title="2026-12-03 13:50:09 +08:00">7 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/admin948">admin948</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1261874#reply1" class="count_livid">1</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/ty5yidc"><img src="https://cdn.v2ex.com/avatar/4dc2/c645/362284_xlarge.png?m=1795388490" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="ty5yidc" data-uid="362284" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1261747#reply24" class="topic-link" id="topic-link-1261747">做了个微信小程序，出门也能用语音喊电脑上的 Claude Code 改代码、跑测试</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/promotions">推广</a> &nbsp;•&nbsp; <strong><a href="/member/ty5yidc">ty5yidc</a></strong> &nbsp;•&nbsp; <span title="2026-12-04 11:32:00 +08:00">6 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/ty5yidc">ty5yidc</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1261747#reply24" class="count_livid">24</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/helloworldxxx"><img src="https://cdn.v2ex.com/avatar/2350/58c8/659048_xlarge.png?m=1756778689" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="helloworldxxx" data-uid="659048" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1261620#reply4" class="topic-link" id="topic-link-1261620">做了个微信小程序，能和朋友一起组队减重，各自多少斤只有自己知道</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/helloworldxxx">helloworldxxx</a></strong> &nbsp;•&nbsp; <span title="2026-12-02 16:54:28 +08:00">8 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/helloworldxxx">helloworldxxx</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1261620#reply4" class="count_livid">4</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/rsyjjsn"><img src="https://cdn.v2ex.com/gravatar/b771854cbf1c154a4fd80432d7877d4b?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="rsyjjsn" data-uid="549325" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1261479#reply4" class="topic-link" id="topic-link-1261479">低成本独立开发：以代码仓库为底座，打造 0 后端开发小程序云同步功能的电子礼簿，欢迎大家试用</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"><li class="fa fa-chevron-up"></li> &nbsp;1 &nbsp;&nbsp; </div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/rsyjjsn">rsyjjsn</a></strong> &nbsp;•&nbsp; <span title="2026-12-03 10:21:27 +08:00">7 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/rsyjjsn">rsyjjsn</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1261479#reply4" class="count_livid">4</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/japhetjiu699"><img src="https://cdn.v2ex.com/avatar/6e13/26e4/648759_xlarge.png?m=1793698468" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="japhetjiu699" data-uid="648759" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1261337#reply6" class="topic-link" id="topic-link-1261337">各位 25+的 V 友，有没有感觉自己的记忆力在下降？</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/share">分享发现</a> &nbsp;•&nbsp; <strong><a href="/member/japhetjiu699">japhetjiu699</a></strong> &nbsp;•&nbsp; <span title="2026-12-02 11:19:39 +08:00">8 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/chaoooooos">chaoooooos</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1261337#reply6" class="count_livid">6</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/lvxiaomao"><img src="https://cdn.v2ex.com/avatar/8cd4/cc75/520698_xlarge.png?m=1794386158" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="lvxiaomao" data-uid="520698" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1261276#reply5" class="topic-link" id="topic-link-1261276">现在大家做微信小程序/小游戏的后端存储是如何处理的？</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/wechat">微信</a> &nbsp;•&nbsp; <strong><a href="/member/lvxiaomao">lvxiaomao</a></strong> &nbsp;•&nbsp; <span title="2026-12-07 13:37:18 +08:00">3 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/sakurawzt">sakurawzt</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1261276#reply5" class="count_livid">5</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/haidii"><img src="https://cdn.v2ex.com/gravatar/b475ef38af81f4c0e5dfd8d08c49ad34?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="haidii" data-uid="436319" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1261196#reply0" class="topic-link" id="topic-link-1261196">独立开发｜写了个专注力训练小程序，求 V 友反馈</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/haidii">haidii</a></strong> &nbsp;•&nbsp; <span title="2026-12-01 11:23:50 +08:00">9 days ago</span></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/Cancer0204"><img src="https://cdn.v2ex.com/gravatar/f0d11b2c43974133389241efe4bc043d?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="Cancer0204" data-uid="620387" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1260968#reply2" class="topic-link" id="topic-link-1260968">撸了一个小程序和一个小游戏，一个讲睡前故事，一个圈猫</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/Cancer0204">Cancer0204</a></strong> &nbsp;•&nbsp; <span title="2026-11-30 16:32:59 +08:00">Nov 30</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/Cancer0204">Cancer0204</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1260968#reply2" class="count_livid">2</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/ydong"><img src="https://cdn.v2ex.com/gravatar/5c1fceaf8168e9e68fda158a84bafcf1?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="ydong" data-uid="626621" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1260948#reply0" class="topic-link" id="topic-link-1260948">三方小程序短链 short link 生成求解答</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/qna">问与答</a> &nbsp;•&nbsp; <strong><a href="/member/ydong">ydong</a></strong> &nbsp;•&nbsp; <span title="2026-11-30 14:41:08 +08:00">Nov 30</span></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/vverr"><img src="https://cdn.v2ex.com/gravatar/0d477d0a6d67ec2d7eeb09a3fe544a5a?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="vverr" data-uid="477915" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1260448#reply8" class="topic-link" id="topic-link-1260448">需要上传图片的微信小程序是不是必须买付费服务才能过审</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/wechat">微信</a> &nbsp;•&nbsp; <strong><a href="/member/vverr">vverr</a></strong> &nbsp;•&nbsp; <span title="2026-12-01 18:37:47 +08:00">9 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/vverr">vverr</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1260448#reply8" class="count_livid">8</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/rateltalk"><img src="https://cdn.v2ex.com/gravatar/f475e9ec3926841965209f62cc90a1d4?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="rateltalk" data-uid="211854" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1260397#reply3" class="topic-link" id="topic-link-1260397">做了个邮箱发票归集的小程序，有没有需要用的</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/rateltalk">rateltalk</a></strong> &nbsp;•&nbsp; <span title="2026-11-27 18:00:36 +08:00">Nov 27</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/SenLief">SenLief</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1260397#reply3" class="count_livid">3</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/kailyn"><img src="https://cdn.v2ex.com/avatar/f078/fd89/449768_xlarge.png?m=1790069347" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="kailyn" data-uid="449768" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1260352#reply0" class="topic-link" id="topic-link-1260352">做了一个带语音播报的健身计时小程序，个人开发，零服务器</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/kailyn">kailyn</a></strong> &nbsp;•&nbsp; <span title="2026-11-27 15:55:25 +08:00">Nov 27</span></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/weisein"><img src="https://cdn.v2ex.com/avatar/52d3/c515/321809_xlarge.png?m=1795760857" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="weisein" data-uid="321809" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1260318#reply41" class="topic-link" id="topic-link-1260318">做了一个食品条码查询小程序，却发现产品推广比开发更难</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/programmer">程序员</a> &nbsp;•&nbsp; <strong><a href="/member/weisein">weisein</a></strong> &nbsp;•&nbsp; <span title="2026-11-29 01:27:21 +08:00">Nov 29</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/SnowyParadise">SnowyParadise</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1260318#reply41" class="count_livid">41</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/jimczj007"><img src="https://cdn.v2ex.com/avatar/ffba/e1fd/360806_xlarge.png?m=1694599119" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="jimczj007" data-uid="360806" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1259996#reply0" class="topic-link" id="topic-link-1259996">牌友迹，一个给朋友聚会记分的小程序</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/jimczj007">jimczj007</a></strong> &nbsp;•&nbsp; <span title="2026-11-26 14:11:55 +08:00">Nov 26</span></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/lanzm"><img src="https://cdn.v2ex.com/gravatar/945ac3572456983cfedadfd6c39c57f1?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="lanzm" data-uid="377420" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1259873#reply2" class="topic-link" id="topic-link-1259873">分享一个自己做的背单词微信小程序：随手词卡（开源，无广告，免登录）</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/wechat">微信</a> &nbsp;•&nbsp; <strong><a href="/member/lanzm">lanzm</a></strong> &nbsp;•&nbsp; <span title="2026-11-26 10:55:57 +08:00">Nov 26</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/lanzm">lanzm</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1259873#reply2" class="count_livid">2</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/xx841140091"><img src="https://cdn.v2ex.com/gravatar/70291bf13337add68fd796dd7052c2bc?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="xx841140091" data-uid="555502" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1259782#reply1" class="topic-link" id="topic-link-1259782">[前端] 9 年前端，找福州本地工作</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/cv">求职</a> &nbsp;•&nbsp; <strong><a href="/member/xx841140091">xx841140091</a></strong> &nbsp;•&nbsp; <span title="2026-11-25 18:18:25 +08:00">Nov 25</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/xx841140091">xx841140091</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1259782#reply1" class="count_livid">1</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/devhxy"><img src="https://cdn.v2ex.com/gravatar/fc6fea8ccefece21871248bf33a73fc7?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="devhxy" data-uid="666143" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1259777#reply1" class="topic-link" id="topic-link-1259777">最头疼的是每天去买菜，给老婆开发了一个买菜清单小程序</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/devhxy">devhxy</a></strong> &nbsp;•&nbsp; <span title="2026-11-25 19:25:10 +08:00">Nov 25</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/ClutchBear01">ClutchBear01</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1259777#reply1" class="count_livid">1</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/lyxxxh2"><img src="https://cdn.v2ex.com/avatar/683e/710d/583505_xlarge.png?m=1776159443" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="lyxxxh2" data-uid="583505" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1259105#reply0" class="topic-link" id="topic-link-1259105">把用户从旧小程序迁移到新小程序情况分析</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/share">分享发现</a> &nbsp;•&nbsp; <strong><a href="/member/lyxxxh2">lyxxxh2</a></strong> &nbsp;•&nbsp; <span title="2026-11-23 13:47:01 +08:00">Nov 23</span></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/corona"><img src="https://cdn.v2ex.com/avatar/8bbf/558a/192763_large.png?m=1484402368" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="corona" data-uid="192763" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1258972#reply0" class="topic-link" id="topic-link-1258972">做了个微信小程序「熊熊时间工具」，来试试盲按 10 秒</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/corona">corona</a></strong> &nbsp;•&nbsp; <span title="2026-11-23 00:37:40 +08:00">Nov 23</span></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/AsianChampion"><img src="https://cdn.v2ex.com/gravatar/36438ad5787a0ba27823e02a0f774dbf?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="AsianChampion" data-uid="489734" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1258666#reply5" class="topic-link" id="topic-link-1258666">分享自己写的小程序 - 麻将学习助手</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/share">分享发现</a> &nbsp;•&nbsp; <strong><a href="/member/AsianChampion">AsianChampion</a></strong> &nbsp;•&nbsp; <span title="2026-12-08 11:16:04 +08:00">2 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/bigworlddong">bigworlddong</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1258666#reply5" class="count_livid">5</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/basketballrap"><img src="https://cdn.v2ex.com/gravatar/d87cd5f684acb4b39eb5fff820f3a25b?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="basketballrap" data-uid="418452" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1258415#reply6" class="topic-link" id="topic-link-1258415">做了一个「无限重开人生副本」小程序，欢迎体验</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/basketballrap">basketballrap</a></strong> &nbsp;•&nbsp; <span title="2026-11-20 14:11:02 +08:00">Nov 20</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/DaguguJ">DaguguJ</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1258415#reply6" class="count_livid">6</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/rain423"><img src="https://cdn.v2ex.com/avatar/8c9e/e33e/359714_large.png?m=1627293503" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="rain423" data-uid="359714" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1258212#reply1" class="topic-link" id="topic-link-1258212">我做了一个记录喝水的小程序“有没有喝水”，欢迎体验反馈。</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/rain423">rain423</a></strong> &nbsp;•&nbsp; <span title="2026-11-19 12:56:12 +08:00">Nov 19</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/ab">ab</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1258212#reply1" class="count_livid">1</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/kevinycm"><img src="https://cdn.v2ex.com/avatar/7d1c/bc0c/135611_xlarge.png?m=1648715485" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="kevinycm" data-uid="135611" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1258133#reply0" class="topic-link" id="topic-link-1258133">做了个微信小程序「纸间片语」，可以随手记一句，也能和朋友交换一封信</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/kevinycm">kevinycm</a></strong> &nbsp;•&nbsp; <span title="2026-11-19 00:55:18 +08:00">Nov 19</span></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/h2mpz"><img src="https://cdn.v2ex.com/gravatar/8a77c8fa7692bc598e917431c89046ef?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="h2mpz" data-uid="636359" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1257632#reply4" class="topic-link" id="topic-link-1257632">建了一个 ai 小游戏，小程序的交流群，有兴趣的可以进来</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/programmer">程序员</a> &nbsp;•&nbsp; <strong><a href="/member/h2mpz">h2mpz</a></strong> &nbsp;•&nbsp; <span title="2026-11-18 09:48:40 +08:00">Nov 18</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/h2mpz">h2mpz</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1257632#reply4" class="count_livid">4</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/basketballrap"><img src="https://cdn.v2ex.com/gravatar/d87cd5f684acb4b39eb5fff820f3a25b?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="basketballrap" data-uid="418452" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1257614#reply8" class="topic-link" id="topic-link-1257614">开发了一个健身小程序</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/basketballrap">basketballrap</a></strong> &nbsp;•&nbsp; <span title="2026-11-17 17:22:14 +08:00">Nov 17</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/venusbox">venusbox</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1257614#reply8" class="count_livid">8</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/renyiqiu"><img src="https://cdn.v2ex.com/avatar/f1cb/0719/199239_large.png?m=1794531324" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="renyiqiu" data-uid="199239" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1257493#reply0" class="topic-link" id="topic-link-1257493">A 股大跌，太痛了，这小程序依然有用</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/renyiqiu">renyiqiu</a></strong> &nbsp;•&nbsp; <span title="2026-11-16 18:36:49 +08:00">Nov 16</span></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/basketballrap"><img src="https://cdn.v2ex.com/gravatar/d87cd5f684acb4b39eb5fff820f3a25b?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="basketballrap" data-uid="418452" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1257379#reply0" class="topic-link" id="topic-link-1257379">开发了一个解压休闲游戏小程序，欢迎体验</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/basketballrap">basketballrap</a></strong> &nbsp;•&nbsp; <span title="2026-11-16 12:09:59 +08:00">Nov 16</span></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/euronx"><img src="https://cdn.v2ex.com/gravatar/ec784d5ab270691c29d699a9e97d5a6c?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="euronx" data-uid="499696" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1257063#reply0" class="topic-link" id="topic-link-1257063">Vibe 了一个微信小程序，用于查找苹果设备的 IPSW 文件下载链接</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/promotions">推广</a> &nbsp;•&nbsp; <strong><a href="/member/euronx">euronx</a></strong> &nbsp;•&nbsp; <span title="2026-11-14 17:10:59 +08:00">Nov 14</span></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/ccsulzf0627"><img src="https://cdn.v2ex.com/gravatar/4d570a6ff6019dcd60dd3d7791a2142d?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="ccsulzf0627" data-uid="320334" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1256898#reply5" class="topic-link" id="topic-link-1256898">讨好老婆，做了个小程序</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/ccsulzf0627">ccsulzf0627</a></strong> &nbsp;•&nbsp; <span title="2026-11-15 20:14:27 +08:00">Nov 15</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/ccsulzf0627">ccsulzf0627</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1256898#reply5" class="count_livid">5</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/Freeego"><img src="https://cdn.v2ex.com/avatar/cdee/7f63/415057_large.png?m=1794278797" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="Freeego" data-uid="415057" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1256847#reply0" class="topic-link" id="topic-link-1256847">做了个 AA 记账小程序，合个账</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/Freeego">Freeego</a></strong> &nbsp;•&nbsp; <span title="2026-11-13 15:38:39 +08:00">Nov 13</span></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/SamRol"><img src="https://cdn.v2ex.com/avatar/8644/b727/505029_xlarge.png?m=1794534501" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="SamRol" data-uid="505029" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1256693#reply12" class="topic-link" id="topic-link-1256693">做了个解析油管和 X 视频的小程序 无广告自用</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/SamRol">SamRol</a></strong> &nbsp;•&nbsp; <span title="2026-11-13 13:51:02 +08:00">Nov 13</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/insomniowl">insomniowl</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1256693#reply12" class="count_livid">12</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/renyiqiu"><img src="https://cdn.v2ex.com/avatar/f1cb/0719/199239_large.png?m=1794531324" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="renyiqiu" data-uid="199239" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1256673#reply104" class="topic-link" id="topic-link-1256673">得罪了老婆，做了个小程序</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/renyiqiu">renyiqiu</a></strong> &nbsp;•&nbsp; <span title="2026-11-15 21:37:45 +08:00">Nov 15</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/renyiqiu">renyiqiu</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1256673#reply104" class="count_livid">104</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/verylove"><img src="https://cdn.v2ex.com/avatar/3e58/351e/311958_xlarge.png?m=1794478789" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="verylove" data-uid="311958" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1256553#reply2" class="topic-link" id="topic-link-1256553">想听听你的想法！</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/verylove">verylove</a></strong> &nbsp;•&nbsp; <span title="2026-11-13 08:22:24 +08:00">Nov 13</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/verylove">verylove</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1256553#reply2" class="count_livid">2</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/verylove"><img src="https://cdn.v2ex.com/avatar/3e58/351e/311958_xlarge.png?m=1794478789" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="verylove" data-uid="311958" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1256531#reply0" class="topic-link" id="topic-link-1256531">海边玩家的工具，想听听你的想法！</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/verylove">verylove</a></strong> &nbsp;•&nbsp; <span title="2026-11-12 17:02:11 +08:00">Nov 12</span></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/ohohohh"><img src="https://cdn.v2ex.com/gravatar/b50e5d40a3233a96b5a19018fdad845c?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="ohohohh" data-uid="513201" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1256469#reply0" class="topic-link" id="topic-link-1256469">现在有很多浏览器可以直接让 ai 调用了，那么微信小程序现在有什么办法可以让 ai 去学习其他的他们界面、交互呢</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/wechat">微信</a> &nbsp;•&nbsp; <strong><a href="/member/ohohohh">ohohohh</a></strong> &nbsp;•&nbsp; <span title="2026-11-12 14:38:36 +08:00">Nov 12</span></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/iamnotarobot0"><img src="https://cdn.v2ex.com/gravatar/47d859c2dce8277f6b84f16a821aabc7?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="iamnotarobot0" data-uid="377431" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1256131#reply15" class="topic-link" id="topic-link-1256131">下班累瘫了娃还要拉着玩，做了个随机出亲子游戏的小程序</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/iamnotarobot0">iamnotarobot0</a></strong> &nbsp;•&nbsp; <span title="2026-11-12 15:02:41 +08:00">Nov 12</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/Transcendence">Transcendence</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1256131#reply15" class="count_livid">15</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/GoflyYang"><img src="https://cdn.v2ex.com/avatar/8ce7/9bb6/467941_xlarge.png?m=1676477910" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="GoflyYang" data-uid="467941" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1256116#reply7" class="topic-link" id="topic-link-1256116">家里老人总翻纸质黄历，于是我做了个小程序「日有宜」</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/programmer">程序员</a> &nbsp;•&nbsp; <strong><a href="/member/GoflyYang">GoflyYang</a></strong> &nbsp;•&nbsp; <span title="2026-11-12 12:29:39 +08:00">Nov 12</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/GoflyYang">GoflyYang</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1256116#reply7" class="count_livid">7</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/qiancheng"><img src="https://cdn.v2ex.com/avatar/1c8f/9b1e/127171_xlarge.png?m=1772965595" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="qiancheng" data-uid="127171" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1255877#reply10" class="topic-link" id="topic-link-1255877">怎么抓那些在微信小程序里的各个医院里自己的检查/检验报告， 求指导求提示</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/wechat">微信</a> &nbsp;•&nbsp; <strong><a href="/member/qiancheng">qiancheng</a></strong> &nbsp;•&nbsp; <span title="2026-11-16 23:54:48 +08:00">Nov 16</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/MorningBOBO">MorningBOBO</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1255877#reply10" class="count_livid">10</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/basketballrap"><img src="https://cdn.v2ex.com/gravatar/d87cd5f684acb4b39eb5fff820f3a25b?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="basketballrap" data-uid="418452" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1255846#reply5" class="topic-link" id="topic-link-1255846">开发了一个小程序「练个薄肌」</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/basketballrap">basketballrap</a></strong> &nbsp;•&nbsp; <span title="2026-11-11 13:09:35 +08:00">Nov 11</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/zeyandeng">zeyandeng</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1255846#reply5" class="count_livid">5</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/zhaojingfeng"><img src="https://cdn.v2ex.com/gravatar/d047d4396631a53634ac7efa80e7e253?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="zhaojingfeng" data-uid="549218" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1255773#reply8" class="topic-link" id="topic-link-1255773">你们有没有为了报销，把上个月的订票短信翻一遍？</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/zhaojingfeng">zhaojingfeng</a></strong> &nbsp;•&nbsp; <span title="2026-11-11 09:02:47 +08:00">Nov 11</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/zhaojingfeng">zhaojingfeng</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1255773#reply8" class="count_livid">8</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/jerfoxu"><img src="https://cdn.v2ex.com/avatar/65f7/5f8e/474073_large.png?m=1792387835" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="jerfoxu" data-uid="474073" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1255660#reply5" class="topic-link" id="topic-link-1255660">微信小程序审核提示属社交-笔记范畴，怎么办？</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/wechat">微信</a> &nbsp;•&nbsp; <strong><a href="/member/jerfoxu">jerfoxu</a></strong> &nbsp;•&nbsp; <span title="2026-12-09 09:41:22 +08:00">1 day ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/Yuanwai">Yuanwai</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1255660#reply5" class="count_livid">5</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/zenjury"><img src="https://cdn.v2ex.com/gravatar/89a8545725c7f9e45dfecec0e5f32cc5?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="zenjury" data-uid="362009" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1255659#reply0" class="topic-link" id="topic-link-1255659">为了和邻居拼山姆，我用 AI 做了个小程序</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/zenjury">zenjury</a></strong> &nbsp;•&nbsp; <span title="2026-11-09 19:26:11 +08:00">Nov 9</span></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/aeroyu"><img src="https://cdn.v2ex.com/gravatar/122da94c3f9d6d063321f1954d0dae47?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="aeroyu" data-uid="296556" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1255566#reply2" class="topic-link" id="topic-link-1255566">闲着做了个吉他指板的小程序，欢迎指点和使用</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/aeroyu">aeroyu</a></strong> &nbsp;•&nbsp; <span title="2026-11-23 11:13:57 +08:00">Nov 23</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/aeroyu">aeroyu</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1255566#reply2" class="count_livid">2</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/fffkka"><img src="https://cdn.v2ex.com/gravatar/a5a136a92ce258e1729f2a41c320696f?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="fffkka" data-uid="823832" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1255443#reply16" class="topic-link" id="topic-link-1255443">[发码小程序] 写了一个发码的通用小程序，欢迎大家开发者试用。</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"><li class="fa fa-chevron-up"></li> &nbsp;1 &nbsp;&nbsp; </div><a class="node" href="/go/programmer">程序员</a> &nbsp;•&nbsp; <strong><a href="/member/fffkka">fffkka</a></strong> &nbsp;•&nbsp; <span title="2026-11-10 19:31:57 +08:00">Nov 10</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/fffkka">fffkka</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1255443#reply16" class="count_livid">16</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/linxu"><img src="https://cdn.v2ex.com/gravatar/edfe1b033fb224fda97d8616facfe4ef?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="linxu" data-uid="173750" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1255145#reply1" class="topic-link" id="topic-link-1255145">给大脑放个风，来「进度派」破个局 🧩</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/linxu">linxu</a></strong> &nbsp;•&nbsp; <span title="2026-11-07 12:35:59 +08:00">Nov 7</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/rob2026">rob2026</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1255145#reply1" class="count_livid">1</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/liqinliqin"><img src="https://cdn.v2ex.com/avatar/80d4/c0e3/23618_large.png?m=1787460815" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="liqinliqin" data-uid="23618" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1255075#reply5" class="topic-link" id="topic-link-1255075">分享一个我的小程序广告收入， ecpm 最高到过 670</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/share">分享发现</a> &nbsp;•&nbsp; <strong><a href="/member/liqinliqin">liqinliqin</a></strong> &nbsp;•&nbsp; <span title="2026-11-07 09:36:35 +08:00">Nov 7</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/liujan">liujan</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1255075#reply5" class="count_livid">5</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/lyxxxh2"><img src="https://cdn.v2ex.com/avatar/683e/710d/583505_xlarge.png?m=1776159443" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="lyxxxh2" data-uid="583505" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1255058#reply10" class="topic-link" id="topic-link-1255058">分析了下我小程序的盈利情况,亏了￥ 1659.71</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/share">分享发现</a> &nbsp;•&nbsp; <strong><a href="/member/lyxxxh2">lyxxxh2</a></strong> &nbsp;•&nbsp; <span title="2026-11-07 02:04:34 +08:00">Nov 7</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/jx26229">jx26229</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1255058#reply10" class="count_livid">10</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/lingfeng19"><img src="https://cdn.v2ex.com/gravatar/2a23599760f4300e39270fa38187bf79?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="lingfeng19" data-uid="568903" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1255054#reply0" class="topic-link" id="topic-link-1255054">做了一个锻炼组间计时小程序</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/lingfeng19">lingfeng19</a></strong> &nbsp;•&nbsp; <span title="2026-11-06 17:23:12 +08:00">Nov 6</span></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/zhddd"><img src="https://cdn.v2ex.com/avatar/65bc/94c8/655207_xlarge.png?m=1794118473" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="zhddd" data-uid="655207" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1255052#reply2" class="topic-link" id="topic-link-1255052">写了个火箭车小游戏练练手</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/zhddd">zhddd</a></strong> &nbsp;•&nbsp; <span title="2026-11-08 14:16:27 +08:00">Nov 8</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/zhddd">zhddd</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1255052#reply2" class="count_livid">2</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/liaowade"><img src="https://cdn.v2ex.com/avatar/4f35/c1ff/629445_xlarge.png?m=1793948846" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="liaowade" data-uid="629445" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1255008#reply19" class="topic-link" id="topic-link-1255008">做了一个叫「窝囊费」的小程序，大佬们给点意见。</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/liaowade">liaowade</a></strong> &nbsp;•&nbsp; <span title="2026-11-09 09:24:00 +08:00">Nov 9</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/allinQQQ">allinQQQ</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1255008#reply19" class="count_livid">19</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/zen920307"><img src="https://cdn.v2ex.com/avatar/3621/9269/761559_xlarge.png?m=1793947541" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="zen920307" data-uid="761559" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1255007#reply5" class="topic-link" id="topic-link-1255007">大麦 API 不对个人开发者开放，于是我自己建了一个 10 万场演出的数据库，欢迎体验极速录入你的演唱会记录，体验送会员</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/zen920307">zen920307</a></strong> &nbsp;•&nbsp; <span title="2026-11-06 15:45:35 +08:00">Nov 6</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/zen920307">zen920307</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1255007#reply5" class="count_livid">5</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/Need4more"><img src="https://cdn.v2ex.com/avatar/19ce/f31a/305835_xlarge.png?m=1792081243" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="Need4more" data-uid="305835" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1254885#reply35" class="topic-link" id="topic-link-1254885">微信小微杀死了所有的 笔记软件</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/programmer">程序员</a> &nbsp;•&nbsp; <strong><a href="/member/Need4more">Need4more</a></strong> &nbsp;•&nbsp; <span title="2026-11-09 16:12:16 +08:00">Nov 9</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/dnbllglbdbbllgtm">dnbllglbdbbllgtm</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1254885#reply35" class="count_livid">35</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/mir490005"><img src="https://cdn.v2ex.com/gravatar/ed13aec6009395c647216e03d5efece4?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="mir490005" data-uid="667968" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1254884#reply3" class="topic-link" id="topic-link-1254884">[上岸线] 听劝，我给国考查分工具做了个小程序</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/mir490005">mir490005</a></strong> &nbsp;•&nbsp; <span title="2026-11-06 11:06:23 +08:00">Nov 6</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/daisyliudi">daisyliudi</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1254884#reply3" class="count_livid">3</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/lssvip"><img src="https://cdn.v2ex.com/avatar/26af/d76d/540894_xlarge.png?m=1793540819" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="lssvip" data-uid="540894" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1254819#reply4" class="topic-link" id="topic-link-1254819">做了一款极简的文本记录小程序 LiteNoteGo</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/lssvip">lssvip</a></strong> &nbsp;•&nbsp; <span title="2026-11-06 01:58:09 +08:00">Nov 6</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/Need4more">Need4more</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1254819#reply4" class="count_livid">4</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/AdNoCarry"><img src="https://cdn.v2ex.com/gravatar/8d3668def45aa8d67d4fa0e716e3b3ab?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="AdNoCarry" data-uid="378467" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1254790#reply4" class="topic-link" id="topic-link-1254790">做了个头像小程序，可以捏猫狗、搭情侣头像，也能给自己的头像加节日装饰</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/AdNoCarry">AdNoCarry</a></strong> &nbsp;•&nbsp; <span title="2026-11-08 16:22:28 +08:00">Nov 8</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/AdNoCarry">AdNoCarry</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1254790#reply4" class="count_livid">4</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/phtonline"><img src="https://cdn.v2ex.com/avatar/e86f/bf86/685476_xlarge.png?m=1793604994" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="phtonline" data-uid="685476" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1254713#reply0" class="topic-link" id="topic-link-1254713">[3 更] 做了个拼豆图纸生成器：小程序备案通过正式上线，附 30 秒传输码真机演示</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/phtonline">phtonline</a></strong> &nbsp;•&nbsp; <span title="2026-11-05 14:30:46 +08:00">Nov 5</span></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/fffkka"><img src="https://cdn.v2ex.com/gravatar/a5a136a92ce258e1729f2a41c320696f?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="fffkka" data-uid="823832" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1254703#reply3" class="topic-link" id="topic-link-1254703">[分享] 用 Ai 弄了一个用于记录加班的 APP 吧~</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/promotions">推广</a> &nbsp;•&nbsp; <strong><a href="/member/fffkka">fffkka</a></strong> &nbsp;•&nbsp; <span title="2026-11-07 14:17:16 +08:00">Nov 7</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/fffkka">fffkka</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1254703#reply3" class="count_livid">3</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/colorfulee"><img src="https://cdn.v2ex.com/avatar/5fd3/7e48/361808_xlarge.png?m=1793789248" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="colorfulee" data-uid="361808" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1254513#reply11" class="topic-link" id="topic-link-1254513">写了个微信小程序：上传一张风景照， AI 帮你标注 6 个拍照姿势</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/wechat">微信</a> &nbsp;•&nbsp; <strong><a href="/member/colorfulee">colorfulee</a></strong> &nbsp;•&nbsp; <span title="2026-11-14 18:55:31 +08:00">Nov 14</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/colorfulee">colorfulee</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1254513#reply11" class="count_livid">11</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/specimen"><img src="https://cdn.v2ex.com/gravatar/aa701156bdd3543d84556e100452fc06?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="specimen" data-uid="646349" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1254282#reply4" class="topic-link" id="topic-link-1254282">给女儿和家人做了个英语跟读小程序，也想请 V 友试试</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/specimen">specimen</a></strong> &nbsp;•&nbsp; <span title="2026-11-04 09:51:23 +08:00">Nov 4</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/june4">june4</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1254282#reply4" class="count_livid">4</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/zeyangstudies"><img src="https://cdn.v2ex.com/gravatar/e9c3aa0c3c20d3f44021235e1a3bde10?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="zeyangstudies" data-uid="615398" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1254148#reply0" class="topic-link" id="topic-link-1254148">建行羊毛，蚊子腿也是肉</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/coupon-hunting">薅羊毛</a> &nbsp;•&nbsp; <strong><a href="/member/zeyangstudies">zeyangstudies</a></strong> &nbsp;•&nbsp; <span title="2026-11-03 15:20:00 +08:00">Nov 3</span></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/guoshencheng1"><img src="https://cdn.v2ex.com/gravatar/be11652717b96977caf79eb6e00c666c?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="guoshencheng1" data-uid="207219" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1254143#reply2" class="topic-link" id="topic-link-1254143">做了个旅行小程序路书+记账小程序</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/guoshencheng1">guoshencheng1</a></strong> &nbsp;•&nbsp; <span title="2026-11-03 15:33:31 +08:00">Nov 3</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/guoshencheng1">guoshencheng1</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1254143#reply2" class="count_livid">2</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/zhaojingfeng"><img src="https://cdn.v2ex.com/gravatar/d047d4396631a53634ac7efa80e7e253?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="zhaojingfeng" data-uid="549218" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1254060#reply2" class="topic-link" id="topic-link-1254060">记账、物品日均、油耗、订阅，我合成了一个</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/zhaojingfeng">zhaojingfeng</a></strong> &nbsp;•&nbsp; <span title="2026-11-03 14:24:12 +08:00">Nov 3</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/zhaojingfeng">zhaojingfeng</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1254060#reply2" class="count_livid">2</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/liKeYunKeji"><img src="https://cdn.v2ex.com/avatar/657f/7769/346445_xlarge.png?m=1794879272" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="liKeYunKeji" data-uid="346445" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1253946#reply2" class="topic-link" id="topic-link-1253946">微信小程序葵花码（太阳码）编码解码算法已被逆向，随意生成，已泛滥</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/programmer">程序员</a> &nbsp;•&nbsp; <strong><a href="/member/liKeYunKeji">liKeYunKeji</a></strong> &nbsp;•&nbsp; <span title="2026-11-03 09:45:05 +08:00">Nov 3</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/ShineyWang">ShineyWang</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1253946#reply2" class="count_livid">2</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/yuyinws"><img src="https://cdn.v2ex.com/avatar/2828/f808/528638_xlarge.png?m=1795142439" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="yuyinws" data-uid="528638" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1253842#reply9" class="topic-link" id="topic-link-1253842">「一屏一物」一个极简的工具类小程序（时钟/倒计时/番茄钟/日历）</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/yuyinws">yuyinws</a></strong> &nbsp;•&nbsp; <span title="2026-11-03 15:27:56 +08:00">Nov 3</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/lyc575757">lyc575757</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1253842#reply9" class="count_livid">9</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/thinkwei2012"><img src="https://cdn.v2ex.com/avatar/cc11/0f98/178598_large.png?m=1793457949" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="thinkwei2012" data-uid="178598" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1253460#reply0" class="topic-link" id="topic-link-1253460">分享最近做的两个小程序 - 心愿档案室 &amp; 本地工具箱</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/thinkwei2012">thinkwei2012</a></strong> &nbsp;•&nbsp; <span title="2026-10-31 22:54:34 +08:00">Oct 31</span></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/klos"><img src="https://cdn.v2ex.com/avatar/0cd9/9b40/473965_xlarge.png?m=1793252913" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="klos" data-uid="473965" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1253230#reply0" class="topic-link" id="topic-link-1253230">微信小程序流量主现在只用 100uv 就能开了</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/wechat">微信</a> &nbsp;•&nbsp; <strong><a href="/member/klos">klos</a></strong> &nbsp;•&nbsp; <span title="2026-10-30 16:16:30 +08:00">Oct 30</span></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/irvinglove"><img src="https://cdn.v2ex.com/gravatar/4dc24a5e324d15f9dda8ac59fd854350?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="irvinglove" data-uid="88938" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1253205#reply22" class="topic-link" id="topic-link-1253205">社区居民小程序首页四种样式，更 pick 哪一个？</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/qna">问与答</a> &nbsp;•&nbsp; <strong><a href="/member/irvinglove">irvinglove</a></strong> &nbsp;•&nbsp; <span title="2026-11-05 10:44:31 +08:00">Nov 5</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/irvinglove">irvinglove</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1253205#reply22" class="count_livid">22</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/jedeft"><img src="https://cdn.v2ex.com/gravatar/32c4cbaf6d15745f0c2582540a7038b7?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="jedeft" data-uid="427671" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1253060#reply7" class="topic-link" id="topic-link-1253060">有小程序被封了普通支付的大佬吗？</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/qna">问与答</a> &nbsp;•&nbsp; <strong><a href="/member/jedeft">jedeft</a></strong> &nbsp;•&nbsp; <span title="2026-10-30 22:57:05 +08:00">Oct 30</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/Chatterleys">Chatterleys</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1253060#reply7" class="count_livid">7</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/wang4249"><img src="https://cdn.v2ex.com/gravatar/abb70b2ed2fc64c19321ef014254516a?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="wang4249" data-uid="158478" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1252952#reply0" class="topic-link" id="topic-link-1252952">做了个小程序来算算你的银行卡余款够现在退休吗？</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/wang4249">wang4249</a></strong> &nbsp;•&nbsp; <span title="2026-10-29 19:06:41 +08:00">Oct 29</span></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/thinkingpey1989"><img src="https://cdn.v2ex.com/gravatar/1c813aef7b0e803703941950b5a3e53a?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="thinkingpey1989" data-uid="556237" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1252612#reply5" class="topic-link" id="topic-link-1252612">做了一款适合带小朋友打卡公园的小程序</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/thinkingpey1989">thinkingpey1989</a></strong> &nbsp;•&nbsp; <span title="2026-10-29 12:17:40 +08:00">Oct 29</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/beyondgamp">beyondgamp</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1252612#reply5" class="count_livid">5</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/Sill"><img src="https://cdn.v2ex.com/avatar/c0d1/de65/688439_xlarge.png?m=1793146693" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="Sill" data-uid="688439" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1252310#reply1" class="topic-link" id="topic-link-1252310">网页电台：随机一站 「小程序版本」</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/Sill">Sill</a></strong> &nbsp;•&nbsp; <span title="2026-10-28 08:27:20 +08:00">Oct 28</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/vusgnix">vusgnix</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1252310#reply1" class="count_livid">1</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/tongyuelong"><img src="https://cdn.v2ex.com/avatar/14e9/6802/176010_large.png?m=1499605313" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="tongyuelong" data-uid="176010" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1252037#reply16" class="topic-link" id="topic-link-1252037">I 人，喜欢羽毛球，有没有可以约球的小程序或者 APP 呢？</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/qna">问与答</a> &nbsp;•&nbsp; <strong><a href="/member/tongyuelong">tongyuelong</a></strong> &nbsp;•&nbsp; <span title="2026-10-27 19:16:14 +08:00">Oct 27</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/tongyuelong">tongyuelong</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1252037#reply16" class="count_livid">16</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/smithgoohappy"><img src="https://cdn.v2ex.com/avatar/6991/3d5e/679633_xlarge.png?m=1792939116" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="smithgoohappy" data-uid="679633" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1251706#reply0" class="topic-link" id="topic-link-1251706">由于本人英语只会听 说的发音不准 但是学校需要报听写 于是</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/pronunciation">发音</a> &nbsp;•&nbsp; <strong><a href="/member/smithgoohappy">smithgoohappy</a></strong> &nbsp;•&nbsp; <span title="2026-10-25 22:48:12 +08:00">Oct 25</span></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/Nalife520"><img src="https://cdn.v2ex.com/avatar/f7eb/43fa/635752_xlarge.png?m=1763464681" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="Nalife520" data-uid="635752" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1251336#reply0" class="topic-link" id="topic-link-1251336">最近用 Vibe Coding 做了个抛硬币小程序</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/Nalife520">Nalife520</a></strong> &nbsp;•&nbsp; <span title="2026-10-23 17:39:31 +08:00">Oct 23</span></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/insomniowl"><img src="https://cdn.v2ex.com/gravatar/50a53f2659fae96abc9d043a6ff6e1f4?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="insomniowl" data-uid="94795" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1251222#reply1" class="topic-link" id="topic-link-1251222">好几年没玩魔方了，最近 Vibe Coding 了个拍照解魔方的小程序</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/insomniowl">insomniowl</a></strong> &nbsp;•&nbsp; <span title="2026-11-07 19:59:19 +08:00">Nov 7</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/insomniowl">insomniowl</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1251222#reply1" class="count_livid">1</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/zgxxx"><img src="https://cdn.v2ex.com/avatar/dda4/91f9/347340_large.png?m=1739781408" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="zgxxx" data-uid="347340" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1251199#reply7" class="topic-link" id="topic-link-1251199">自己有取名需求，做了个根据八字取名的小程序</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/zgxxx">zgxxx</a></strong> &nbsp;•&nbsp; <span title="2026-10-23 15:21:18 +08:00">Oct 23</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/fulln">fulln</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1251199#reply7" class="count_livid">7</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/liKeYunKeji"><img src="https://cdn.v2ex.com/avatar/657f/7769/346445_xlarge.png?m=1794879272" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="liKeYunKeji" data-uid="346445" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1250900#reply2" class="topic-link" id="topic-link-1250900">这种小程序葵花码直跳链接是怎么做到的？</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/programmer">程序员</a> &nbsp;•&nbsp; <strong><a href="/member/liKeYunKeji">liKeYunKeji</a></strong> &nbsp;•&nbsp; <span title="2026-10-22 16:07:24 +08:00">Oct 22</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/ethsol">ethsol</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1250900#reply2" class="count_livid">2</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/euronx"><img src="https://cdn.v2ex.com/gravatar/ec784d5ab270691c29d699a9e97d5a6c?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="euronx" data-uid="499696" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1250801#reply8" class="topic-link" id="topic-link-1250801">Vibe 了一个轻断食 16+8 打卡小程序</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/promotions">推广</a> &nbsp;•&nbsp; <strong><a href="/member/euronx">euronx</a></strong> &nbsp;•&nbsp; <span title="2026-10-22 11:29:14 +08:00">Oct 22</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/euronx">euronx</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1250801#reply8" class="count_livid">8</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/dmonz"><img src="https://cdn.v2ex.com/gravatar/03f1652f783bd476a6bfddff504ef2ef?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="dmonz" data-uid="65727" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1250772#reply3" class="topic-link" id="topic-link-1250772">有什么比较火的 AI 算命软件吗？</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/ideas">奇思妙想</a> &nbsp;•&nbsp; <strong><a href="/member/dmonz">dmonz</a></strong> &nbsp;•&nbsp; <span title="2026-10-22 09:23:03 +08:00">Oct 22</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/lizhitai">lizhitai</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1250772#reply3" class="count_livid">3</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/SadBox"><img src="https://cdn.v2ex.com/gravatar/2a2978369685974b4a90c0ef0e84a304?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="SadBox" data-uid="345534" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1250570#reply0" class="topic-link" id="topic-link-1250570">做了一个小程序通知 ChatGPT 重置</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/SadBox">SadBox</a></strong> &nbsp;•&nbsp; <span title="2026-10-21 11:35:49 +08:00">Oct 21</span></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/mephisto"><img src="https://cdn.v2ex.com/avatar/efc7/802a/32412_xlarge.png?m=1792551551" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="mephisto" data-uid="32412" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1250547#reply2" class="topic-link" id="topic-link-1250547">上次说的图片存储做好了，提建议的那个用户都流失了..</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/mephisto">mephisto</a></strong> &nbsp;•&nbsp; <span title="2026-10-21 14:01:25 +08:00">Oct 21</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/mephisto">mephisto</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1250547#reply2" class="count_livid">2</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/SadBox"><img src="https://cdn.v2ex.com/gravatar/2a2978369685974b4a90c0ef0e84a304?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="SadBox" data-uid="345534" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1250513#reply0" class="topic-link" id="topic-link-1250513">做了一个微信小程序通知 ChatGPT 重置</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/wechat">微信</a> &nbsp;•&nbsp; <strong><a href="/member/SadBox">SadBox</a></strong> &nbsp;•&nbsp; <span title="2026-10-21 09:56:36 +08:00">Oct 21</span></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/jzefan"><img src="https://cdn.v2ex.com/avatar/4f8f/761f/324191_xlarge.png?m=1792502834" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="jzefan" data-uid="324191" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1250429#reply8" class="topic-link" id="topic-link-1250429">分享一个我自己写的一个小程序 “纸页快扫”</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/jzefan">jzefan</a></strong> &nbsp;•&nbsp; <span title="2026-11-27 15:00:01 +08:00">Nov 27</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/janima">janima</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1250429#reply8" class="count_livid">8</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/dbaazz"><img src="https://cdn.v2ex.com/avatar/6665/3fb7/374203_xlarge.png?m=1795006950" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="dbaazz" data-uid="374203" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1249958#reply5" class="topic-link" id="topic-link-1249958">写了个在普通 Chrome 里直接跑微信小程序的工具： wxa-runner</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/create">分享创造</a> &nbsp;•&nbsp; <strong><a href="/member/dbaazz">dbaazz</a></strong> &nbsp;•&nbsp; <span title="2026-10-19 15:39:33 +08:00">Oct 19</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/dbaazz">dbaazz</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1249958#reply5" class="count_livid">5</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<div class="cell item">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="48" valign="top" align="center"><a href="/member/jedeft"><img src="https://cdn.v2ex.com/gravatar/32c4cbaf6d15745f0c2582540a7038b7?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="jedeft" data-uid="427671" /></a></td>
+            <td width="10"></td>
+            <td width="auto" valign="middle"><span class="item_title"><a href="/t/1249560#reply13" class="topic-link" id="topic-link-1249560">微信小程序真的是没法弄了</a></span>
+            <div class="sep5"></div>
+            <span class="topic_info"><div class="votes"></div><a class="node" href="/go/wechat">微信</a> &nbsp;•&nbsp; <strong><a href="/member/jedeft">jedeft</a></strong> &nbsp;•&nbsp; <span title="2026-10-19 10:38:02 +08:00">Oct 19</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/bimbaloo">bimbaloo</a></strong></span>
+            </td>
+            <td width="70" align="right" valign="middle">
+                <a href="/t/1249560#reply13" class="count_livid">13</a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+    
+</div>
+
+            </div>
+            
+            
+        </div>
+        <div class="c"></div>
+        <div class="sep20"></div>
+    </div>
+    <div id="Bottom">
+        <div class="content">
+            <div class="inner">
+                <div class="sep10"></div>
+                    <div class="fr">
+                        <a href="https://www.digitalocean.com/?refcode=1b51f1a7651d" target="_blank"><div id="DigitalOcean"></div></a>
+                    </div>
+                    <strong><a href="/about" class="dark" target="_self">About</a> &nbsp; <span class="snow">·</span> &nbsp; <a href="https://edge.v2ex.com/help" class="dark" target="_self">Help</a> &nbsp; <span class="snow">·</span> &nbsp; <a href="/pro/about" class="dark" target="_self">Advertise</a> &nbsp; <span class="snow">·</span> &nbsp; <a href="https://blog.v2ex.com/" class="dark" target="_blank">Blog</a> &nbsp; <span class="snow">·</span> &nbsp; <a href="https://edge.v2ex.com/help/api" class="dark" target="_self">API</a> &nbsp; <span class="snow">·</span> &nbsp; <a href="/faq" class="dark" target="_self">FAQ</a> &nbsp; <span class="snow">·</span> &nbsp; <a href="/privacy" class="dark" target="_self">Privacy</a> &nbsp; <span class="snow">·</span> &nbsp; <a href="https://edge.v2ex.com/solana" class="dark" target="_self">Solana</a> &nbsp; <span class="snow">·</span> &nbsp; 3198 Online</strong> &nbsp; <span class="fade">Highest 6679</span> &nbsp; <span class="snow">·</span> &nbsp; <a href="/select/language" class="f11"><img src="/static/img/language.png?v=6a5cfa731dc71a3769f6daace6784739" width="16" align="absmiddle" id="ico-select-language" /> &nbsp; Select Language</a>
+                    <div class="sep20"></div>
+                    创意工作者们的社区
+                    <div class="sep5"></div>
+                    World is powered by solitude
+                    <div class="sep20"></div>
+                    <span class="small fade">VERSION: 3.9.8.5 · 15ms · <a href="/worldclock#utc">UTC 00:59</a> · <a href="/worldclock#pvg">PVG 08:59</a> · <a href="/worldclock#lax">LAX 16:59</a> · <a href="/worldclock#jfk">JFK 19:59</a><br />♥ Do have faith in what you're doing.</span>
+                <div class="sep10"></div>
+            </div>
+        </div>
+    </div>
+
+    
+
+    
+
+    
+
+    
+    <script>
+      (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+      (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+      m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+      })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+      ga('create', 'UA-11940834-2', 'v2ex.com');
+      ga('send', 'pageview');
+      
+
+    </script>
+    
+
+    
+    <script>document.addEventListener('DOMContentLoaded', function () { setupThemeSwitches(); setupInlineVideos(); });</script>
+<button class="scroll-top" data-scroll="up" type="button"><span>❯<span></button>
+</body>
+</html>
