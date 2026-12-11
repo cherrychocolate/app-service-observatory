@@ -1,243 +1,1374 @@
 {
-  "version": "v2026.12.04.1",
-  "date": "2026-12-04",
-  "previous_version": "v2026.12.03.2",
-  "week_key": "2026-W49",
-  "round_label": "每周五巡检／同周第三轮",
+  "version": "v2026.12.11.1",
+  "date": "2026-12-11",
+  "previous_version": "v2026.12.04.1",
+  "week_key": "2026-W50",
+  "round_label": "每周五巡检／2026-W50",
   "added": [
-    "松果专注力训练",
-    "睡前故事来啦",
-    "画地为牢大作战",
-    "叮叮运动计时器",
-    "随手词卡",
-    "牌友迹",
-    "易报销助手",
-    "羽球轮转记分助手",
-    "无限堆叠"
+    "地心寻宝",
+    "流沙考古",
+    "饭喜",
+    "FreeBuddy（微信小程序端）",
+    "老外这么读",
+    "呱唧备赛",
+    "奇趣小口袋",
+    "观金序",
+    "轻伴有约",
+    "电子礼簿（rsyjjsn）",
+    "北极星打卡",
+    "最强解环王",
+    "好友斗地主",
+    "球你排好序",
+    "我要去修行",
+    "咸鱼之王",
+    "的确很烧脑",
+    "万妖图录卷",
+    "巨兽破城进化",
+    "COTTI COFFEE 库迪咖啡",
+    "苏酒生态圈",
+    "Kimi 智能助手"
   ],
   "updated": [
     "点点合数",
     "fun16工具集合",
-    "捞火锅啊",
     "羊了个羊：星球",
-    "沉浸式清洁达人",
+    "捞火锅啊",
     "腾讯欢乐斗地主",
+    "沉浸式清洁达人",
     "QQ经典农场",
-    "甄嬛传：归来",
     "疯狂收杂物",
+    "老司机花式停车",
     "抓大鹅",
     "一箭又一箭",
-    "老司机花式停车",
+    "甄嬛传：归来",
+    "动物搬搬砖",
     "开心消消乐",
-    "拼图我最行",
+    "上个了车",
     "向末日开炮",
-    "不停找找找",
     "欢乐麻将",
     "天天斗地主真人版",
-    "天天象棋",
-    "砖了个砖",
-    "跳一跳",
-    "赵云与阿斗",
-    "三国：冰河时代",
     "向僵尸开炮",
-    "灵画师",
-    "镇魂街：破晓",
-    "我叫MT：崛起",
-    "青云诀之伏魔",
+    "三国：冰河时代",
+    "浪漫餐厅",
+    "我要去修行",
     "梦幻消除战",
     "向往的生活",
-    "浪漫餐厅",
-    "我在古代有座城",
     "无尽冬日",
-    "疯狂水世界",
+    "造化仙府",
+    "灵画师",
+    "永远的蔚蓝星球",
+    "青云诀之伏魔",
     "我的花园世界",
+    "疯狂水世界",
     "奔奔王国",
     "工匠小能手",
-    "永远的蔚蓝星球",
-    "武侠大明星",
+    "我叫MT：崛起",
+    "赵云与阿斗",
+    "不停找找找",
     "打个螺丝",
-    "几何大作战",
-    "上个了车",
-    "解压闯一关",
-    "指尖快消",
+    "砖了个砖",
     "猪了个猪",
-    "对子乐消消",
     "掼蛋",
+    "解压闯一关",
+    "几何大作战",
+    "指尖快消",
+    "对子乐消消",
+    "通关八百关",
+    "九霄仙府",
+    "天天象棋",
+    "我在古代有座城",
+    "镇魂街：破晓",
+    "跃动小子",
+    "消了个球",
     "益智闯一关",
-    "整理师竞争",
-    "看谁先上车",
-    "砸墙模拟器小游戏",
     "吸管吸干海水",
-    "动物搬搬砖",
-    "灾难模拟器游戏",
+    "砸墙模拟器小游戏",
+    "上课偷吃模拟器",
     "砸墙模拟器手游",
     "上课偷吃作弊模拟器",
-    "造化仙府",
-    "保卫向日葵",
-    "跃动小子",
+    "永夜起源",
     "空格之境",
+    "精英军团",
+    "原始征途",
+    "整理师竞争",
     "解压打毛线",
     "躺平发育",
     "一找一个准",
-    "通关八百关",
-    "九霄仙府",
-    "上课偷吃模拟器",
-    "永夜起源",
-    "精英军团",
-    "原始征途",
-    "草料二维码"
+    "看谁先上车",
+    "美团",
+    "拼多多",
+    "京东购物",
+    "滴滴出行",
+    "金山文档",
+    "luckincoffee瑞幸咖啡",
+    "同程旅行",
+    "腾讯手机充值",
+    "腾讯文档",
+    "生活缴费",
+    "收钱吧",
+    "蜜雪冰城",
+    "草料二维码",
+    "收款小账本",
+    "腾讯出行服务",
+    "美团外卖",
+    "美团点餐",
+    "乘车码",
+    "百度网盘",
+    "腾讯地图+",
+    "顺丰速运+",
+    "饿了么",
+    "腾讯健康",
+    "大众点评",
+    "微邮付",
+    "唯品会特卖",
+    "古茗茶饮点单",
+    "多多买菜",
+    "腾讯微保",
+    "去哪儿旅行",
+    "霸王茶姬",
+    "微粒贷借钱",
+    "携程",
+    "美团充电宝",
+    "票圈",
+    "麦当劳",
+    "花小猪打车",
+    "快团团",
+    "微信记账本",
+    "易捷加油",
+    "肯德基+",
+    "班级小管家",
+    "哈啰",
+    "赵一鸣零食",
+    "票圈视频",
+    "群投票",
+    "茶百道点餐+",
+    "群报数",
+    "丰巢智能柜",
+    "哈啰顺风车",
+    "WPS Office",
+    "得物App",
+    "微博",
+    "同程乘车呗",
+    "微信发票助手",
+    "喜茶GO",
+    "扫描全能王+",
+    "小年糕+",
+    "京喜",
+    "群接龙",
+    "1点点+",
+    "哈啰｜打车顺风车拼车",
+    "塔斯汀+",
+    "猫眼电影演出",
+    "肯德基自助点餐",
+    "中通快递",
+    "工行服务",
+    "小象超市",
+    "沪上阿姨点单",
+    "美团拼好饭",
+    "中油好客e站",
+    "腾讯理财通",
+    "货拉拉",
+    "京东快递",
+    "微商店Lite",
+    "平安好车主",
+    "华莱士自助点餐",
+    "度小满有钱花",
+    "微信读书",
+    "星巴克",
+    "转账助手",
+    "华住会",
+    "怪兽充电EnergyMonster",
+    "盛有惠",
+    "腾讯公益",
+    "和彩云网盘",
+    "高德打车",
+    "富掌柜好生意",
+    "滴滴顺风车",
+    "农行微服务",
+    "歪马送酒",
+    "企查查",
+    "微信支付有优惠",
+    "群接龙统计",
+    "问卷星",
+    "京东到家",
+    "腾讯电子签"
   ],
-  "added_count": 9,
-  "curated_count": 10,
-  "curated_tools": 7,
+  "added_count": 22,
+  "curated_count": 12,
+  "curated_tools": 9,
   "curated_games": 3,
-  "new_board_records": 60,
+  "new_board_records": 220,
+  "new_game_board_records": 120,
+  "new_non_game_board_records": 100,
+  "macro_evidence": [
+    {
+      "metric": "微信小程序MAU",
+      "value": 968000000,
+      "unit": "人",
+      "period": "2026-10",
+      "source": "QuestMobile",
+      "url": "https://www.questmobile.com.cn/research/report/2127621687717494785/",
+      "scope": "微信小程序全行业；去重口径，不能与单产品MAU求和"
+    },
+    {
+      "metric": "微信小游戏MAU",
+      "value": 678000000,
+      "unit": "人",
+      "period": "2026-10",
+      "source": "QuestMobile",
+      "url": "https://www.questmobile.com.cn/research/report/2127621687717494785/",
+      "scope": "微信小游戏全行业，非独立开发者规模"
+    }
+  ],
   "comparisons": [
     {
       "cadence": "日榜",
       "kind": "小游戏人气榜",
-      "period": "2026-12-04",
-      "previous_version": "v2026.12.03.2",
+      "period": "2026-12-11",
+      "previous_version": "v2026.12.04.1",
       "status": "相邻采集榜期比较（公开前20）",
-      "previous_period": "2026-12-03",
-      "entered": [],
-      "exited": [],
-      "moves": [],
-      "unchanged": 20,
+      "previous_period": "2026-12-04",
+      "entered": [
+        "最强解环王",
+        "动物搬搬砖",
+        "上个了车",
+        "好友斗地主",
+        "球你排好序",
+        "我要去修行"
+      ],
+      "exited": [
+        "拼图我最行",
+        "不停找找找",
+        "天天象棋",
+        "砖了个砖",
+        "跳一跳",
+        "赵云与阿斗"
+      ],
+      "moves": [
+        {
+          "name": "羊了个羊：星球",
+          "old": 2,
+          "new": 1,
+          "delta": 1
+        },
+        {
+          "name": "捞火锅啊",
+          "old": 1,
+          "new": 2,
+          "delta": -1
+        },
+        {
+          "name": "腾讯欢乐斗地主",
+          "old": 4,
+          "new": 3,
+          "delta": 1
+        },
+        {
+          "name": "沉浸式清洁达人",
+          "old": 3,
+          "new": 4,
+          "delta": -1
+        },
+        {
+          "name": "疯狂收杂物",
+          "old": 7,
+          "new": 6,
+          "delta": 1
+        },
+        {
+          "name": "老司机花式停车",
+          "old": 10,
+          "new": 7,
+          "delta": 3
+        },
+        {
+          "name": "甄嬛传：归来",
+          "old": 6,
+          "new": 11,
+          "delta": -5
+        },
+        {
+          "name": "开心消消乐",
+          "old": 11,
+          "new": 13,
+          "delta": -2
+        },
+        {
+          "name": "向末日开炮",
+          "old": 13,
+          "new": 16,
+          "delta": -3
+        },
+        {
+          "name": "欢乐麻将",
+          "old": 15,
+          "new": 17,
+          "delta": -2
+        },
+        {
+          "name": "天天斗地主真人版",
+          "old": 16,
+          "new": 19,
+          "delta": -3
+        }
+      ],
+      "unchanged": 3,
       "url": "https://rank.gravity-engine.com/wechat/day/"
     },
     {
       "cadence": "日榜",
       "kind": "小游戏畅销榜",
-      "period": "2026-12-04",
-      "previous_version": "v2026.12.03.2",
+      "period": "2026-12-11",
+      "previous_version": "v2026.12.04.1",
       "status": "相邻采集榜期比较（公开前20）",
-      "previous_period": "2026-12-03",
-      "entered": [],
-      "exited": [],
-      "moves": [],
-      "unchanged": 20,
+      "previous_period": "2026-12-04",
+      "entered": [
+        "我要去修行",
+        "造化仙府",
+        "咸鱼之王"
+      ],
+      "exited": [
+        "镇魂街：破晓",
+        "我在古代有座城",
+        "武侠大明星"
+      ],
+      "moves": [
+        {
+          "name": "向僵尸开炮",
+          "old": 2,
+          "new": 1,
+          "delta": 1
+        },
+        {
+          "name": "三国：冰河时代",
+          "old": 1,
+          "new": 2,
+          "delta": -1
+        },
+        {
+          "name": "向末日开炮",
+          "old": 4,
+          "new": 3,
+          "delta": 1
+        },
+        {
+          "name": "浪漫餐厅",
+          "old": 10,
+          "new": 4,
+          "delta": 6
+        },
+        {
+          "name": "梦幻消除战",
+          "old": 8,
+          "new": 6,
+          "delta": 2
+        },
+        {
+          "name": "向往的生活",
+          "old": 9,
+          "new": 7,
+          "delta": 2
+        },
+        {
+          "name": "无尽冬日",
+          "old": 13,
+          "new": 8,
+          "delta": 5
+        },
+        {
+          "name": "甄嬛传：归来",
+          "old": 12,
+          "new": 10,
+          "delta": 2
+        },
+        {
+          "name": "灵画师",
+          "old": 3,
+          "new": 11,
+          "delta": -8
+        },
+        {
+          "name": "永远的蔚蓝星球",
+          "old": 19,
+          "new": 12,
+          "delta": 7
+        },
+        {
+          "name": "青云诀之伏魔",
+          "old": 7,
+          "new": 13,
+          "delta": -6
+        },
+        {
+          "name": "我的花园世界",
+          "old": 15,
+          "new": 14,
+          "delta": 1
+        },
+        {
+          "name": "疯狂水世界",
+          "old": 14,
+          "new": 15,
+          "delta": -1
+        },
+        {
+          "name": "奔奔王国",
+          "old": 16,
+          "new": 18,
+          "delta": -2
+        },
+        {
+          "name": "工匠小能手",
+          "old": 18,
+          "new": 19,
+          "delta": -1
+        },
+        {
+          "name": "我叫MT：崛起",
+          "old": 6,
+          "new": 20,
+          "delta": -14
+        }
+      ],
+      "unchanged": 1,
       "url": "https://rank.gravity-engine.com/wechat/day/"
     },
     {
       "cadence": "日榜",
       "kind": "小游戏畅玩榜",
-      "period": "2026-12-04",
-      "previous_version": "v2026.12.03.2",
+      "period": "2026-12-11",
+      "previous_version": "v2026.12.04.1",
       "status": "相邻采集榜期比较（公开前20）",
-      "previous_period": "2026-12-03",
+      "previous_period": "2026-12-04",
       "entered": [
-        "老司机花式停车"
+        "动物搬搬砖",
+        "的确很烧脑",
+        "万妖图录卷"
       ],
       "exited": [
-        "消了个球"
+        "益智闯一关",
+        "整理师竞争",
+        "看谁先上车"
       ],
       "moves": [
         {
+          "name": "捞火锅啊",
+          "old": 3,
+          "new": 2,
+          "delta": 1
+        },
+        {
+          "name": "疯狂收杂物",
+          "old": 2,
+          "new": 3,
+          "delta": -1
+        },
+        {
+          "name": "老司机花式停车",
+          "old": 15,
+          "new": 9,
+          "delta": 6
+        },
+        {
+          "name": "砖了个砖",
+          "old": 11,
+          "new": 12,
+          "delta": -1
+        },
+        {
+          "name": "猪了个猪",
+          "old": 14,
+          "new": 13,
+          "delta": 1
+        },
+        {
+          "name": "掼蛋",
+          "old": 17,
+          "new": 15,
+          "delta": 2
+        },
+        {
+          "name": "解压闯一关",
+          "old": 12,
+          "new": 16,
+          "delta": -4
+        },
+        {
+          "name": "几何大作战",
+          "old": 9,
+          "new": 17,
+          "delta": -8
+        },
+        {
+          "name": "指尖快消",
+          "old": 13,
+          "new": 18,
+          "delta": -5
+        },
+        {
+          "name": "对子乐消消",
+          "old": 16,
+          "new": 19,
+          "delta": -3
+        }
+      ],
+      "unchanged": 7,
+      "url": "https://rank.gravity-engine.com/wechat/day/"
+    },
+    {
+      "cadence": "周榜",
+      "kind": "小游戏人气榜",
+      "period": "2026-11-30 至 2026-12-06",
+      "previous_version": "v2026.12.04.1",
+      "status": "相邻采集榜期比较（公开前20）",
+      "previous_period": "2026-11-23 至 2026-11-29",
+      "entered": [
+        "沉浸式清洁达人",
+        "通关八百关",
+        "巨兽破城进化",
+        "九霄仙府",
+        "老司机花式停车",
+        "欢乐麻将",
+        "天天象棋"
+      ],
+      "exited": [
+        "砸墙模拟器小游戏",
+        "吸管吸干海水",
+        "动物搬搬砖",
+        "灾难模拟器游戏",
+        "砸墙模拟器手游",
+        "上课偷吃作弊模拟器",
+        "几何大作战"
+      ],
+      "moves": [
+        {
+          "name": "捞火锅啊",
+          "old": 5,
+          "new": 2,
+          "delta": 3
+        },
+        {
+          "name": "腾讯欢乐斗地主",
+          "old": 3,
+          "new": 4,
+          "delta": -1
+        },
+        {
+          "name": "疯狂收杂物",
+          "old": 2,
+          "new": 5,
+          "delta": -3
+        },
+        {
+          "name": "QQ经典农场",
+          "old": 4,
+          "new": 6,
+          "delta": -2
+        },
+        {
+          "name": "甄嬛传：归来",
+          "old": 10,
+          "new": 7,
+          "delta": 3
+        },
+        {
           "name": "抓大鹅",
+          "old": 6,
+          "new": 8,
+          "delta": -2
+        },
+        {
+          "name": "一箭又一箭",
+          "old": 8,
+          "new": 9,
+          "delta": -1
+        },
+        {
+          "name": "开心消消乐",
+          "old": 14,
+          "new": 11,
+          "delta": 3
+        },
+        {
+          "name": "向末日开炮",
+          "old": 9,
+          "new": 14,
+          "delta": -5
+        },
+        {
+          "name": "不停找找找",
+          "old": 11,
+          "new": 16,
+          "delta": -5
+        },
+        {
+          "name": "天天斗地主真人版",
+          "old": 18,
+          "new": 17,
+          "delta": 1
+        },
+        {
+          "name": "赵云与阿斗",
+          "old": 20,
+          "new": 19,
+          "delta": 1
+        }
+      ],
+      "unchanged": 1,
+      "url": "https://rank.gravity-engine.com/wechat/week/"
+    },
+    {
+      "cadence": "周榜",
+      "kind": "小游戏畅销榜",
+      "period": "2026-11-30 至 2026-12-06",
+      "previous_version": "v2026.12.04.1",
+      "status": "相邻采集榜期比较（公开前20）",
+      "previous_period": "2026-11-23 至 2026-11-29",
+      "entered": [
+        "我在古代有座城",
+        "镇魂街：破晓",
+        "永远的蔚蓝星球"
+      ],
+      "exited": [
+        "造化仙府",
+        "保卫向日葵",
+        "空格之境"
+      ],
+      "moves": [
+        {
+          "name": "三国：冰河时代",
+          "old": 2,
+          "new": 1,
+          "delta": 1
+        },
+        {
+          "name": "向僵尸开炮",
+          "old": 1,
+          "new": 2,
+          "delta": -1
+        },
+        {
+          "name": "向末日开炮",
+          "old": 5,
+          "new": 3,
+          "delta": 2
+        },
+        {
+          "name": "浪漫餐厅",
+          "old": 7,
+          "new": 5,
+          "delta": 2
+        },
+        {
+          "name": "梦幻消除战",
+          "old": 8,
+          "new": 6,
+          "delta": 2
+        },
+        {
+          "name": "向往的生活",
+          "old": 9,
+          "new": 7,
+          "delta": 2
+        },
+        {
+          "name": "灵画师",
+          "old": 14,
+          "new": 9,
+          "delta": 5
+        },
+        {
+          "name": "无尽冬日",
+          "old": 3,
+          "new": 11,
+          "delta": -8
+        },
+        {
+          "name": "青云诀之伏魔",
+          "old": 18,
+          "new": 13,
+          "delta": 5
+        },
+        {
+          "name": "甄嬛传：归来",
+          "old": 16,
+          "new": 14,
+          "delta": 2
+        },
+        {
+          "name": "奔奔王国",
+          "old": 13,
+          "new": 16,
+          "delta": -3
+        },
+        {
+          "name": "腾讯欢乐斗地主",
+          "old": 15,
+          "new": 18,
+          "delta": -3
+        },
+        {
+          "name": "我的花园世界",
+          "old": 6,
+          "new": 19,
+          "delta": -13
+        }
+      ],
+      "unchanged": 4,
+      "url": "https://rank.gravity-engine.com/wechat/week/"
+    },
+    {
+      "cadence": "周榜",
+      "kind": "小游戏畅玩榜",
+      "period": "2026-11-30 至 2026-12-06",
+      "previous_version": "v2026.12.04.1",
+      "status": "相邻采集榜期比较（公开前20）",
+      "previous_period": "2026-11-23 至 2026-11-29",
+      "entered": [
+        "捞火锅啊",
+        "几何大作战",
+        "动物搬搬砖",
+        "消了个球",
+        "老司机花式停车"
+      ],
+      "exited": [
+        "整理师竞争",
+        "解压打毛线",
+        "躺平发育",
+        "一找一个准",
+        "看谁先上车"
+      ],
+      "moves": [
+        {
+          "name": "一箭又一箭",
+          "old": 5,
+          "new": 3,
+          "delta": 2
+        },
+        {
+          "name": "抓大鹅",
+          "old": 3,
+          "new": 5,
+          "delta": -2
+        },
+        {
+          "name": "赵云与阿斗",
+          "old": 4,
+          "new": 6,
+          "delta": -2
+        },
+        {
+          "name": "不停找找找",
+          "old": 6,
+          "new": 7,
+          "delta": -1
+        },
+        {
+          "name": "打个螺丝",
+          "old": 7,
+          "new": 8,
+          "delta": -1
+        },
+        {
+          "name": "上个了车",
+          "old": 13,
+          "new": 11,
+          "delta": 2
+        },
+        {
+          "name": "砖了个砖",
+          "old": 11,
+          "new": 12,
+          "delta": -1
+        },
+        {
+          "name": "解压闯一关",
+          "old": 8,
+          "new": 13,
+          "delta": -5
+        },
+        {
+          "name": "指尖快消",
+          "old": 12,
+          "new": 15,
+          "delta": -3
+        },
+        {
+          "name": "对子乐消消",
+          "old": 10,
+          "new": 16,
+          "delta": -6
+        },
+        {
+          "name": "益智闯一关",
+          "old": 15,
+          "new": 18,
+          "delta": -3
+        },
+        {
+          "name": "掼蛋",
+          "old": 16,
+          "new": 19,
+          "delta": -3
+        }
+      ],
+      "unchanged": 3,
+      "url": "https://rank.gravity-engine.com/wechat/week/"
+    },
+    {
+      "cadence": "月榜",
+      "kind": "小游戏人气榜",
+      "period": "2026-11",
+      "previous_version": "v2026.12.04.1",
+      "status": "同榜期复核，非周环比",
+      "previous_period": "2026-11",
+      "entered": [],
+      "exited": [],
+      "moves": [],
+      "unchanged": 20,
+      "url": "https://rank.gravity-engine.com/wechat/month/"
+    },
+    {
+      "cadence": "月榜",
+      "kind": "小游戏畅销榜",
+      "period": "2026-11",
+      "previous_version": "v2026.12.04.1",
+      "status": "同榜期复核，非周环比",
+      "previous_period": "2026-11",
+      "entered": [],
+      "exited": [],
+      "moves": [],
+      "unchanged": 20,
+      "url": "https://rank.gravity-engine.com/wechat/month/"
+    },
+    {
+      "cadence": "月榜",
+      "kind": "小游戏畅玩榜",
+      "period": "2026-11",
+      "previous_version": "v2026.12.04.1",
+      "status": "同榜期复核，非周环比",
+      "previous_period": "2026-11",
+      "entered": [],
+      "exited": [],
+      "moves": [],
+      "unchanged": 20,
+      "url": "https://rank.gravity-engine.com/wechat/month/"
+    },
+    {
+      "cadence": "月榜",
+      "kind": "非游戏月榜",
+      "period": "2026-10",
+      "previous_period": "2026-09",
+      "previous_version": "v2026.12.04.1",
+      "status": "相邻月度榜期比较（同机构完整前100，名称级）",
+      "entered": [
+        "COTTI COFFEE 库迪咖啡",
+        "富掌柜好生意",
+        "苏酒生态圈",
+        "Kimi 智能助手"
+      ],
+      "exited": [
+        "粤省事",
+        "接龙管家",
+        "EMS中国邮政",
+        "金山表单"
+      ],
+      "moves": [
+        {
+          "name": "拼多多",
+          "old": 3,
+          "new": 2,
+          "delta": 1
+        },
+        {
+          "name": "京东购物",
+          "old": 2,
+          "new": 3,
+          "delta": -1
+        },
+        {
+          "name": "滴滴出行",
+          "old": 5,
+          "new": 4,
+          "delta": 1
+        },
+        {
+          "name": "金山文档",
           "old": 6,
           "new": 5,
           "delta": 1
         },
         {
-          "name": "赵云与阿斗",
-          "old": 5,
+          "name": "luckincoffee瑞幸咖啡",
+          "old": 8,
           "new": 6,
+          "delta": 2
+        },
+        {
+          "name": "同程旅行",
+          "old": 4,
+          "new": 7,
+          "delta": -3
+        },
+        {
+          "name": "腾讯手机充值",
+          "old": 7,
+          "new": 8,
           "delta": -1
         },
         {
-          "name": "对子乐消消",
+          "name": "收钱吧",
+          "old": 12,
+          "new": 11,
+          "delta": 1
+        },
+        {
+          "name": "蜜雪冰城",
+          "old": 11,
+          "new": 12,
+          "delta": -1
+        },
+        {
+          "name": "草料二维码",
+          "old": 14,
+          "new": 13,
+          "delta": 1
+        },
+        {
+          "name": "收款小账本",
+          "old": 17,
+          "new": 14,
+          "delta": 3
+        },
+        {
+          "name": "腾讯出行服务",
+          "old": 13,
+          "new": 15,
+          "delta": -2
+        },
+        {
+          "name": "美团外卖",
           "old": 15,
           "new": 16,
           "delta": -1
         },
         {
-          "name": "益智闯一关",
-          "old": 16,
+          "name": "美团点餐",
+          "old": 21,
+          "new": 17,
+          "delta": 4
+        },
+        {
+          "name": "乘车码",
+          "old": 20,
           "new": 18,
+          "delta": 2
+        },
+        {
+          "name": "腾讯地图+",
+          "old": 22,
+          "new": 20,
+          "delta": 2
+        },
+        {
+          "name": "顺丰速运+",
+          "old": 16,
+          "new": 21,
+          "delta": -5
+        },
+        {
+          "name": "饿了么",
+          "old": 18,
+          "new": 22,
+          "delta": -4
+        },
+        {
+          "name": "腾讯健康",
+          "old": 25,
+          "new": 23,
+          "delta": 2
+        },
+        {
+          "name": "大众点评",
+          "old": 23,
+          "new": 24,
+          "delta": -1
+        },
+        {
+          "name": "微邮付",
+          "old": 29,
+          "new": 25,
+          "delta": 4
+        },
+        {
+          "name": "唯品会特卖",
+          "old": 28,
+          "new": 26,
+          "delta": 2
+        },
+        {
+          "name": "多多买菜",
+          "old": 26,
+          "new": 28,
           "delta": -2
+        },
+        {
+          "name": "腾讯微保",
+          "old": 24,
+          "new": 29,
+          "delta": -5
+        },
+        {
+          "name": "霸王茶姬",
+          "old": 40,
+          "new": 31,
+          "delta": 9
+        },
+        {
+          "name": "微粒贷借钱",
+          "old": 31,
+          "new": 32,
+          "delta": -1
+        },
+        {
+          "name": "票圈",
+          "old": 32,
+          "new": 35,
+          "delta": -3
+        },
+        {
+          "name": "麦当劳",
+          "old": 38,
+          "new": 36,
+          "delta": 2
+        },
+        {
+          "name": "花小猪打车",
+          "old": 39,
+          "new": 37,
+          "delta": 2
+        },
+        {
+          "name": "快团团",
+          "old": 36,
+          "new": 38,
+          "delta": -2
+        },
+        {
+          "name": "微信记账本",
+          "old": 43,
+          "new": 39,
+          "delta": 4
+        },
+        {
+          "name": "易捷加油",
+          "old": 37,
+          "new": 40,
+          "delta": -3
+        },
+        {
+          "name": "肯德基+",
+          "old": 42,
+          "new": 41,
+          "delta": 1
+        },
+        {
+          "name": "班级小管家",
+          "old": 45,
+          "new": 42,
+          "delta": 3
+        },
+        {
+          "name": "哈啰",
+          "old": 41,
+          "new": 43,
+          "delta": -2
+        },
+        {
+          "name": "赵一鸣零食",
+          "old": 47,
+          "new": 44,
+          "delta": 3
+        },
+        {
+          "name": "票圈视频",
+          "old": 48,
+          "new": 45,
+          "delta": 3
+        },
+        {
+          "name": "群投票",
+          "old": 49,
+          "new": 46,
+          "delta": 3
+        },
+        {
+          "name": "茶百道点餐+",
+          "old": 60,
+          "new": 47,
+          "delta": 13
+        },
+        {
+          "name": "群报数",
+          "old": 46,
+          "new": 48,
+          "delta": -2
+        },
+        {
+          "name": "丰巢智能柜",
+          "old": 44,
+          "new": 49,
+          "delta": -5
+        },
+        {
+          "name": "得物App",
+          "old": 53,
+          "new": 52,
+          "delta": 1
+        },
+        {
+          "name": "微博",
+          "old": 54,
+          "new": 53,
+          "delta": 1
+        },
+        {
+          "name": "同程乘车呗",
+          "old": 58,
+          "new": 54,
+          "delta": 4
+        },
+        {
+          "name": "微信发票助手",
+          "old": 52,
+          "new": 55,
+          "delta": -3
+        },
+        {
+          "name": "喜茶GO",
+          "old": 68,
+          "new": 56,
+          "delta": 12
+        },
+        {
+          "name": "小年糕+",
+          "old": 56,
+          "new": 58,
+          "delta": -2
+        },
+        {
+          "name": "群接龙",
+          "old": 61,
+          "new": 60,
+          "delta": 1
+        },
+        {
+          "name": "1点点+",
+          "old": 77,
+          "new": 61,
+          "delta": 16
+        },
+        {
+          "name": "哈啰｜打车顺风车拼车",
+          "old": 64,
+          "new": 62,
+          "delta": 2
+        },
+        {
+          "name": "塔斯汀+",
+          "old": 66,
+          "new": 63,
+          "delta": 3
+        },
+        {
+          "name": "猫眼电影演出",
+          "old": 72,
+          "new": 64,
+          "delta": 8
+        },
+        {
+          "name": "肯德基自助点餐",
+          "old": 55,
+          "new": 65,
+          "delta": -10
+        },
+        {
+          "name": "中通快递",
+          "old": 63,
+          "new": 66,
+          "delta": -3
+        },
+        {
+          "name": "工行服务",
+          "old": 93,
+          "new": 67,
+          "delta": 26
+        },
+        {
+          "name": "小象超市",
+          "old": 67,
+          "new": 68,
+          "delta": -1
+        },
+        {
+          "name": "沪上阿姨点单",
+          "old": 73,
+          "new": 69,
+          "delta": 4
+        },
+        {
+          "name": "美团拼好饭",
+          "old": 69,
+          "new": 70,
+          "delta": -1
+        },
+        {
+          "name": "中油好客e站",
+          "old": 62,
+          "new": 71,
+          "delta": -9
+        },
+        {
+          "name": "腾讯理财通",
+          "old": 75,
+          "new": 72,
+          "delta": 3
+        },
+        {
+          "name": "货拉拉",
+          "old": 78,
+          "new": 73,
+          "delta": 5
+        },
+        {
+          "name": "京东快递",
+          "old": 74,
+          "new": 75,
+          "delta": -1
+        },
+        {
+          "name": "微商店Lite",
+          "old": 80,
+          "new": 76,
+          "delta": 4
+        },
+        {
+          "name": "平安好车主",
+          "old": 76,
+          "new": 77,
+          "delta": -1
+        },
+        {
+          "name": "华莱士自助点餐",
+          "old": 81,
+          "new": 78,
+          "delta": 3
+        },
+        {
+          "name": "度小满有钱花",
+          "old": 84,
+          "new": 79,
+          "delta": 5
+        },
+        {
+          "name": "微信读书",
+          "old": 86,
+          "new": 80,
+          "delta": 6
+        },
+        {
+          "name": "星巴克",
+          "old": 70,
+          "new": 81,
+          "delta": -11
+        },
+        {
+          "name": "转账助手",
+          "old": 85,
+          "new": 82,
+          "delta": 3
+        },
+        {
+          "name": "华住会",
+          "old": 79,
+          "new": 83,
+          "delta": -4
+        },
+        {
+          "name": "怪兽充电EnergyMonster",
+          "old": 82,
+          "new": 84,
+          "delta": -2
+        },
+        {
+          "name": "盛有惠",
+          "old": 99,
+          "new": 85,
+          "delta": 14
+        },
+        {
+          "name": "腾讯公益",
+          "old": 35,
+          "new": 86,
+          "delta": -51
+        },
+        {
+          "name": "高德打车",
+          "old": 71,
+          "new": 88,
+          "delta": -17
+        },
+        {
+          "name": "农行微服务",
+          "old": 83,
+          "new": 91,
+          "delta": -8
+        },
+        {
+          "name": "歪马送酒",
+          "old": 97,
+          "new": 92,
+          "delta": 5
+        },
+        {
+          "name": "企查查",
+          "old": 94,
+          "new": 93,
+          "delta": 1
+        },
+        {
+          "name": "微信支付有优惠",
+          "old": 100,
+          "new": 94,
+          "delta": 6
+        },
+        {
+          "name": "群接龙统计",
+          "old": 92,
+          "new": 96,
+          "delta": -4
+        },
+        {
+          "name": "问卷星",
+          "old": 91,
+          "new": 97,
+          "delta": -6
+        },
+        {
+          "name": "京东到家",
+          "old": 95,
+          "new": 98,
+          "delta": -3
+        },
+        {
+          "name": "腾讯电子签",
+          "old": 98,
+          "new": 99,
+          "delta": -1
         }
       ],
-      "unchanged": 15,
-      "url": "https://rank.gravity-engine.com/wechat/day/"
-    },
-    {
-      "cadence": "周榜",
-      "kind": "小游戏人气榜",
-      "period": "2026-11-23 至 2026-11-29",
-      "previous_version": "v2026.12.03.2",
-      "status": "同榜期复核，非周环比",
-      "previous_period": "2026-11-23 至 2026-11-29",
-      "entered": [],
-      "exited": [],
-      "moves": [],
-      "unchanged": 20,
-      "url": "https://rank.gravity-engine.com/wechat/week/"
-    },
-    {
-      "cadence": "周榜",
-      "kind": "小游戏畅销榜",
-      "period": "2026-11-23 至 2026-11-29",
-      "previous_version": "v2026.12.03.2",
-      "status": "同榜期复核，非周环比",
-      "previous_period": "2026-11-23 至 2026-11-29",
-      "entered": [],
-      "exited": [],
-      "moves": [],
-      "unchanged": 20,
-      "url": "https://rank.gravity-engine.com/wechat/week/"
-    },
-    {
-      "cadence": "周榜",
-      "kind": "小游戏畅玩榜",
-      "period": "2026-11-23 至 2026-11-29",
-      "previous_version": "v2026.12.03.2",
-      "status": "同榜期复核，非周环比",
-      "previous_period": "2026-11-23 至 2026-11-29",
-      "entered": [],
-      "exited": [],
-      "moves": [],
-      "unchanged": 20,
-      "url": "https://rank.gravity-engine.com/wechat/week/"
-    },
-    {
-      "cadence": "月榜",
-      "kind": "小游戏人气榜",
-      "period": "2026-11",
-      "previous_version": "v2026.12.03.2",
-      "status": "同榜期复核，非周环比",
-      "previous_period": "2026-11",
-      "entered": [],
-      "exited": [],
-      "moves": [],
-      "unchanged": 20,
-      "url": "https://rank.gravity-engine.com/wechat/month/"
-    },
-    {
-      "cadence": "月榜",
-      "kind": "小游戏畅销榜",
-      "period": "2026-11",
-      "previous_version": "v2026.12.03.2",
-      "status": "同榜期复核，非周环比",
-      "previous_period": "2026-11",
-      "entered": [],
-      "exited": [],
-      "moves": [],
-      "unchanged": 20,
-      "url": "https://rank.gravity-engine.com/wechat/month/"
-    },
-    {
-      "cadence": "月榜",
-      "kind": "小游戏畅玩榜",
-      "period": "2026-11",
-      "previous_version": "v2026.12.03.2",
-      "status": "同榜期复核，非周环比",
-      "previous_period": "2026-11",
-      "entered": [],
-      "exited": [],
-      "moves": [],
-      "unchanged": 20,
-      "url": "https://rank.gravity-engine.com/wechat/month/"
+      "unchanged": 14,
+      "url": "https://www.moonfox.cn/insight/trending/2193"
     }
   ],
   "shortlist": [
@@ -246,14 +1377,14 @@
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-04",
-          "rank": 2,
+          "period": "2026-12-11",
+          "rank": 1,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
         {
           "cadence": "周榜",
-          "period": "2026-11-23 至 2026-11-29",
-          "rank": 1,
+          "period": "2026-11-30 至 2026-12-06",
+          "rank": 2,
           "url": "https://rank.gravity-engine.com/wechat/week/"
         },
         {
@@ -273,14 +1404,14 @@
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-04",
-          "rank": 1,
+          "period": "2026-12-11",
+          "rank": 2,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
         {
           "cadence": "周榜",
-          "period": "2026-11-23 至 2026-11-29",
-          "rank": 2,
+          "period": "2026-11-30 至 2026-12-06",
+          "rank": 1,
           "url": "https://rank.gravity-engine.com/wechat/week/"
         },
         {
@@ -300,14 +1431,14 @@
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-04",
-          "rank": 4,
+          "period": "2026-12-11",
+          "rank": 3,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
         {
           "cadence": "周榜",
-          "period": "2026-11-23 至 2026-11-29",
-          "rank": 5,
+          "period": "2026-11-30 至 2026-12-06",
+          "rank": 3,
           "url": "https://rank.gravity-engine.com/wechat/week/"
         },
         {
@@ -323,72 +1454,18 @@
       "payment": "相对付费需求候选；无可核实金额／付费率"
     },
     {
-      "name": "我叫MT：崛起",
-      "periods": [
-        {
-          "cadence": "日榜",
-          "period": "2026-12-04",
-          "rank": 6,
-          "url": "https://rank.gravity-engine.com/wechat/day/"
-        },
-        {
-          "cadence": "周榜",
-          "period": "2026-11-23 至 2026-11-29",
-          "rank": 4,
-          "url": "https://rank.gravity-engine.com/wechat/week/"
-        },
-        {
-          "cadence": "月榜",
-          "period": "2026-11",
-          "rank": 4,
-          "url": "https://rank.gravity-engine.com/wechat/month/"
-        }
-      ],
-      "publisher": "海南祺曜互动娱乐有限公司",
-      "reason": "日／周／月畅销榜均前10",
-      "identity": "公司发行；独立开发者身份未证实",
-      "payment": "相对付费需求候选；无可核实金额／付费率"
-    },
-    {
-      "name": "无尽冬日",
-      "periods": [
-        {
-          "cadence": "日榜",
-          "period": "2026-12-04",
-          "rank": 13,
-          "url": "https://rank.gravity-engine.com/wechat/day/"
-        },
-        {
-          "cadence": "周榜",
-          "period": "2026-11-23 至 2026-11-29",
-          "rank": 3,
-          "url": "https://rank.gravity-engine.com/wechat/week/"
-        },
-        {
-          "cadence": "月榜",
-          "period": "2026-11",
-          "rank": 5,
-          "url": "https://rank.gravity-engine.com/wechat/month/"
-        }
-      ],
-      "publisher": "点点互动（北京）科技有限公司",
-      "reason": "多周期畅销榜上榜",
-      "identity": "公司发行；独立开发者身份未证实",
-      "payment": "相对付费需求候选；无可核实金额／付费率"
-    },
-    {
       "name": "浪漫餐厅",
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-04",
-          "rank": 10,
+          "period": "2026-12-11",
+          "rank": 4,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
         {
           "cadence": "周榜",
-          "period": "2026-11-23 至 2026-11-29",
-          "rank": 7,
+          "period": "2026-11-30 至 2026-12-06",
+          "rank": 5,
           "url": "https://rank.gravity-engine.com/wechat/week/"
         },
         {
@@ -408,14 +1485,14 @@
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-04",
-          "rank": 8,
+          "period": "2026-12-11",
+          "rank": 6,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
         {
           "cadence": "周榜",
-          "period": "2026-11-23 至 2026-11-29",
-          "rank": 8,
+          "period": "2026-11-30 至 2026-12-06",
+          "rank": 6,
           "url": "https://rank.gravity-engine.com/wechat/week/"
         },
         {
@@ -435,14 +1512,14 @@
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-04",
-          "rank": 9,
+          "period": "2026-12-11",
+          "rank": 7,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
         {
           "cadence": "周榜",
-          "period": "2026-11-23 至 2026-11-29",
-          "rank": 9,
+          "period": "2026-11-30 至 2026-12-06",
+          "rank": 7,
           "url": "https://rank.gravity-engine.com/wechat/week/"
         },
         {
@@ -458,18 +1535,72 @@
       "payment": "相对付费需求候选；无可核实金额／付费率"
     },
     {
-      "name": "灵画师",
+      "name": "无尽冬日",
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-04",
-          "rank": 3,
+          "period": "2026-12-11",
+          "rank": 8,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
         {
           "cadence": "周榜",
-          "period": "2026-11-23 至 2026-11-29",
-          "rank": 14,
+          "period": "2026-11-30 至 2026-12-06",
+          "rank": 11,
+          "url": "https://rank.gravity-engine.com/wechat/week/"
+        },
+        {
+          "cadence": "月榜",
+          "period": "2026-11",
+          "rank": 5,
+          "url": "https://rank.gravity-engine.com/wechat/month/"
+        }
+      ],
+      "publisher": "点点互动（北京）科技有限公司",
+      "reason": "多周期畅销榜上榜",
+      "identity": "公司发行；独立开发者身份未证实",
+      "payment": "相对付费需求候选；无可核实金额／付费率"
+    },
+    {
+      "name": "我叫MT：崛起",
+      "periods": [
+        {
+          "cadence": "日榜",
+          "period": "2026-12-11",
+          "rank": 20,
+          "url": "https://rank.gravity-engine.com/wechat/day/"
+        },
+        {
+          "cadence": "周榜",
+          "period": "2026-11-30 至 2026-12-06",
+          "rank": 4,
+          "url": "https://rank.gravity-engine.com/wechat/week/"
+        },
+        {
+          "cadence": "月榜",
+          "period": "2026-11",
+          "rank": 4,
+          "url": "https://rank.gravity-engine.com/wechat/month/"
+        }
+      ],
+      "publisher": "海南祺曜互动娱乐有限公司",
+      "reason": "多周期畅销榜上榜",
+      "identity": "公司发行；独立开发者身份未证实",
+      "payment": "相对付费需求候选；无可核实金额／付费率"
+    },
+    {
+      "name": "灵画师",
+      "periods": [
+        {
+          "cadence": "日榜",
+          "period": "2026-12-11",
+          "rank": 11,
+          "url": "https://rank.gravity-engine.com/wechat/day/"
+        },
+        {
+          "cadence": "周榜",
+          "period": "2026-11-30 至 2026-12-06",
+          "rank": 9,
           "url": "https://rank.gravity-engine.com/wechat/week/"
         },
         {
@@ -485,44 +1616,17 @@
       "payment": "相对付费需求候选；无可核实金额／付费率"
     },
     {
-      "name": "我的花园世界",
+      "name": "疯狂水世界",
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-04",
+          "period": "2026-12-11",
           "rank": 15,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
         {
           "cadence": "周榜",
-          "period": "2026-11-23 至 2026-11-29",
-          "rank": 6,
-          "url": "https://rank.gravity-engine.com/wechat/week/"
-        },
-        {
-          "cadence": "月榜",
-          "period": "2026-11",
-          "rank": 11,
-          "url": "https://rank.gravity-engine.com/wechat/month/"
-        }
-      ],
-      "publisher": "厦门麟贝互娱科技有限公司",
-      "reason": "多周期畅销榜上榜",
-      "identity": "公司发行；独立开发者身份未证实",
-      "payment": "相对付费需求候选；无可核实金额／付费率"
-    },
-    {
-      "name": "疯狂水世界",
-      "periods": [
-        {
-          "cadence": "日榜",
-          "period": "2026-12-04",
-          "rank": 14,
-          "url": "https://rank.gravity-engine.com/wechat/day/"
-        },
-        {
-          "cadence": "周榜",
-          "period": "2026-11-23 至 2026-11-29",
+          "period": "2026-11-30 至 2026-12-06",
           "rank": 12,
           "url": "https://rank.gravity-engine.com/wechat/week/"
         },
@@ -543,14 +1647,14 @@
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-04",
-          "rank": 7,
+          "period": "2026-12-11",
+          "rank": 13,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
         {
           "cadence": "周榜",
-          "period": "2026-11-23 至 2026-11-29",
-          "rank": 18,
+          "period": "2026-11-30 至 2026-12-06",
+          "rank": 13,
           "url": "https://rank.gravity-engine.com/wechat/week/"
         },
         {
@@ -566,18 +1670,45 @@
       "payment": "相对付费需求候选；无可核实金额／付费率"
     },
     {
-      "name": "奔奔王国",
+      "name": "我的花园世界",
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-04",
-          "rank": 16,
+          "period": "2026-12-11",
+          "rank": 14,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
         {
           "cadence": "周榜",
-          "period": "2026-11-23 至 2026-11-29",
-          "rank": 13,
+          "period": "2026-11-30 至 2026-12-06",
+          "rank": 19,
+          "url": "https://rank.gravity-engine.com/wechat/week/"
+        },
+        {
+          "cadence": "月榜",
+          "period": "2026-11",
+          "rank": 11,
+          "url": "https://rank.gravity-engine.com/wechat/month/"
+        }
+      ],
+      "publisher": "厦门麟贝互娱科技有限公司",
+      "reason": "多周期畅销榜上榜",
+      "identity": "公司发行；独立开发者身份未证实",
+      "payment": "相对付费需求候选；无可核实金额／付费率"
+    },
+    {
+      "name": "奔奔王国",
+      "periods": [
+        {
+          "cadence": "日榜",
+          "period": "2026-12-11",
+          "rank": 18,
+          "url": "https://rank.gravity-engine.com/wechat/day/"
+        },
+        {
+          "cadence": "周榜",
+          "period": "2026-11-30 至 2026-12-06",
+          "rank": 16,
           "url": "https://rank.gravity-engine.com/wechat/week/"
         },
         {
@@ -597,14 +1728,14 @@
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-04",
+          "period": "2026-12-11",
           "rank": 17,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
         {
           "cadence": "周榜",
-          "period": "2026-11-23 至 2026-11-29",
-          "rank": 15,
+          "period": "2026-11-30 至 2026-12-06",
+          "rank": 18,
           "url": "https://rank.gravity-engine.com/wechat/week/"
         },
         {
@@ -623,10 +1754,10 @@
       "name": "造化仙府",
       "periods": [
         {
-          "cadence": "周榜",
-          "period": "2026-11-23 至 2026-11-29",
-          "rank": 10,
-          "url": "https://rank.gravity-engine.com/wechat/week/"
+          "cadence": "日榜",
+          "period": "2026-12-11",
+          "rank": 9,
+          "url": "https://rank.gravity-engine.com/wechat/day/"
         },
         {
           "cadence": "月榜",
@@ -645,14 +1776,14 @@
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-04",
-          "rank": 12,
+          "period": "2026-12-11",
+          "rank": 10,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
         {
           "cadence": "周榜",
-          "period": "2026-11-23 至 2026-11-29",
-          "rank": 16,
+          "period": "2026-11-30 至 2026-12-06",
+          "rank": 14,
           "url": "https://rank.gravity-engine.com/wechat/week/"
         }
       ],
@@ -662,11 +1793,32 @@
       "payment": "相对付费需求候选；无可核实金额／付费率"
     },
     {
+      "name": "永远的蔚蓝星球",
+      "periods": [
+        {
+          "cadence": "日榜",
+          "period": "2026-12-11",
+          "rank": 12,
+          "url": "https://rank.gravity-engine.com/wechat/day/"
+        },
+        {
+          "cadence": "周榜",
+          "period": "2026-11-30 至 2026-12-06",
+          "rank": 15,
+          "url": "https://rank.gravity-engine.com/wechat/week/"
+        }
+      ],
+      "publisher": "广州颂悦信息技术有限公司",
+      "reason": "多周期畅销榜上榜",
+      "identity": "公司发行；独立开发者身份未证实",
+      "payment": "相对付费需求候选；无可核实金额／付费率"
+    },
+    {
       "name": "跃动小子",
       "periods": [
         {
           "cadence": "周榜",
-          "period": "2026-11-23 至 2026-11-29",
+          "period": "2026-11-30 至 2026-12-06",
           "rank": 17,
           "url": "https://rank.gravity-engine.com/wechat/week/"
         },
@@ -683,38 +1835,17 @@
       "payment": "相对付费需求候选；无可核实金额／付费率"
     },
     {
-      "name": "空格之境",
-      "periods": [
-        {
-          "cadence": "周榜",
-          "period": "2026-11-23 至 2026-11-29",
-          "rank": 19,
-          "url": "https://rank.gravity-engine.com/wechat/week/"
-        },
-        {
-          "cadence": "月榜",
-          "period": "2026-11",
-          "rank": 18,
-          "url": "https://rank.gravity-engine.com/wechat/month/"
-        }
-      ],
-      "publisher": "江西启游互动科技有限公司",
-      "reason": "多周期畅销榜上榜",
-      "identity": "公司发行；独立开发者身份未证实",
-      "payment": "相对付费需求候选；无可核实金额／付费率"
-    },
-    {
       "name": "工匠小能手",
       "periods": [
         {
           "cadence": "日榜",
-          "period": "2026-12-04",
-          "rank": 18,
+          "period": "2026-12-11",
+          "rank": 19,
           "url": "https://rank.gravity-engine.com/wechat/day/"
         },
         {
           "cadence": "周榜",
-          "period": "2026-11-23 至 2026-11-29",
+          "period": "2026-11-30 至 2026-12-06",
           "rank": 20,
           "url": "https://rank.gravity-engine.com/wechat/week/"
         }
@@ -726,178 +1857,259 @@
     }
   ],
   "indie_high_pay_confirmed": 0,
-  "limits": "本轮未找到足够一手证据确认独立工具高付费转化；保留定价、广告、混合收入层级。周榜仅一完整周，暂不能判断周环比。",
+  "limits": "独立工具高直接付费意愿仍未证实；广告、标价、实付分开。日榜比较两次采集日、非连续每日追踪；周榜为相邻完整周；小游戏月榜为原11月复核。非游戏10月对9月为同机构名称级比较，名称变化不自动视为真实增长或退出。",
   "source_checks": [
     {
-      "key": "gravity_day",
+      "name": "gravity_day",
       "url": "https://rank.gravity-engine.com/wechat/day/",
       "final_url": "https://rank.gravity-engine.com/wechat/day/",
       "status": 200,
-      "sha256": "13ac455987b01214139fc25d8ba88731932c029f5b252eaf02d67f990e50f9df",
-      "bytes": 508475,
-      "collected_at": "2026-12-04"
+      "collected_at": "2026-12-11T08:58:24.851009+08:00",
+      "sha256": "5693c80b4c62febb9843c077900f2cce778538c9f7228b58902c4d7b7fd4ddfe",
+      "bytes": 510617
     },
     {
-      "key": "gravity_week",
+      "name": "gravity_week",
       "url": "https://rank.gravity-engine.com/wechat/week/",
       "final_url": "https://rank.gravity-engine.com/wechat/week/",
       "status": 200,
-      "sha256": "aca178027e440531f591a7de17f466c50653e180401a5228e09925179a6e989a",
-      "bytes": 527518,
-      "collected_at": "2026-12-04"
+      "collected_at": "2026-12-11T08:58:25.037929+08:00",
+      "sha256": "3914fbe338b1df73b17807b74ff089c7861ebf02c009759a71e6962a78c13e5b",
+      "bytes": 530150
     },
     {
-      "key": "gravity_month",
+      "name": "gravity_month",
       "url": "https://rank.gravity-engine.com/wechat/month/",
       "final_url": "https://rank.gravity-engine.com/wechat/month/",
       "status": 200,
-      "sha256": "118879daec8ff3c403b7584b008d6134feecd4304eb2c57c547e013cbd1b49e4",
-      "bytes": 527628,
-      "collected_at": "2026-12-04"
+      "collected_at": "2026-12-11T08:58:25.159122+08:00",
+      "sha256": "68559311ccfdbafdd3ac224b0a6c232fef550e40ccb009c3344ad12804d41b1b",
+      "bytes": 527800
     },
     {
-      "key": "quest",
-      "url": "https://www.questmobile.com.cn/research/report/2127621687717494785/",
-      "final_url": "https://www.questmobile.com.cn/research/reports/",
-      "status": 200,
-      "sha256": "eaa1cb4986249f6f9b64cd25537e91e93466e1f028f54796b0a9418bc5c222bf",
-      "bytes": 111924,
-      "collected_at": "2026-12-04"
-    },
-    {
-      "key": "moonfox",
+      "name": "moonfox",
       "url": "https://www.moonfox.cn/insight/trending/",
       "final_url": "https://www.moonfox.cn/insight/trending",
       "status": 200,
-      "sha256": "caf056ed77bd34cac3e8fdcb53c4e6ff0b84827e376e275c1f2f3bbdbd6e88ba",
-      "bytes": 91128,
-      "collected_at": "2026-12-04"
+      "collected_at": "2026-12-11T08:58:24.856519+08:00",
+      "sha256": "d56eb2eaf22683642ad54556f39b5f3fb97fbae012b406977291da03552ad87a",
+      "bytes": 91119
     },
     {
-      "key": "w2solo",
+      "name": "quest",
+      "url": "https://www.questmobile.com.cn/research/report/2127621687717494785/",
+      "final_url": "https://www.questmobile.com.cn/research/report/2127621687717494785/",
+      "status": 200,
+      "collected_at": "2026-12-11T08:58:26.224724+08:00",
+      "sha256": "b1e8f9f53cbd99a2f21e8b4bf29f65319f1cc2c5a91a47024da4e7e94d9bc0cb",
+      "bytes": 126102
+    },
+    {
+      "name": "w2solo",
       "url": "https://www.w2solo.com/products",
       "final_url": "https://www.w2solo.com/products",
       "status": 200,
-      "sha256": "a3d6873dfb3ed3520437a82104fa68357d196bbc0bc145f33ed24e634dabec5c",
-      "bytes": 72673,
-      "collected_at": "2026-12-04"
+      "collected_at": "2026-12-11T08:58:24.214654+08:00",
+      "sha256": "7b7e0097bdb3dc9960d58c15aafb03338f30b272a54c3d1442420c5942039891",
+      "bytes": 46890
     },
     {
-      "key": "v2_games",
-      "url": "https://www.v2ex.com/tag/%E5%B0%8F%E6%B8%B8%E6%88%8F",
-      "final_url": "https://www.v2ex.com/tag/%E5%B0%8F%E6%B8%B8%E6%88%8F",
+      "name": "v2_tools",
+      "url": "https://www.v2ex.com/go/miniprogram",
+      "final_url": "https://www.v2ex.com/go/miniprogram",
       "status": 200,
-      "sha256": "7e8076d54b948b2965e996d25ab9b8413f3ef57b24678b0eba1e0cc704fd0c07",
-      "bytes": 147549,
-      "collected_at": "2026-12-04"
+      "collected_at": "2026-12-11T08:58:22.759674+08:00",
+      "sha256": "0fe54e1c66fb90da86f16d491f77be084f29207ab924a90a5681b88331890799",
+      "bytes": 20527
     },
     {
-      "key": "v2_tools",
-      "url": "https://www.v2ex.com/tag/%E5%B0%8F%E7%A8%8B%E5%BA%8F",
-      "final_url": "https://www.v2ex.com/tag/%E5%B0%8F%E7%A8%8B%E5%BA%8F",
+      "name": "v2_games",
+      "url": "https://www.v2ex.com/go/create",
+      "final_url": "https://www.v2ex.com/go/create",
       "status": 200,
-      "sha256": "5913ac0d01ba090e25ba3beb5ede2bdb7165fc1576e26398bacc46d080269562",
-      "bytes": 142649,
-      "collected_at": "2026-12-04"
+      "collected_at": "2026-12-11T08:58:23.498321+08:00",
+      "sha256": "bfdff8e37388028231fdee6af8b2ebae10d6779f01201f1dff45d0a5cce68f7d",
+      "bytes": 76004
     },
     {
-      "key": "fun16",
+      "name": "fun16",
       "url": "https://solo.xin/product/1032",
       "final_url": "https://solo.xin/product/1032",
       "status": 200,
-      "sha256": "bd887c2698ff41a18973a9ccb3a1e6b232b454ca35f29ca1cb52b556bad789d6",
-      "bytes": 80210,
-      "collected_at": "2026-12-04"
+      "collected_at": "2026-12-11T08:58:26.493094+08:00",
+      "sha256": "5b3bd5d20779ad48c746491999f116e4882fb09836b2e0f4f2e0a451cab737fd",
+      "bytes": 80210
     },
     {
-      "key": "cli_price",
+      "name": "cli_price",
       "url": "https://cli.im/price",
       "final_url": "https://cli.im/price",
       "status": 200,
-      "sha256": "c9f1956460ba3b826c0aa6959da88b37f8ce24038e2347cdd38f55316da0bb78",
-      "bytes": 96984,
-      "collected_at": "2026-12-04"
+      "collected_at": "2026-12-11T08:58:27.392123+08:00",
+      "sha256": "db1e9365e25687b729e04ae32c562f1dddb500ebab3c80e2ca9de1799dc82680",
+      "bytes": 101106
     },
     {
-      "key": "badminton",
-      "url": "https://www.v2ex.com/t/1175789",
-      "final_url": "https://www.v2ex.com/t/1175789",
+      "name": "v2_tag",
+      "url": "https://www.v2ex.com/tag/%E5%B0%8F%E7%A8%8B%E5%BA%8F",
+      "final_url": "https://www.v2ex.com/tag/%E5%B0%8F%E7%A8%8B%E5%BA%8F",
       "status": 200,
-      "sha256": "6a1c95a7713c52c5855447b39c6681c5423c3310978f34dbafc770be645261eb",
-      "bytes": 48226,
-      "collected_at": "2026-12-04"
+      "collected_at": "2026-12-11T08:59:24.526308+08:00",
+      "sha256": "cf38c55b03724cf77d5be38a5b35e441c11bf558428bb69164a746afd217d559",
+      "bytes": 136436
     },
     {
-      "key": "case-1260968.html",
-      "url": "https://www.v2ex.com/t/1260968",
-      "final_url": "https://www.v2ex.com/t/1260968",
+      "name": "case-1262185",
+      "url": "https://www.v2ex.com/t/1262185",
+      "final_url": "https://www.v2ex.com/t/1262185",
       "status": 200,
-      "sha256": "46de62fc07272867df22aeb6bfe006a99f86d4613d024e7f54ff8e4fcae56737",
-      "bytes": 38249,
-      "collected_at": "2026-12-04"
+      "collected_at": "2026-12-11T08:59:23.756605+08:00",
+      "sha256": "81e78600b0727d279751137379bd740520f84c63e8cf8fdb0d257986a5851a40",
+      "bytes": 30174
     },
     {
-      "key": "case-1261196.html",
-      "url": "https://www.v2ex.com/t/1261196",
-      "final_url": "https://www.v2ex.com/t/1261196",
+      "name": "case-1262364",
+      "url": "https://www.v2ex.com/t/1262364",
+      "final_url": "https://www.v2ex.com/t/1262364",
       "status": 200,
-      "sha256": "04bf7ac755eb35fd2374e4d7f0405174ba9c5ad03107b90cca8dd4698811d4ae",
-      "bytes": 33426,
-      "collected_at": "2026-12-04"
+      "collected_at": "2026-12-11T08:59:23.751273+08:00",
+      "sha256": "5e8cbac0f0e4f4615d3e083379e2d47cbd23b16b2cd91bbb06a536a82b2fbfa3",
+      "bytes": 31061
     },
     {
-      "key": "case-1260397.html",
-      "url": "https://www.v2ex.com/t/1260397",
-      "final_url": "https://www.v2ex.com/t/1260397",
+      "name": "case-1262696",
+      "url": "https://www.v2ex.com/t/1262696",
+      "final_url": "https://www.v2ex.com/t/1262696",
       "status": 200,
-      "sha256": "e185b349547fed0263dcf46a65a14a28c60ef6bbc223d17dd93455b3f396c4fd",
-      "bytes": 34299,
-      "collected_at": "2026-12-04"
+      "collected_at": "2026-12-11T08:59:23.879312+08:00",
+      "sha256": "1e36410849d2eeaf90adf08f9cd2cf89c740accada671eeb4ed2111e32a921de",
+      "bytes": 36515
     },
     {
-      "key": "case-1259873.html",
-      "url": "https://www.v2ex.com/t/1259873",
-      "final_url": "https://www.v2ex.com/t/1259873",
+      "name": "moonfox_oct",
+      "url": "https://www.moonfox.cn/insight/trending/2193",
+      "final_url": "https://www.moonfox.cn/insight/trending/2193",
       "status": 200,
-      "sha256": "32bb4bd97767d7fd056ecb5ea131b1edb987dbc4b28dc45eb0b323ca41013600",
-      "bytes": 33029,
-      "collected_at": "2026-12-04"
+      "collected_at": "2026-12-11T08:59:24.414035+08:00",
+      "sha256": "2cb1ee4c68167d9a7d8d6e0d8ef1aaf717d1142a1bd9515765ae39a697517a38",
+      "bytes": 95398
     },
     {
-      "key": "case-1260772.html",
-      "url": "https://www.v2ex.com/t/1260772",
-      "final_url": "https://www.v2ex.com/t/1260772",
+      "name": "v2_dec7",
+      "url": "https://news.liujiacai.net/v2ex/2026-12-07/",
+      "final_url": "https://news.liujiacai.net/v2ex/2026-12-07/",
       "status": 200,
-      "sha256": "e709803a6ddb8189c98962ce0fe2111a2aa4e472004dc5427d7360408a8f502b",
-      "bytes": 30004,
-      "collected_at": "2026-12-04"
+      "collected_at": "2026-12-11T08:59:24.208304+08:00",
+      "sha256": "b0235dc6929c9c9d2c0dff9ff024bf91fc3f5cf681bd1fbb72769035ebdf03ec",
+      "bytes": 46679
     },
     {
-      "key": "case-1259996.html",
-      "url": "https://www.v2ex.com/t/1259996",
-      "final_url": "https://www.v2ex.com/t/1259996",
+      "name": "case-1262841",
+      "url": "https://www.v2ex.com/t/1262841",
+      "final_url": "https://www.v2ex.com/t/1262841",
       "status": 200,
-      "sha256": "48a2358aa8149d015caad3467cd10636e31914d0dd744da9a62c0684d47f0764",
-      "bytes": 29778,
-      "collected_at": "2026-12-04"
+      "collected_at": "2026-12-11T08:59:57.466890+08:00",
+      "sha256": "9a0488eac2a431a4cc6498d606dd2bae7d3f31e971127738683c31b7fe9baebf",
+      "bytes": 171236
     },
     {
-      "key": "case-1260876.html",
-      "url": "https://www.v2ex.com/t/1260876",
-      "final_url": "https://www.v2ex.com/t/1260876",
+      "name": "case-1262823",
+      "url": "https://www.v2ex.com/t/1262823",
+      "final_url": "https://www.v2ex.com/t/1262823",
       "status": 200,
-      "sha256": "b9f8f6d4ac81d9836fb1628d6c229f0b8bf2eab174f663e127081b3eae69a30f",
-      "bytes": 53249,
-      "collected_at": "2026-12-04"
+      "collected_at": "2026-12-11T08:59:56.414578+08:00",
+      "sha256": "d73ed14befa6453e0d676af6801256dc09b28c794ba24cbd1e7329784a649768",
+      "bytes": 33154
     },
     {
-      "key": "case-1260352.html",
-      "url": "https://www.v2ex.com/t/1260352",
-      "final_url": "https://www.v2ex.com/t/1260352",
+      "name": "case-1262182",
+      "url": "https://www.v2ex.com/t/1262182",
+      "final_url": "https://www.v2ex.com/t/1262182",
       "status": 200,
-      "sha256": "4bce22e3c8d34d36d3ea39563f7b9bac8938d9d2dcacebf1f3272352569d58a2",
-      "bytes": 35030,
-      "collected_at": "2026-12-04"
+      "collected_at": "2026-12-11T08:59:56.385484+08:00",
+      "sha256": "c884285756098e9405babe9ee70bc0c023777d5e8e049546f883a05231baef7d",
+      "bytes": 30415
+    },
+    {
+      "name": "case-1262076",
+      "url": "https://www.v2ex.com/t/1262076",
+      "final_url": "https://www.v2ex.com/t/1262076",
+      "status": 200,
+      "collected_at": "2026-12-11T08:59:56.533663+08:00",
+      "sha256": "0ee4c9c8ae76ca37a0c3955760cbe8f5b17ed2403f0de1d18dfdacde05954957",
+      "bytes": 39645
+    },
+    {
+      "name": "case-1261977",
+      "url": "https://www.v2ex.com/t/1261977",
+      "final_url": "https://www.v2ex.com/t/1261977",
+      "status": 200,
+      "collected_at": "2026-12-11T08:59:56.389682+08:00",
+      "sha256": "1417992646c38b9f035b441eac5aeb73223697b43a543dc9dd362a3482b18399",
+      "bytes": 30482
+    },
+    {
+      "name": "case-1261874",
+      "url": "https://www.v2ex.com/t/1261874",
+      "final_url": "https://www.v2ex.com/t/1261874",
+      "status": 200,
+      "collected_at": "2026-12-11T08:59:56.471239+08:00",
+      "sha256": "619dff875ac3270ba770f254c73d78a012dff247a2339ab2af4065fbf29ff3c3",
+      "bytes": 33691
+    },
+    {
+      "name": "case-1261747",
+      "url": "https://www.v2ex.com/t/1261747",
+      "final_url": "https://www.v2ex.com/t/1261747",
+      "status": 200,
+      "collected_at": "2026-12-11T08:59:56.998460+08:00",
+      "sha256": "3b904353669a24cc56ff7f38eb54a4b75b40cc2ad3e0b8a38806df8862d7798a",
+      "bytes": 68834
+    },
+    {
+      "name": "case-1261620",
+      "url": "https://www.v2ex.com/t/1261620",
+      "final_url": "https://www.v2ex.com/t/1261620",
+      "status": 200,
+      "collected_at": "2026-12-11T08:59:56.461166+08:00",
+      "sha256": "ff440ace7950138e90cc8bb2cb7cacd04f3df9fb313580d6f6bae5a22659a17f",
+      "bytes": 35380
+    },
+    {
+      "name": "case-1261479",
+      "url": "https://www.v2ex.com/t/1261479",
+      "final_url": "https://www.v2ex.com/t/1261479",
+      "status": 200,
+      "collected_at": "2026-12-11T08:59:58.480069+08:00",
+      "sha256": "35f922c630df1533aab79c26927c238b3587303d1cfebd89274a3630927f5656",
+      "bytes": 40600
+    },
+    {
+      "name": "case-1262973",
+      "url": "https://www.v2ex.com/t/1262973",
+      "final_url": "https://www.v2ex.com/t/1262973",
+      "status": 200,
+      "collected_at": "2026-12-11T08:59:58.368388+08:00",
+      "sha256": "c377498078939cd29a57365b9acf8baf32d988db617cd06770ad8514b01cd71a",
+      "bytes": 32017
+    },
+    {
+      "name": "case-1263197",
+      "url": "https://www.v2ex.com/t/1263197",
+      "final_url": "https://www.v2ex.com/t/1263197",
+      "status": 200,
+      "collected_at": "2026-12-11T08:59:58.480005+08:00",
+      "sha256": "5fdd4f4abf66fbcd8f4699c8c554a6c10d32269f0956a407ed316f4ec04a39ad",
+      "bytes": 33242
+    },
+    {
+      "name": "moonfox_oct_top100",
+      "url": "https://iappicon.jiguang.cn/email/1795428089252/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E9%9D%9E%E6%B8%B8%E6%88%8F%E6%A6%9C100.png",
+      "final_url": "https://iappicon.jiguang.cn/email/1795428089252/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E9%9D%9E%E6%B8%B8%E6%88%8F%E6%A6%9C100.png",
+      "status": 200,
+      "collected_at": "2026-12-11T09:00:45.372019+08:00",
+      "sha256": "9931c66a9bb2742d4a4a2c7cba97f3bcfd9274eebaea41bda5760cb2dd5d7558",
+      "bytes": 6597968
     }
   ]
 }
