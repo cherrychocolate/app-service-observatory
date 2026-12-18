@@ -79,6 +79,14 @@ for r in d['mini']:
  r.setdefault('payment_verdict','相对付费榜证据' if '付费榜' in r['payment'] else '未取得可归属本小程序的直接付费规模')
  r['round_change']='本轮新增' if r['name'] in added else '本轮补证／复核' if r['name'] in updated else '沿用前版'
  dups=set();r['evidence']=[e for e in r['evidence'] if not ((k:=json.dumps(e,sort_keys=True,ensure_ascii=False)) in dups or dups.add(k))]
+# Classify actual advertising income separately from a business model or eligibility.
+for r in d['mini']:
+ mon=r.get('monetization','')
+ if '广告' not in mon:continue
+ verdict=('广告收入自述，直接付费未证' if mon=='广告收入自述' else '广告模式自述，收入未披露' if mon=='广告模式自述' else '广告接入条件自述，收入未披露' if '开广告条件' in mon else '无广告自述，未取得付费证据' if '无广告' in mon else '无强制广告自述，收入未披露' if '无强制广告' in mon else '广告相关描述，变现待证')
+ if r.get('payment_verdict')!=verdict:
+  r['payment_verdict']=verdict;r['round_change']='本轮补证／复核';r['last_checked']=DATE;updated.append(r['name'])
+
 # Select paid-demand candidates on comparable bestseller snapshots; no fabricated indie success.
 paid=collections.defaultdict(list)
 for b in snapshots:

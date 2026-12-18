@@ -1,10 +1,11 @@
 {
-  "version": "v2026.12.18.1",
+  "version": "v2026.12.18.2",
   "date": "2026-12-18",
-  "previous_version": "v2026.12.11.1",
+  "previous_version": "v2026.12.18.1",
   "week_key": "2026-W51",
-  "round_label": "每周五巡检／2026-W51",
-  "added": [
+  "round_label": "同周追加修订／2026-W51（商业证据分类与版本索引）",
+  "added": [],
+  "updated": [
     "家事喵记",
     "轻取原图",
     "守灯人长夜幸存",
@@ -13,15 +14,6 @@
     "天天爱拆字",
     "朋友局计分",
     "冰冰侠大冒险",
-    "套环我贼溜",
-    "解压超解压",
-    "解局达人",
-    "道友来挖宝",
-    "肥鹅美食街",
-    "挪了个啥",
-    "砍竹子模拟器游戏"
-  ],
-  "updated": [
     "点点合数",
     "fun16工具集合",
     "羊了个羊：星球",
@@ -37,8 +29,11 @@
     "一箭又一箭",
     "老司机花式停车",
     "甄嬛传：归来",
+    "套环我贼溜",
     "向末日开炮",
+    "解压超解压",
     "好友斗地主",
+    "解局达人",
     "砖了个砖",
     "天天斗地主真人版",
     "向僵尸开炮",
@@ -53,19 +48,22 @@
     "我的花园世界",
     "奔奔王国",
     "青云诀之伏魔",
+    "道友来挖宝",
     "疯狂水世界",
     "梦幻消除战",
     "工匠小能手",
+    "肥鹅美食街",
     "赵云与阿斗",
     "不停找找找",
     "打个螺丝",
     "动物搬搬砖",
+    "挪了个啥",
     "的确很烧脑",
     "对子乐消消",
-    "解压超解压",
     "猪了个猪",
     "掼蛋",
     "解压闯一关",
+    "砍竹子模拟器游戏",
     "球你排好序",
     "欢乐麻将",
     "咸鱼之王",
@@ -91,14 +89,27 @@
     "解压打毛线",
     "一找一个准",
     "看谁先上车",
-    "草料二维码"
+    "草料二维码",
+    "小团A账",
+    "九宫格极简拼",
+    "一搜就学",
+    "有用工具盒",
+    "免冠照片",
+    "果连萌",
+    "忍者疾风转",
+    "奶蛙割草",
+    "随手词卡",
+    "羽球轮转记分助手",
+    "地心寻宝",
+    "老外这么读",
+    "奇趣小口袋"
   ],
-  "added_count": 15,
+  "added_count": 0,
   "curated_count": 9,
   "curated_tools": 5,
   "curated_games": 4,
-  "new_board_records": 120,
-  "new_game_board_records": 120,
+  "new_board_records": 0,
+  "new_game_board_records": 0,
   "new_non_game_board_records": 0,
   "macro_evidence": [
     {
@@ -125,588 +136,86 @@
       "cadence": "日榜",
       "kind": "小游戏人气榜",
       "period": "2026-12-18",
-      "previous_version": "v2026.12.11.1",
-      "status": "两次采样日比较（非连续日环比）",
-      "previous_period": "2026-12-11",
-      "entered": [
-        "套环我贼溜",
-        "解压超解压",
-        "解局达人",
-        "砖了个砖"
-      ],
-      "exited": [
-        "动物搬搬砖",
-        "欢乐麻将",
-        "球你排好序",
-        "我要去修行"
-      ],
-      "moves": [
-        {
-          "name": "沉浸式清洁达人",
-          "old": 4,
-          "new": 3,
-          "delta": 1
-        },
-        {
-          "name": "腾讯欢乐斗地主",
-          "old": 3,
-          "new": 4,
-          "delta": -1
-        },
-        {
-          "name": "最强解环王",
-          "old": 10,
-          "new": 5,
-          "delta": 5
-        },
-        {
-          "name": "抓大鹅",
-          "old": 8,
-          "new": 7,
-          "delta": 1
-        },
-        {
-          "name": "QQ经典农场",
-          "old": 5,
-          "new": 8,
-          "delta": -3
-        },
-        {
-          "name": "开心消消乐",
-          "old": 13,
-          "new": 9,
-          "delta": 4
-        },
-        {
-          "name": "上个了车",
-          "old": 14,
-          "new": 10,
-          "delta": 4
-        },
-        {
-          "name": "一箭又一箭",
-          "old": 9,
-          "new": 11,
-          "delta": -2
-        },
-        {
-          "name": "老司机花式停车",
-          "old": 7,
-          "new": 12,
-          "delta": -5
-        },
-        {
-          "name": "甄嬛传：归来",
-          "old": 11,
-          "new": 13,
-          "delta": -2
-        },
-        {
-          "name": "向末日开炮",
-          "old": 16,
-          "new": 15,
-          "delta": 1
-        },
-        {
-          "name": "好友斗地主",
-          "old": 15,
-          "new": 17,
-          "delta": -2
-        },
-        {
-          "name": "天天斗地主真人版",
-          "old": 19,
-          "new": 20,
-          "delta": -1
-        }
-      ],
-      "unchanged": 3,
+      "previous_version": "v2026.12.18.1",
+      "status": "同日快照复核，非周环比",
+      "previous_period": "2026-12-18",
+      "entered": [],
+      "exited": [],
+      "moves": [],
+      "unchanged": 20,
       "url": "https://rank.gravity-engine.com/wechat/day/"
     },
     {
       "cadence": "日榜",
       "kind": "小游戏畅销榜",
       "period": "2026-12-18",
-      "previous_version": "v2026.12.11.1",
-      "status": "两次采样日比较（非连续日环比）",
-      "previous_period": "2026-12-11",
-      "entered": [
-        "武侠大明星",
-        "道友来挖宝",
-        "肥鹅美食街"
-      ],
-      "exited": [
-        "造化仙府",
-        "咸鱼之王",
-        "我叫MT：崛起"
-      ],
-      "moves": [
-        {
-          "name": "我要去修行",
-          "old": 5,
-          "new": 3,
-          "delta": 2
-        },
-        {
-          "name": "灵画师",
-          "old": 11,
-          "new": 4,
-          "delta": 7
-        },
-        {
-          "name": "向末日开炮",
-          "old": 3,
-          "new": 5,
-          "delta": -2
-        },
-        {
-          "name": "浪漫餐厅",
-          "old": 4,
-          "new": 6,
-          "delta": -2
-        },
-        {
-          "name": "向往的生活",
-          "old": 7,
-          "new": 8,
-          "delta": -1
-        },
-        {
-          "name": "无尽冬日",
-          "old": 8,
-          "new": 9,
-          "delta": -1
-        },
-        {
-          "name": "永远的蔚蓝星球",
-          "old": 12,
-          "new": 11,
-          "delta": 1
-        },
-        {
-          "name": "我的花园世界",
-          "old": 14,
-          "new": 12,
-          "delta": 2
-        },
-        {
-          "name": "奔奔王国",
-          "old": 18,
-          "new": 13,
-          "delta": 5
-        },
-        {
-          "name": "青云诀之伏魔",
-          "old": 13,
-          "new": 14,
-          "delta": -1
-        },
-        {
-          "name": "腾讯欢乐斗地主",
-          "old": 17,
-          "new": 15,
-          "delta": 2
-        },
-        {
-          "name": "疯狂水世界",
-          "old": 15,
-          "new": 17,
-          "delta": -2
-        },
-        {
-          "name": "梦幻消除战",
-          "old": 6,
-          "new": 18,
-          "delta": -12
-        }
-      ],
-      "unchanged": 4,
+      "previous_version": "v2026.12.18.1",
+      "status": "同日快照复核，非周环比",
+      "previous_period": "2026-12-18",
+      "entered": [],
+      "exited": [],
+      "moves": [],
+      "unchanged": 20,
       "url": "https://rank.gravity-engine.com/wechat/day/"
     },
     {
       "cadence": "日榜",
       "kind": "小游戏畅玩榜",
       "period": "2026-12-18",
-      "previous_version": "v2026.12.11.1",
-      "status": "两次采样日比较（非连续日环比）",
-      "previous_period": "2026-12-11",
-      "entered": [
-        "最强解环王",
-        "挪了个啥",
-        "解压超解压"
-      ],
-      "exited": [
-        "几何大作战",
-        "指尖快消",
-        "万妖图录卷"
-      ],
-      "moves": [
-        {
-          "name": "上个了车",
-          "old": 10,
-          "new": 5,
-          "delta": 5
-        },
-        {
-          "name": "抓大鹅",
-          "old": 5,
-          "new": 7,
-          "delta": -2
-        },
-        {
-          "name": "老司机花式停车",
-          "old": 9,
-          "new": 8,
-          "delta": 1
-        },
-        {
-          "name": "不停找找找",
-          "old": 7,
-          "new": 9,
-          "delta": -2
-        },
-        {
-          "name": "打个螺丝",
-          "old": 8,
-          "new": 10,
-          "delta": -2
-        },
-        {
-          "name": "动物搬搬砖",
-          "old": 11,
-          "new": 12,
-          "delta": -1
-        },
-        {
-          "name": "对子乐消消",
-          "old": 19,
-          "new": 15,
-          "delta": 4
-        },
-        {
-          "name": "砖了个砖",
-          "old": 12,
-          "new": 16,
-          "delta": -4
-        },
-        {
-          "name": "猪了个猪",
-          "old": 13,
-          "new": 18,
-          "delta": -5
-        },
-        {
-          "name": "掼蛋",
-          "old": 15,
-          "new": 19,
-          "delta": -4
-        },
-        {
-          "name": "解压闯一关",
-          "old": 16,
-          "new": 20,
-          "delta": -4
-        }
-      ],
-      "unchanged": 6,
+      "previous_version": "v2026.12.18.1",
+      "status": "同日快照复核，非周环比",
+      "previous_period": "2026-12-18",
+      "entered": [],
+      "exited": [],
+      "moves": [],
+      "unchanged": 20,
       "url": "https://rank.gravity-engine.com/wechat/day/"
     },
     {
       "cadence": "周榜",
       "kind": "小游戏人气榜",
       "period": "2026-12-07 至 2026-12-13",
-      "previous_version": "v2026.12.11.1",
-      "status": "相邻采集榜期比较（公开前20）",
-      "previous_period": "2026-11-30 至 2026-12-06",
-      "entered": [
-        "砍竹子模拟器游戏",
-        "最强解环王",
-        "上个了车",
-        "球你排好序",
-        "好友斗地主"
-      ],
-      "exited": [
-        "通关八百关",
-        "巨兽破城进化",
-        "九霄仙府",
-        "赵云与阿斗",
-        "天天象棋"
-      ],
-      "moves": [
-        {
-          "name": "腾讯欢乐斗地主",
-          "old": 4,
-          "new": 3,
-          "delta": 1
-        },
-        {
-          "name": "沉浸式清洁达人",
-          "old": 3,
-          "new": 4,
-          "delta": -1
-        },
-        {
-          "name": "抓大鹅",
-          "old": 8,
-          "new": 7,
-          "delta": 1
-        },
-        {
-          "name": "QQ经典农场",
-          "old": 6,
-          "new": 8,
-          "delta": -2
-        },
-        {
-          "name": "老司机花式停车",
-          "old": 15,
-          "new": 10,
-          "delta": 5
-        },
-        {
-          "name": "甄嬛传：归来",
-          "old": 7,
-          "new": 12,
-          "delta": -5
-        },
-        {
-          "name": "一箭又一箭",
-          "old": 9,
-          "new": 13,
-          "delta": -4
-        },
-        {
-          "name": "开心消消乐",
-          "old": 11,
-          "new": 14,
-          "delta": -3
-        },
-        {
-          "name": "向末日开炮",
-          "old": 14,
-          "new": 15,
-          "delta": -1
-        },
-        {
-          "name": "不停找找找",
-          "old": 16,
-          "new": 20,
-          "delta": -4
-        }
-      ],
-      "unchanged": 5,
+      "previous_version": "v2026.12.18.1",
+      "status": "同日快照复核，非周环比",
+      "previous_period": "2026-12-07 至 2026-12-13",
+      "entered": [],
+      "exited": [],
+      "moves": [],
+      "unchanged": 20,
       "url": "https://rank.gravity-engine.com/wechat/week/"
     },
     {
       "cadence": "周榜",
       "kind": "小游戏畅销榜",
       "period": "2026-12-07 至 2026-12-13",
-      "previous_version": "v2026.12.11.1",
-      "status": "相邻采集榜期比较（公开前20）",
-      "previous_period": "2026-11-30 至 2026-12-06",
-      "entered": [
-        "我要去修行",
-        "咸鱼之王",
-        "造化仙府"
-      ],
-      "exited": [
-        "我在古代有座城",
-        "镇魂街：破晓",
-        "跃动小子"
-      ],
-      "moves": [
-        {
-          "name": "向僵尸开炮",
-          "old": 2,
-          "new": 1,
-          "delta": 1
-        },
-        {
-          "name": "三国：冰河时代",
-          "old": 1,
-          "new": 2,
-          "delta": -1
-        },
-        {
-          "name": "浪漫餐厅",
-          "old": 5,
-          "new": 4,
-          "delta": 1
-        },
-        {
-          "name": "向往的生活",
-          "old": 7,
-          "new": 5,
-          "delta": 2
-        },
-        {
-          "name": "梦幻消除战",
-          "old": 6,
-          "new": 7,
-          "delta": -1
-        },
-        {
-          "name": "无尽冬日",
-          "old": 11,
-          "new": 10,
-          "delta": 1
-        },
-        {
-          "name": "永远的蔚蓝星球",
-          "old": 15,
-          "new": 11,
-          "delta": 4
-        },
-        {
-          "name": "甄嬛传：归来",
-          "old": 14,
-          "new": 12,
-          "delta": 2
-        },
-        {
-          "name": "灵画师",
-          "old": 9,
-          "new": 13,
-          "delta": -4
-        },
-        {
-          "name": "疯狂水世界",
-          "old": 12,
-          "new": 14,
-          "delta": -2
-        },
-        {
-          "name": "腾讯欢乐斗地主",
-          "old": 18,
-          "new": 15,
-          "delta": 3
-        },
-        {
-          "name": "我的花园世界",
-          "old": 19,
-          "new": 16,
-          "delta": 3
-        },
-        {
-          "name": "奔奔王国",
-          "old": 16,
-          "new": 17,
-          "delta": -1
-        },
-        {
-          "name": "我叫MT：崛起",
-          "old": 4,
-          "new": 18,
-          "delta": -14
-        },
-        {
-          "name": "工匠小能手",
-          "old": 20,
-          "new": 19,
-          "delta": 1
-        },
-        {
-          "name": "青云诀之伏魔",
-          "old": 13,
-          "new": 20,
-          "delta": -7
-        }
-      ],
-      "unchanged": 1,
+      "previous_version": "v2026.12.18.1",
+      "status": "同日快照复核，非周环比",
+      "previous_period": "2026-12-07 至 2026-12-13",
+      "entered": [],
+      "exited": [],
+      "moves": [],
+      "unchanged": 20,
       "url": "https://rank.gravity-engine.com/wechat/week/"
     },
     {
       "cadence": "周榜",
       "kind": "小游戏畅玩榜",
       "period": "2026-12-07 至 2026-12-13",
-      "previous_version": "v2026.12.11.1",
-      "status": "相邻采集榜期比较（公开前20）",
-      "previous_period": "2026-11-30 至 2026-12-06",
-      "entered": [
-        "的确很烧脑",
-        "躺平发育"
-      ],
-      "exited": [
-        "消了个球",
-        "益智闯一关"
-      ],
-      "moves": [
-        {
-          "name": "捞火锅啊",
-          "old": 4,
-          "new": 3,
-          "delta": 1
-        },
-        {
-          "name": "一箭又一箭",
-          "old": 3,
-          "new": 4,
-          "delta": -1
-        },
-        {
-          "name": "老司机花式停车",
-          "old": 20,
-          "new": 9,
-          "delta": 11
-        },
-        {
-          "name": "上个了车",
-          "old": 11,
-          "new": 10,
-          "delta": 1
-        },
-        {
-          "name": "动物搬搬砖",
-          "old": 10,
-          "new": 11,
-          "delta": -1
-        },
-        {
-          "name": "猪了个猪",
-          "old": 14,
-          "new": 13,
-          "delta": 1
-        },
-        {
-          "name": "几何大作战",
-          "old": 9,
-          "new": 14,
-          "delta": -5
-        },
-        {
-          "name": "掼蛋",
-          "old": 19,
-          "new": 16,
-          "delta": 3
-        },
-        {
-          "name": "解压闯一关",
-          "old": 13,
-          "new": 17,
-          "delta": -4
-        },
-        {
-          "name": "指尖快消",
-          "old": 15,
-          "new": 18,
-          "delta": -3
-        },
-        {
-          "name": "对子乐消消",
-          "old": 16,
-          "new": 19,
-          "delta": -3
-        }
-      ],
-      "unchanged": 7,
+      "previous_version": "v2026.12.18.1",
+      "status": "同日快照复核，非周环比",
+      "previous_period": "2026-12-07 至 2026-12-13",
+      "entered": [],
+      "exited": [],
+      "moves": [],
+      "unchanged": 20,
       "url": "https://rank.gravity-engine.com/wechat/week/"
     },
     {
       "cadence": "月榜",
       "kind": "小游戏人气榜",
       "period": "2026-11",
-      "previous_version": "v2026.12.11.1",
-      "status": "同榜期复核，非周环比",
+      "previous_version": "v2026.12.18.1",
+      "status": "同日快照复核，非周环比",
       "previous_period": "2026-11",
       "entered": [],
       "exited": [],
@@ -718,8 +227,8 @@
       "cadence": "月榜",
       "kind": "小游戏畅销榜",
       "period": "2026-11",
-      "previous_version": "v2026.12.11.1",
-      "status": "同榜期复核，非周环比",
+      "previous_version": "v2026.12.18.1",
+      "status": "同日快照复核，非周环比",
       "previous_period": "2026-11",
       "entered": [],
       "exited": [],
@@ -731,8 +240,8 @@
       "cadence": "月榜",
       "kind": "小游戏畅玩榜",
       "period": "2026-11",
-      "previous_version": "v2026.12.11.1",
-      "status": "同榜期复核，非周环比",
+      "previous_version": "v2026.12.18.1",
+      "status": "同日快照复核，非周环比",
       "previous_period": "2026-11",
       "entered": [],
       "exited": [],
@@ -1221,7 +730,7 @@
     }
   ],
   "indie_high_pay_confirmed": 0,
-  "limits": "独立工具高直接付费意愿仍未证实；广告、标价与实付分别记录。日榜比较12月11日和18日采样，周榜为12月7–13日对11月30日–12月6日；11月小游戏月榜为同榜期复核。非游戏最新完整月榜仍为2026年10月，本轮未取得更晚完整榜。QuestMobile原链接重定向至报告列表，沿用前版原披露，不记本轮新补证。",
+  "limits": "独立工具高直接付费意愿仍未证实；广告、标价与实付分别记录。日榜比较12月11日和18日采样，周榜为12月7–13日对11月30日–12月6日；11月小游戏月榜为同榜期复核。非游戏最新完整月榜仍为2026年10月，本轮未取得更晚完整榜。QuestMobile原链接重定向至报告列表，沿用前版原披露，不记本轮新补证。 本轮同日修订不重复计算新增或周增长；本周首次发布v2026.12.18.1已新增15项与120条榜证。",
   "source_checks": [
     {
       "id": "gravity_day",
