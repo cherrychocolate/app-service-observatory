@@ -19,7 +19,7 @@ for i in config['items']:
  if i.get('verification_status'):r['verification_status']=i['verification_status']
  if i.get('demand_verdict'):r['demand_verdict']=i['demand_verdict']
  if i['price']:r['commercial'].append(dict(kind=i['monetization'],value=i['price'],period=i['source_date'],url=i['url'],scope='该产品；渠道拆分限制见说明'))
- r['demand_verdict']='历史经营参考' if i['historical'] else '小规模使用已披露' if i['usage'] and any(x in i['usage'] for x in ['1038','1114','DAU','1.19万','900多个','300多个','累计416']) else '功能候选，热度未证实'
+ r['demand_verdict']=i.get('demand_verdict') or ('历史经营参考' if i['historical'] else '小规模使用已披露' if i['usage'] and any(x in i['usage'] for x in ['1038','1114','DAU','1.19万','900多个','300多个','累计416']) else '功能候选，热度未证实')
  r['payment_verdict']='有标价，实付待证' if i['monetization'].startswith('仅定价') else '历史混合收入，付费未拆分' if i['monetization'].startswith('混合') else '广告变现，直接付费未证' if '广告' in i['monetization'] else '未取得付费证据'
 # Correct known identity without asserting legal registration type.
 r=index.get('fun16工具集合');r.update(developer='石榴工坊',developer_status='Solo个人主页自述独立开发者；注册主体未核实',identity_evidence_url='https://solo.xin/product/1032',last_checked=DATE);updated.append(r['name'])
@@ -33,6 +33,11 @@ for cadence,file in [('日榜','gravity_day'),('周榜','gravity_week'),('月榜
   kind='小游戏'+board['title'];entries=board['data']['list'];assert len(entries)==20
   former=[b for b in old['boards'] if b.get('cadence')==cadence and b['kind']==kind];former=former[-20:];prevmap={b['name']:b['rank'] for b in former};currmap={x['app_info']['app_name']:x['ranking'] for x in entries}
   comparisons.append(dict(cadence=cadence,kind=kind,period=period,previous_version=previous,status='首次建立基线' if not former else '同日快照复核，非周环比' if any(b.get('collected_at')==DATE for b in former) else '同榜期复核，非周环比' if former[0]['period']==period else '相邻采集榜期比较（公开前20）',previous_period=former[0]['period'] if former else None,entered=[n for n in currmap if n not in prevmap] if former else [],exited=[n for n in prevmap if n not in currmap],moves=[dict(name=n,old=prevmap[n],new=v,delta=prevmap[n]-v) for n,v in currmap.items() if n in prevmap and prevmap[n]!=v],unchanged=sum(n in prevmap and prevmap[n]==v for n,v in currmap.items()),url=url))
+  if former and former[0]['period']!=period:
+   import datetime
+   before=former[0]['period'].split(' 至 ')[0];after=period.split(' 至 ')[0]
+   if cadence=='周榜' and (datetime.date.fromisoformat(after)-datetime.date.fromisoformat(before)).days!=7:comparisons[-1]['status']='跨周采样比较（非相邻周）'
+   elif cadence=='日榜':comparisons[-1]['status']='两次采样日比较（非连续日环比）'
   for x in entries:
    info=x['app_info'];name=info['app_name'];b=dict(name=name,period=period,rank=x['ranking'],mau=None,growth=None,growth_kind='',source='引力引擎',url=url,kind=kind,cadence=cadence,collected_at=DATE,mini_app_id=info.get('mini_app_id',''),publisher=info.get('publisher_name',''),genre=info.get('game_type_main_name',''),note='公开前20；榜期来自页面选择器或公开初始数据；分数不当流水；发行商不等于研发者')
    snapshots.append(b)
@@ -80,8 +85,8 @@ for b in snapshots:
  if '畅销' in b['kind']:paid[b['name']].append(b)
 shortlist=[dict(name=n,periods=[{'cadence':v['cadence'],'period':v['period'],'rank':v['rank'],'url':v['url']} for v in vals],publisher=vals[0]['publisher'],reason='日／周／月畅销榜均前10' if len(vals)==3 and max(v['rank'] for v in vals)<=10 else '多周期畅销榜上榜',identity='公司发行；独立开发者身份未证实',payment='相对付费需求候选；无可核实金额／付费率') for n,vals in paid.items() if len(vals)>=2]
 shortlist.sort(key=lambda r:(-len(r['periods']),sum(x['rank'] for x in r['periods'])))
-changes=dict(version=VERSION,date=DATE,previous_version=previous,week_key=__import__('datetime').date.fromisoformat(DATE).strftime('%G-W%V'),round_label=config.get('round_label','每周五巡检'),added=added,updated=list(dict.fromkeys(updated)),added_count=len(added),curated_count=len(config['items']),curated_tools=sum(i['assessment_profile']!='game' for i in config['items']),curated_games=sum(i['assessment_profile']=='game' for i in config['items']),new_board_records=newboard,new_game_board_records=newboard-len(monthly),new_non_game_board_records=len(monthly),macro_evidence=config.get('macro_evidence',[]),comparisons=comparisons,shortlist=shortlist,indie_high_pay_confirmed=0,limits='独立工具高直接付费意愿仍未证实；广告、标价、实付分开。日榜比较两次采集日、非连续每日追踪；周榜为相邻完整周；小游戏月榜为原11月复核。非游戏10月对9月为同机构名称级比较，名称变化不自动视为真实增长或退出。',source_checks=json.loads((raw/'fetch.json').read_text()))
-d['weekly_changes']=changes;d['stats'].update(date=DATE,mini_products=len(d['mini']),mini_board_records=len(d['boards']),weekly_check_date=DATE);d['coverage'].update(groups=dict(collections.Counter(r['supply_group'] for r in d['mini'])),new_board_records=newboard,baseline_mini_count=len(old['mini']),limits=changes['limits'])
+changes=dict(version=VERSION,date=DATE,previous_version=previous,week_key=__import__('datetime').date.fromisoformat(DATE).strftime('%G-W%V'),round_label=config.get('round_label','每周五巡检'),added=added,updated=list(dict.fromkeys(updated)),added_count=len(added),curated_count=len(config['items']),curated_tools=sum(i['assessment_profile']!='game' for i in config['items']),curated_games=sum(i['assessment_profile']=='game' for i in config['items']),new_board_records=newboard,new_game_board_records=newboard-len(monthly),new_non_game_board_records=len(monthly),macro_evidence=config.get('macro_evidence',[]),comparisons=comparisons,shortlist=shortlist,indie_high_pay_confirmed=0,limits=config['limits'],source_checks=json.loads((raw/'fetch.json').read_text()))
+d['macro_evidence']=config.get('macro_evidence',d.get('macro_evidence',[]));d['weekly_changes']=changes;d['stats'].update(date=DATE,mini_products=len(d['mini']),mini_board_records=len(d['boards']),weekly_check_date=DATE);d['coverage'].update(groups=dict(collections.Counter(r['supply_group'] for r in d['mini'])),new_board_records=newboard,baseline_mini_count=len(old['mini']),limits=changes['limits'])
 for p in [R/'current.json',pathlib.Path('work/demand_research/data.json'),O/'小程序与Web产品_需求证据数据.json']:p.write_text(json.dumps(d,ensure_ascii=False))
 (R/'changes.json').write_text(json.dumps(changes,ensure_ascii=False,indent=2));(O/'每周更新_变更数据.json').write_text(json.dumps(changes,ensure_ascii=False,indent=2))
 for filename,rows in [('小程序_完整榜单证据.csv',d['boards']),('小程序_服务需求库.csv',d['mini'])]:
