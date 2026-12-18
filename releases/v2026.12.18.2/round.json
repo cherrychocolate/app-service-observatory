@@ -1,0 +1,147 @@
+{
+  "version": "v2026.12.18.2",
+  "date": "2026-12-18",
+  "previous_version": "v2026.12.18.1",
+  "round_label": "同周追加修订／2026-W51（商业证据分类与版本索引）",
+  "items": [
+    {
+      "name": "家事喵记",
+      "developer": "barantt01",
+      "url": "https://www.v2ex.com/t/1264476",
+      "service_core": "家庭共享待办与夫妻事务协同",
+      "assessment_profile": "task",
+      "usage": "",
+      "monetization": "未披露",
+      "price": "",
+      "verification_status": "作者提供功能截图与小程序码；未端内实测，未披露使用或付费规模",
+      "source_date": "2026-12-14",
+      "historical": false
+    },
+    {
+      "name": "轻取原图",
+      "developer": "fatelei",
+      "url": "https://www.v2ex.com/t/1265101",
+      "service_core": "分享链接媒体提取、图片编辑拼图、视频压缩与本地记录",
+      "assessment_profile": "creative",
+      "usage": "",
+      "monetization": "作者称免费无广告；收入未披露",
+      "price": "",
+      "verification_status": "主帖称轻取原图，回复另称轻量原图，名称待端内确认；作者称备案通过上线，未实测兼容性",
+      "source_date": "2026-12-16",
+      "historical": false
+    },
+    {
+      "name": "守灯人长夜幸存",
+      "developer": "FreeToolsApi",
+      "url": "https://www.v2ex.com/t/1265618",
+      "service_core": "割草生存微信小游戏",
+      "assessment_profile": "game",
+      "usage": "作者称种子计划陆续推荐几百个用户，未披露精确人数、DAU或留存",
+      "monetization": "已具备开广告条件，收益尚未披露",
+      "price": "",
+      "verification_status": "作者自述下班开发、微信可搜索；几百个种子流量用户不能证明持续热门",
+      "source_date": "2026-12-18",
+      "historical": false,
+      "demand_verdict": "有种子流量推荐自述，持续热度与留存待证"
+    },
+    {
+      "name": "小媳妇夸夸卡片生成器",
+      "developer": "jingcoco",
+      "url": "https://www.v2ex.com/t/1265169",
+      "service_core": "可自定义文案、上传图片的夸夸卡片",
+      "assessment_profile": "task",
+      "usage": "",
+      "monetization": "未披露实际支付或收入",
+      "price": "开发者提到备案认证缴费30元，是开发成本而非用户付费",
+      "verification_status": "作者称已上线并提供搜索名／小程序码；定时功能受限，未端内实测",
+      "source_date": "2026-12-16",
+      "historical": false
+    },
+    {
+      "name": "YCBA 课代表",
+      "developer": "savingrun",
+      "url": "https://www.v2ex.com/t/1263649",
+      "service_core": "录音与文档整理、原文溯源、回想卡与间隔复习、群共学",
+      "assessment_profile": "education",
+      "usage": "",
+      "monetization": "有Pro会员与充值入口，实付规模未披露",
+      "price": "一年Pro含免被动广告和额外5GB空间，赠送50个福利码；未披露现金定价或实付人数",
+      "verification_status": "两个发布账号savingrun、AquanllR均自述开发，主体关系未核实；同名同功能合并一项，第二原文https://www.v2ex.com/t/1263969；未实测",
+      "source_date": "2026-12-10",
+      "historical": false
+    },
+    {
+      "name": "天天爱拆字",
+      "developer": "lvxiaomao",
+      "url": "https://www.v2ex.com/t/1264973",
+      "service_core": "拆字与生僻字寻找微信小游戏",
+      "assessment_profile": "game",
+      "usage": "",
+      "monetization": "未披露",
+      "price": "",
+      "verification_status": "作者提供游戏名称和截图；未披露用户或收入，未端内实测",
+      "source_date": "2026-12-15",
+      "historical": false
+    },
+    {
+      "name": "朋友局计分",
+      "developer": "gotkx",
+      "url": "https://www.v2ex.com/t/1264861",
+      "service_core": "房主建房群分享、多人同步计分、撤销流水与结算建议",
+      "assessment_profile": "task",
+      "usage": "",
+      "monetization": "作者明确完全免费，无广告、支付或会员",
+      "price": "",
+      "verification_status": "作者提供微信搜索名及小程序码；产品结算建议不等于内置交易或付费",
+      "source_date": "2026-12-15",
+      "historical": false
+    },
+    {
+      "name": "冰冰侠大冒险",
+      "developer": "lengmou",
+      "url": "https://www.v2ex.com/t/1264883",
+      "service_core": "冻结水形成冰以通关的微信小游戏，支持电脑微信",
+      "assessment_profile": "game",
+      "usage": "",
+      "monetization": "未披露",
+      "price": "",
+      "verification_status": "作者提供微信搜索名与小程序路径（路径名冰冰侠），名称差异待实测；未披露用户或收入",
+      "source_date": "2026-12-15",
+      "historical": false
+    },
+    {
+      "name": "点点合数",
+      "developer": "psm",
+      "url": "https://www.v2ex.com/t/1264641",
+      "service_core": "数字合并益智小游戏",
+      "assessment_profile": "game",
+      "usage": "2026-12-07至12-13新增32人、累计1240；DAU11–21、均15（前周26）；三分之一新玩家首局未完即走（开发者自述）",
+      "monetization": "广告收入自述",
+      "price": "12月7–13日广告23.03元，较前周48.22元下降52.24%；累计118.54元；平均DAU15较26下降42.31%，非用户直接付费",
+      "verification_status": "作者公开后台复盘，未独立审计；未披露本周次日留存，不能沿用前周4.5%作为本周指标",
+      "source_date": "2026-12-14",
+      "historical": false
+    }
+  ],
+  "macro_evidence": [
+    {
+      "metric": "微信小程序MAU",
+      "value": 968000000,
+      "unit": "人",
+      "period": "2026-10",
+      "source": "QuestMobile",
+      "url": "https://www.questmobile.com.cn/research/report/2127621687717494785/",
+      "scope": "微信小程序全行业；去重口径，不能与单产品MAU求和"
+    },
+    {
+      "metric": "微信小游戏MAU",
+      "value": 678000000,
+      "unit": "人",
+      "period": "2026-10",
+      "source": "QuestMobile",
+      "url": "https://www.questmobile.com.cn/research/report/2127621687717494785/",
+      "scope": "微信小游戏全行业，非独立开发者规模"
+    }
+  ],
+  "limits": "独立工具高直接付费意愿仍未证实；广告、标价与实付分别记录。日榜比较12月11日和18日采样，周榜为12月7–13日对11月30日–12月6日；11月小游戏月榜为同榜期复核。非游戏最新完整月榜仍为2026年10月，本轮未取得更晚完整榜。QuestMobile原链接重定向至报告列表，沿用前版原披露，不记本轮新补证。 本轮同日修订不重复计算新增或周增长；本周首次发布v2026.12.18.1已新增15项与120条榜证。"
+}
