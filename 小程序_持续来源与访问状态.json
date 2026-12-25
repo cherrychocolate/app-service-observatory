@@ -1,11 +1,11 @@
 [
   {
     "name": "月狐非游戏TOP100",
-    "url": "https://www.moonfox.cn/insight/trending/2193",
+    "url": "https://www.moonfox.cn/insight/trending/2230",
     "cadence": "月度",
     "metric": "MAU、环比、排名",
     "access": "公开图榜；需图像识别与人工核对",
-    "status": "2026-12-25原文及趋势索引可读，最新完整保留仍为2026-10；11月AI专题不等于非游戏全类别TOP100",
+    "status": "2026-12-25补齐2026-11完整100条；保留7–11月共五期完整榜。原图分段识别与低置信行复核，25升75降与报告一致；COTT与哈啰入口名称歧义单列",
     "action": "新月图榜逐行校验后新增，不覆写历史月份"
   },
   {
