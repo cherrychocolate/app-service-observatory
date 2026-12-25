@@ -65,11 +65,15 @@ if config.get('monthly_snapshot'):
  comparisons.append(dict(cadence='月榜',kind=kind,period=period,previous_period=previous_month,previous_version=previous,status='相邻月度榜期比较（同机构完整前100，名称级）',entered=[n for n in currmap if n not in prevmap],exited=[n for n in prevmap if n not in currmap],moves=[dict(name=n,old=prevmap[n],new=v,delta=prevmap[n]-v) for n,v in currmap.items() if n in prevmap and prevmap[n]!=v],unchanged=sum(n in prevmap and prevmap[n]==v for n,v in currmap.items()),url=monthly[0]['url']))
  for b in monthly:
   name=b['name'];existing=index.get(name.casefold());category=existing['category'] if existing else 'AI助手' if name=='Kimi 智能助手' else '餐饮点单／会员' if 'COFFEE' in name else '待核实服务'
+  if not existing:
+   category={'视频直播':'内容／阅读／视频','生活服务':'生活服务','移动购物':'电商／团购','金融理财':'金融／借贷／保险','实用工具':'网盘／扫描／工具','汽车服务':'出行／地图','旅游出行':'旅游／酒店／票务','休闲娱乐':'内容／阅读／视频','办公商务':'文档／表单／调查','教育学习':'教育／家校'}.get(b.get('source_category'),category)
   group=existing['supply_group'] if existing else '品牌／商业服务'
   r=upsert(name,category,b['url'],existing.get('service_core','') if existing else '按来源名称初筛，尚未逐项核实',group)
   if name=='Kimi 智能助手':r['assessment_profile']='general_ai'
+  if name=='绿泡泡短剧':r['assessment_profile']='video'
+  if b.get('note') and b['note'] not in r.get('note',''):r['note']=(r.get('note','')+' '+b['note']).strip()
   if not any(v['name']==name and v['kind']==kind and v['period']==period for v in d['boards']):d['boards'].append(b);newboard+=1
-  r['evidence'].append(b);r['demand_verdict']='有月度MAU量化证据（2026-10）'
+  r['evidence'].append(b);r['demand_verdict']='有月度MAU量化证据（'+period+'）'
  d['macro_evidence']=config.get('macro_evidence',[])
 # Commercial platform pricing strengthens pricing evidence only, not conversion.
 r=index.get('草料二维码')

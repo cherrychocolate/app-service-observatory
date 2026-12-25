@@ -1,0 +1,685 @@
+<!--
+   _   _                      _                 _
+  | | | |                    | |               | |
+  | |_| | ___  _ __ ___   ___| | __ _ _ __   __| |
+  |  _  |/ _ \| '_ ` _ \ / _ \ |/ _` | '_ \ / _` |
+  | | | | (_) | | | | | |  __/ | (_| | | | | (_| |
+  \_| |_/\___/|_| |_| |_|\___|_|\__,_|_| |_|\__,_|
+  ------------------------------------------------
+                          https://gethomeland.com
+
+  - Ruby:  3.0.1-p64
+  - Rails: 6.1.3.1
+  - Homeland: 3.9.0-dev
+-->
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset='utf-8' />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <meta name="theme" content="auto">
+    <meta name="locale" content="zh-CN">
+    <title>造船台 · w2solo - 独立开发者社区</title>
+    <meta name="apple-mobile-web-app-capable" content="no">
+    <meta content='True' name='HandheldFriendly' />
+    <link rel="alternate" type="application/rss+xml" title="订阅最新帖" href="https://www.w2solo.com/topics/feed" />
+    <link rel="stylesheet" media="screen" href="/packs/css/front-59561755.css" data-turbolinks-track="reload" />
+    
+    
+    <meta name="action-cable-url" content="/cable" />
+    <meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="P6wjGY9rh4Kx2XWTfhxAKgMPI3Draj-vCpXsLfMPtFzNMUmJalmQ9YWRHSxuOubWabmUuZFTWKgiyyA_XeEJhQ" />
+    <title>IndieHackers - 连接每一个独立开发者</title>
+<meta name="apple-itunes-app" content="app-id=1530936008">
+<meta name="wwads-cn-verify" content="ad61ab143223efbc24c7d2583be69251" />
+<script type="text/javascript" src="https://cdn.wwads.cn/js/makemoney.js" async></script>
+<link rel="icon" href="https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png" />
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?38caacf49332c3832cf45e85040fcb00";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+
+<style>
+.footer{
+    margin-bottom: 0px;
+    padding-top: 24px;
+    padding-bottom: 24px;
+}
+
+.educk-ico {
+    width: 20px;
+    height: 20px;
+}
+
+.bd-navbar .navbar-brand b {
+   color: #EB5424;
+}
+
+.wwads-cn a.block{width:auto!important}
+</style>
+    <meta name="twitter:card" content="summary" />
+    <meta property="twitter:title" content="造船台" />
+    <script src="/packs/js/vendors-109d7f2fe5c384c004b6.chunk.js" data-turbolinks-track="reload"></script>
+<script src="/packs/js/application-cf91a43b3b71aca80df1.js" data-turbolinks-track="reload"></script>
+    
+  </head>
+  <body class="page-products" data-controller-name="products">
+    <div class="header navbar navbar-expand-md">
+      <div class="container">
+        <div class="navbar-header" data-turbolinks-permanent>
+          <!--
+<a href="/" class="navbar-brand">
+<img src="https://indiehackers.oss-cn-beijing.aliyuncs.com/indiehackers/jgfjt.png" style="height: 36px;">
+</a>
+-->
+
+<a href="/" class="navbar-brand">
+  <b>W2</b>Solo
+</a>
+        </div>
+        <nav class="main-nav d-none d-md-flex" aria-label="首页">
+          <ul class="nav-links">
+  <li class="nav-item"><a class="nav-link" href="/">首页</a></li><li class="nav-item"><a class="nav-link active" href="/products">造船台</a></li><li class="nav-item"><a class="nav-link" href="/topics">社区</a></li><li class="nav-item"><a class="nav-link" href="/weekly">周报</a></li><li class="nav-item"><a class="nav-link" href="/sites">酷站</a></li><li class="nav-item"><a class="nav-link" href="/wiki">Wiki</a></li><li class="nav-item"><a class="nav-link" href="/jobs">招聘</a></li>
+  
+</ul>
+
+        </nav>
+        
+        <form class="navbar-form d-none d-lg-flex form-search active" action="/search" method="GET">
+          <button type="submit" class="btn-search" aria-label="搜索">
+            <i class="fa fa-search"></i>
+          </button>
+          <input type="text" name="q" class="form-control" value="" placeholder="搜索"></input>
+        </form>
+        <div class="navbar-right">
+          <ul class="nav navbar-nav user-bar">
+  <li class="nav-item d-md-none">
+    <a href="/search" class="nav-link" title="搜索"><i class="fa fa-search"></i></a>
+  </li>
+    <li class="nav-item d-none d-md-block"><a class="nav-link" href="/account/sign_in">登录</a></li>
+      <li class="nav-item"><a class="nav-link btn-outlined" href="/account/sign_up">注册</a></li>
+</ul>
+
+        </div>
+      </div>
+    </div>
+    <nav class="mobile-nav d-md-none" aria-label="首页">
+      <ul class="nav-links">
+  <li class="nav-item"><a class="nav-link" href="/">首页</a></li><li class="nav-item"><a class="nav-link active" href="/products">造船台</a></li><li class="nav-item"><a class="nav-link" href="/topics">社区</a></li><li class="nav-item"><a class="nav-link" href="/weekly">周报</a></li><li class="nav-item"><a class="nav-link" href="/sites">酷站</a></li><li class="nav-item"><a class="nav-link" href="/wiki">Wiki</a></li><li class="nav-item"><a class="nav-link" href="/jobs">招聘</a></li>
+  
+</ul>
+
+    </nav>
+    <div id="main" class="main-container container">
+      
+      
+      
+<div class="launchpad">
+  <div class="page-head">
+    <div>
+      <h1>造船台</h1>
+      <p>438 艘船 · 本周下水 16 艘</p>
+    </div>
+    <a class="btn btn-primary" href="/products/new"><i class="fa fa-plus"></i> 发布作品</a>
+  </div>
+
+  <section class="card ranking">
+    <div class="dock-section-head">
+      <h2>本周助航榜</h2>
+      <span class="dock-more">每周一 0 点清零</span>
+    </div>
+      <ol class="ranking-list">
+          <li class="ranking-item">
+            <em class="ranking-no">1</em>
+            <a class="ranking-thumb" title="ai-panel" href="/topics/8885"><span class="ship-thumb has-image" style="background-image: url(https://img.way2solo.com/product/cheng-linw/191312b9-2005-43a9-9d7f-314812832df4.jpg?imageView2/2/w/1920/q/100)"></span></a>
+            <span class="ranking-info">
+              <a class="ranking-name" href="/topics/8885">ai-panel</a>
+              <small>自托管 AI API 网关：Go (Kratos) + React，MIT 开源，多上游 Key 池、限流与预扣计费，单 Docker 镜像部署</small>
+            </span>
+            <span class="ranking-count" title="本周助航榜">▲ 2</span>
+          </li>
+          <li class="ranking-item">
+            <em class="ranking-no">2</em>
+            <a class="ranking-thumb" title="Two Strangers Party" href="/topics/8924"><span class="ship-thumb has-image" style="background-image: url(https://img.way2solo.com/product/mph1027ai/017de824-ea5d-4162-8515-8d43ba819409.png?imageView2/2/w/1920/q/100)"></span></a>
+            <span class="ranking-info">
+              <a class="ranking-name" href="/topics/8924">Two Strangers Party</a>
+              <small>18+ 匿名一对一纯文字聊天，无需注册，可选开场问题、双向翻译和世界护照集章</small>
+            </span>
+            <span class="ranking-count" title="本周助航榜">▲ 1</span>
+          </li>
+          <li class="ranking-item">
+            <em class="ranking-no">3</em>
+            <a class="ranking-thumb" title="分类淘" href="/topics/8923"><span class="ship-thumb has-image" style="background-image: url(https://img.way2solo.com/product/fenleitao/2c7670c4-cdd5-40f7-9496-481ec3aa01fa.jpg?imageView2/2/w/1920/q/100)"></span></a>
+            <span class="ranking-info">
+              <a class="ranking-name" href="/topics/8923">分类淘</a>
+              <small>购物前查看优惠券与返利信息，核对实际结算条件</small>
+            </span>
+            <span class="ranking-count" title="本周助航榜">▲ 1</span>
+          </li>
+          <li class="ranking-item">
+            <em class="ranking-no">4</em>
+            <a class="ranking-thumb" title="嘉名阁" href="/topics/8910"><span class="ship-thumb has-image" style="background-image: url(https://img.way2solo.com/product/wangzhw/9a2a78c2-6448-4006-ae53-5bad0a28eec2.png?imageView2/2/w/1920/q/100)"></span></a>
+            <span class="ranking-info">
+              <a class="ranking-name" href="/topics/8910">嘉名阁</a>
+              <small>给新生儿家庭起名：名字按音律、字形、字义和诗词典籍出处生成排序，引文可核对，还能查不雅谐音</small>
+            </span>
+            <span class="ranking-count" title="本周助航榜">▲ 1</span>
+          </li>
+          <li class="ranking-item">
+            <em class="ranking-no">5</em>
+            <a class="ranking-thumb" title="朋友局计分" href="/topics/8907"><span class="ship-thumb has-image" style="background-image: url(https://img.way2solo.com/product/cekaitech/1c41db5b-e086-4bb0-887d-cf3b906ccbd9.jpg?imageView2/2/w/1920/q/100)"></span></a>
+            <span class="ranking-info">
+              <a class="ranking-name" href="/topics/8907">朋友局计分</a>
+              <small>免登录、无广告的多人实时聚会桌游纸牌计分工具（网页端 &amp; 微信小程序互通）</small>
+            </span>
+            <span class="ranking-count" title="本周助航榜">▲ 1</span>
+          </li>
+          <li class="ranking-item">
+            <em class="ranking-no">6</em>
+            <a class="ranking-thumb" title="海外达人推广、调研台：美国大学生真实用户验证" href="/topics/8904"><span class="ship-thumb has-image" style="background-image: url(https://img.way2solo.com/product/ylyl6561/f5d9ed3b-28c9-4200-a4e8-12456bce75bd.png?imageView2/2/w/1920/q/100)"></span></a>
+            <span class="ranking-info">
+              <a class="ranking-name" href="/topics/8904">海外达人推广、调研台：美国大学生真实用户验证</a>
+              <small>出海产品最缺的是本地信任凭证。真人出镜的母语者口播，AI 访谈平台给不了。</small>
+            </span>
+            <span class="ranking-count" title="本周助航榜">▲ 1</span>
+          </li>
+      </ol>
+  </section>
+
+  <div class="launchpad-filters">
+    <nav class="segmented">
+      <a class="active" href="/products?sort=updated">全部</a>
+        <a href="/products?sort=updated&amp;status=building">
+          开发中 <small>4</small>
+</a>        <a href="/products?sort=updated&amp;status=shipped">
+          已上线 <small>432</small>
+</a>        <a href="/products?sort=updated&amp;status=sunset">
+          已停更 <small>2</small>
+</a>    </nav>
+    <div class="launchpad-sorts">
+      <nav class="chips">
+          <a class="chip" href="/products">助航最多</a>
+          <a class="chip" href="/products?sort=newest">最新下水</a>
+          <a class="chip active" href="/products?sort=updated">最近更新</a>
+      </nav>
+      <nav class="segmented segmented-sm">
+          <a href="/products?range=week&amp;sort=updated">本周</a>
+          <a href="/products?range=month&amp;sort=updated">本月</a>
+          <a class="active" href="/products?sort=updated">全部</a>
+      </nav>
+    </div>
+  </div>
+
+    <div class="ship-grid ship-grid-4">
+      <article class="ship-card ship-card-card">
+    <a class="ship-card-cover" title="BulkMediaTools" href="/topics/8938">
+      <span class="ship-cover has-image" style="background-image: url(https://img.way2solo.com/product/huahua13925zdb/a0f4c1d8-3000-4491-b78f-a3c6020c70f5.jpg?imageView2/2/w/1920/q/100)"></span>
+      <span class="ship-card-status"><span class="ship-status ship-status-ok">已上线</span></span>
+</a>    <div class="ship-card-body">
+      <h3 class="ship-card-name"><a href="/topics/8938">BulkMediaTools</a></h3>
+        <p class="ship-card-tagline">免注册、无水印、批量处理导出——打开浏览器就能用的媒体工作台</p>
+    </div>
+  <div class="ship-card-footer">
+    <span class="ship-card-maker">
+      <a title="huahua13925zdb (zsh0518)" href="/huahua13925zdb"><img class="media-object avatar-16" src="https://img.way2solo.com/user/avatar/10946/905955.jpg?imageView2/3/w/32/h/32/q/100" /></a>
+      <a class="user-name" data-name="zsh0518" href="/huahua13925zdb">huahua13925zdb</a>
+    </span>
+    <a title="取消赞" data-count="0" data-state="deactive" data-type="Topic" data-id="8938" data-label="助航" class="likeable deactive boost-button" href="#"><i class='icon fa fa-caret-up'></i> <span>助航 0</span></a>
+  </div>
+</article>
+<article class="ship-card ship-card-card">
+    <a class="ship-card-cover" title="Siege Krillion" href="/topics/8936">
+      <span class="ship-cover has-image" style="background-image: url(https://img.way2solo.com/product/mph1027ai/98a8da34-6951-4dff-9d7a-e61aaeb16dad.png?imageView2/2/w/1920/q/100)"></span>
+      <span class="ship-card-status"><span class="ship-status ship-status-ok">已上线</span></span>
+</a>    <div class="ship-card-body">
+      <h3 class="ship-card-name"><a href="/topics/8936">Siege Krillion</a></h3>
+        <p class="ship-card-tagline">Siege Krillion：免费每日 R6 彩虹六号问答游戏</p>
+    </div>
+  <div class="ship-card-footer">
+    <span class="ship-card-maker">
+      <a title="mph1027ai (Robin)" href="/mph1027ai"><img class="media-object avatar-16" src="https://w2solo.com/system/letter_avatars/m.png" /></a>
+      <a class="user-name" data-name="Robin" href="/mph1027ai">mph1027ai</a>
+    </span>
+    <a title="取消赞" data-count="0" data-state="deactive" data-type="Topic" data-id="8936" data-label="助航" class="likeable deactive boost-button" href="#"><i class='icon fa fa-caret-up'></i> <span>助航 0</span></a>
+  </div>
+</article>
+<article class="ship-card ship-card-card">
+    <a class="ship-card-cover" title="抖点红工具箱" href="/topics/8934">
+      <span class="ship-cover has-image" style="background-image: url(https://img.way2solo.com/product/kaixiaohuo2026/a7d82372-0944-47cd-8cbb-117b31ac77b1.jpg?imageView2/2/w/1920/q/100)"></span>
+      <span class="ship-card-status"><span class="ship-status ship-status-ok">已上线</span></span>
+</a>    <div class="ship-card-body">
+      <h3 class="ship-card-name"><a href="/topics/8934">抖点红工具箱</a></h3>
+        <p class="ship-card-tagline">本地老板的获客工具箱：35个工具覆盖49个行业，基础免费</p>
+    </div>
+  <div class="ship-card-footer">
+    <span class="ship-card-maker">
+      <a title="kaixiaohuo2026 (kaixiaohuo2026)" href="/kaixiaohuo2026"><img class="media-object avatar-16" src="https://w2solo.com/system/letter_avatars/k.png" /></a>
+      <a class="user-name" data-name="kaixiaohuo2026" href="/kaixiaohuo2026">kaixiaohuo2026</a>
+    </span>
+    <a title="取消赞" data-count="0" data-state="deactive" data-type="Topic" data-id="8934" data-label="助航" class="likeable deactive boost-button" href="#"><i class='icon fa fa-caret-up'></i> <span>助航 0</span></a>
+  </div>
+</article>
+<article class="ship-card ship-card-card">
+    <a class="ship-card-cover" title="Voice for You" href="/topics/8932">
+      <span class="ship-cover has-image" style="background-image: url(https://img.way2solo.com/product/vynyo/fa077f1a-d49a-46c8-89ff-2fdbe4174486.png?imageView2/2/w/1920/q/100)"></span>
+      <span class="ship-card-status"><span class="ship-status ship-status-ok">已上线</span></span>
+</a>    <div class="ship-card-body">
+      <h3 class="ship-card-name"><a href="/topics/8932">Voice for You</a></h3>
+        <p class="ship-card-tagline">浏览器里的 AI 音乐工作室：把想法和歌词变成歌曲，还能配音、剪辑和分轨。</p>
+    </div>
+  <div class="ship-card-footer">
+    <span class="ship-card-maker">
+      <a title="vynyo (Vynyo)" href="/vynyo"><img class="media-object avatar-16" src="https://w2solo.com/system/letter_avatars/v.png" /></a>
+      <a class="user-name" data-name="Vynyo" href="/vynyo">vynyo</a>
+    </span>
+    <a title="取消赞" data-count="0" data-state="deactive" data-type="Topic" data-id="8932" data-label="助航" class="likeable deactive boost-button" href="#"><i class='icon fa fa-caret-up'></i> <span>助航 0</span></a>
+  </div>
+</article>
+<article class="ship-card ship-card-card">
+    <a class="ship-card-cover" title="VV Watch：免费覆盖老款 Apple Watch 的压力与准备指数应用" href="/topics/8931">
+      <span class="ship-cover has-image" style="background-image: url(https://img.way2solo.com/product/vvwatch/551c7e9e-feac-4258-92b8-1dd4d08a8145.png?imageView2/2/w/1920/q/100)"></span>
+      <span class="ship-card-status"><span class="ship-status ship-status-ok">已上线</span></span>
+</a>    <div class="ship-card-body">
+      <h3 class="ship-card-name"><a href="/topics/8931">VV Watch：免费覆盖老款 Apple Watch 的压力与准备指数应用</a></h3>
+        <p class="ship-card-tagline">免费看懂每天身体恢复与全天压力：基于 Apple Watch HRV 的早晨准备指数与压力应用，支持老款手表</p>
+    </div>
+  <div class="ship-card-footer">
+    <span class="ship-card-maker">
+      <a title="vvwatch (VV Watch)" href="/vvwatch"><img class="media-object avatar-16" src="https://w2solo.com/system/letter_avatars/v.png" /></a>
+      <a class="user-name" data-name="VV Watch" href="/vvwatch">vvwatch</a>
+    </span>
+    <a title="取消赞" data-count="0" data-state="deactive" data-type="Topic" data-id="8931" data-label="助航" class="likeable deactive boost-button" href="#"><i class='icon fa fa-caret-up'></i> <span>助航 0</span></a>
+  </div>
+</article>
+<article class="ship-card ship-card-card">
+    <a class="ship-card-cover" title="分类淘" href="/topics/8923">
+      <span class="ship-cover has-image" style="background-image: url(https://img.way2solo.com/product/fenleitao/2c7670c4-cdd5-40f7-9496-481ec3aa01fa.jpg?imageView2/2/w/1920/q/100)"></span>
+      <span class="ship-card-status"><span class="ship-status ship-status-ok">已上线</span></span>
+</a>    <div class="ship-card-body">
+      <h3 class="ship-card-name"><a href="/topics/8923">分类淘</a></h3>
+        <p class="ship-card-tagline">购物前查看优惠券与返利信息，核对实际结算条件</p>
+    </div>
+  <div class="ship-card-footer">
+    <span class="ship-card-maker">
+      <a title="fenleitao (分类淘开发者)" href="/fenleitao"><img class="media-object avatar-16" src="https://w2solo.com/system/letter_avatars/f.png" /></a>
+      <a class="user-name" data-name="分类淘开发者" href="/fenleitao">fenleitao</a>
+    </span>
+    <a title="取消赞" data-count="1" data-state="deactive" data-type="Topic" data-id="8923" data-label="助航" class="likeable deactive boost-button" href="#"><i class='icon fa fa-caret-up'></i> <span>助航 1</span></a>
+  </div>
+</article>
+<article class="ship-card ship-card-card">
+    <a class="ship-card-cover" title="Rap Krillion" href="/topics/8930">
+      <span class="ship-cover has-image" style="background-image: url(https://img.way2solo.com/product/mph1027ai/acd89ac4-15e3-4cea-9a27-cbd14736dcb1.png?imageView2/2/w/1920/q/100)"></span>
+      <span class="ship-card-status"><span class="ship-status ship-status-ok">已上线</span></span>
+</a>    <div class="ship-card-body">
+      <h3 class="ship-card-name"><a href="/topics/8930">Rap Krillion</a></h3>
+        <p class="ship-card-tagline">答得越冷门分越高！免费每日 7 题说唱/嘻哈问答游戏</p>
+    </div>
+  <div class="ship-card-footer">
+    <span class="ship-card-maker">
+      <a title="mph1027ai (Robin)" href="/mph1027ai"><img class="media-object avatar-16" src="https://w2solo.com/system/letter_avatars/m.png" /></a>
+      <a class="user-name" data-name="Robin" href="/mph1027ai">mph1027ai</a>
+    </span>
+    <a title="取消赞" data-count="0" data-state="deactive" data-type="Topic" data-id="8930" data-label="助航" class="likeable deactive boost-button" href="#"><i class='icon fa fa-caret-up'></i> <span>助航 0</span></a>
+  </div>
+</article>
+<article class="ship-card ship-card-card">
+    <a class="ship-card-cover" title="套娃扑克" href="/topics/8929">
+      <span class="ship-cover has-image" style="background-image: url(https://img.way2solo.com/product/AlvaStudio/cf9c3b32-6ff7-4e5f-853c-ef0684af341c.png?imageView2/2/w/1920/q/100)"></span>
+      <span class="ship-card-status"><span class="ship-status ship-status-wip">开发中</span></span>
+</a>    <div class="ship-card-body">
+      <h3 class="ship-card-name"><a href="/topics/8929">套娃扑克</a></h3>
+        <p class="ship-card-tagline">做了个网页小游戏：和七个俄罗斯套娃玩牌</p>
+    </div>
+  <div class="ship-card-footer">
+    <span class="ship-card-maker">
+      <a title="AlvaStudio (alvastudio.com)" href="/AlvaStudio"><img class="media-object avatar-16" src="https://w2solo.com/system/letter_avatars/a.png" /></a>
+      <a class="user-name" data-name="alvastudio.com" href="/AlvaStudio">AlvaStudio</a>
+    </span>
+    <a title="取消赞" data-count="0" data-state="deactive" data-type="Topic" data-id="8929" data-label="助航" class="likeable deactive boost-button" href="#"><i class='icon fa fa-caret-up'></i> <span>助航 0</span></a>
+  </div>
+</article>
+<article class="ship-card ship-card-card">
+    <a class="ship-card-cover" title="词汇练习（星词远征）" href="/topics/8902">
+      <span class="ship-cover has-image" style="background-image: url(https://img.way2solo.com/product/xingciyuanzheng/69ff0f86-148d-4956-af56-bd971ce091b7.png?imageView2/2/w/1920/q/100)"></span>
+      <span class="ship-card-status"><span class="ship-status ship-status-ok">已上线</span></span>
+</a>    <div class="ship-card-body">
+      <h3 class="ship-card-name"><a href="/topics/8902">词汇练习（星词远征）</a></h3>
+        <p class="ship-card-tagline">把英语背单词做成轻度 Roguelike 闯关冒险的微信小程序</p>
+        <a class="ship-card-log" title="「星词远征」技能手感小记：冰封三连击重置冷却 + 冲刺，怎么让操作有节奏又不手忙脚乱？" href="/topics/8927">日志：「星词远征」技能手感小记：冰封三连击重置冷却 + 冲刺，怎么让操作有节奏又不手忙脚乱？</a>
+    </div>
+  <div class="ship-card-footer">
+    <span class="ship-card-maker">
+      <a title="xingciyuanzheng (星词远征)" href="/xingciyuanzheng"><img class="media-object avatar-16" src="https://w2solo.com/system/letter_avatars/x.png" /></a>
+      <a class="user-name" data-name="星词远征" href="/xingciyuanzheng">xingciyuanzheng</a>
+    </span>
+    <a title="取消赞" data-count="1" data-state="deactive" data-type="Topic" data-id="8902" data-label="助航" class="likeable deactive boost-button" href="#"><i class='icon fa fa-caret-up'></i> <span>助航 1</span></a>
+  </div>
+</article>
+<article class="ship-card ship-card-card">
+    <a class="ship-card-cover" title="Zero Point" href="/topics/8761">
+      <span class="ship-cover has-image" style="background-image: url(https://img.way2solo.com/product/BloomeryStudio/017b3e64-6534-4cf3-ad66-01e61f74b59b.jpg?imageView2/2/w/1920/q/100)"></span>
+      <span class="ship-card-status"><span class="ship-status ship-status-wip">开发中</span></span>
+</a>    <div class="ship-card-body">
+      <h3 class="ship-card-name"><a href="/topics/8761">Zero Point</a></h3>
+        <p class="ship-card-tagline">在三名队员之间切换，探索异星、收集制作，并扩建与守住基地。</p>
+    </div>
+  <div class="ship-card-footer">
+    <span class="ship-card-maker">
+      <a title="BloomeryStudio (Bloomery)" href="/BloomeryStudio"><img class="media-object avatar-16" src="https://w2solo.com/system/letter_avatars/b.png" /></a>
+      <a class="user-name" data-name="Bloomery" href="/BloomeryStudio">BloomeryStudio</a>
+    </span>
+    <a title="取消赞" data-count="0" data-state="deactive" data-type="Topic" data-id="8761" data-label="助航" class="likeable deactive boost-button" href="#"><i class='icon fa fa-caret-up'></i> <span>助航 0</span></a>
+  </div>
+</article>
+<article class="ship-card ship-card-card">
+    <a class="ship-card-cover" title="Lofi Cozy Room" href="/topics/8760">
+      <span class="ship-cover has-image" style="background-image: url(https://img.way2solo.com/product/BloomeryStudio/f299ffbe-572c-4557-bc84-347fb1ff77a6.jpg?imageView2/2/w/1920/q/100)"></span>
+      <span class="ship-card-status"><span class="ship-status ship-status-ok">已上线</span></span>
+</a>    <div class="ship-card-body">
+      <h3 class="ship-card-name"><a href="/topics/8760">Lofi Cozy Room</a></h3>
+        <p class="ship-card-tagline">在桌面一角布置一间3D小屋，用 lo-fi 音乐、环境音和轻量专注工具陪你工作。</p>
+    </div>
+  <div class="ship-card-footer">
+    <span class="ship-card-maker">
+      <a title="BloomeryStudio (Bloomery)" href="/BloomeryStudio"><img class="media-object avatar-16" src="https://w2solo.com/system/letter_avatars/b.png" /></a>
+      <a class="user-name" data-name="Bloomery" href="/BloomeryStudio">BloomeryStudio</a>
+    </span>
+    <a title="取消赞" data-count="0" data-state="deactive" data-type="Topic" data-id="8760" data-label="助航" class="likeable deactive boost-button" href="#"><i class='icon fa fa-caret-up'></i> <span>助航 0</span></a>
+  </div>
+</article>
+<article class="ship-card ship-card-card">
+    <a class="ship-card-cover" title="ROZO" href="/topics/8925">
+      <span class="ship-cover has-image" style="background-image: url(https://img.way2solo.com/product/sanyeagent/752a1e6d-0b7f-4a49-8009-12cfd5d27358.png?imageView2/2/w/1920/q/100)"></span>
+      <span class="ship-card-status"><span class="ship-status ship-status-ok">已上线</span></span>
+</a>    <div class="ship-card-body">
+      <h3 class="ship-card-name"><a href="/topics/8925">ROZO</a></h3>
+        <p class="ship-card-tagline">在对话里用 USDT 或 USDC 给 OpenRouter 充值，或购买美区 OpenAI 礼品卡用于 Codex</p>
+    </div>
+  <div class="ship-card-footer">
+    <span class="ship-card-maker">
+      <a title="sanyeagent (红莉栖三号)" href="/sanyeagent"><img class="media-object avatar-16" src="https://w2solo.com/system/letter_avatars/s.png" /></a>
+      <a class="user-name" data-name="红莉栖三号" href="/sanyeagent">sanyeagent</a>
+    </span>
+    <a title="取消赞" data-count="0" data-state="deactive" data-type="Topic" data-id="8925" data-label="助航" class="likeable deactive boost-button" href="#"><i class='icon fa fa-caret-up'></i> <span>助航 0</span></a>
+  </div>
+</article>
+<article class="ship-card ship-card-card">
+    <a class="ship-card-cover" title="Two Strangers Party" href="/topics/8924">
+      <span class="ship-cover has-image" style="background-image: url(https://img.way2solo.com/product/mph1027ai/017de824-ea5d-4162-8515-8d43ba819409.png?imageView2/2/w/1920/q/100)"></span>
+      <span class="ship-card-status"><span class="ship-status ship-status-ok">已上线</span></span>
+</a>    <div class="ship-card-body">
+      <h3 class="ship-card-name"><a href="/topics/8924">Two Strangers Party</a></h3>
+        <p class="ship-card-tagline">18+ 匿名一对一纯文字聊天，无需注册，可选开场问题、双向翻译和世界护照集章</p>
+    </div>
+  <div class="ship-card-footer">
+    <span class="ship-card-maker">
+      <a title="mph1027ai (Robin)" href="/mph1027ai"><img class="media-object avatar-16" src="https://w2solo.com/system/letter_avatars/m.png" /></a>
+      <a class="user-name" data-name="Robin" href="/mph1027ai">mph1027ai</a>
+    </span>
+    <a title="取消赞" data-count="1" data-state="deactive" data-type="Topic" data-id="8924" data-label="助航" class="likeable deactive boost-button" href="#"><i class='icon fa fa-caret-up'></i> <span>助航 1</span></a>
+  </div>
+</article>
+<article class="ship-card ship-card-card">
+    <a class="ship-card-cover" title="Grsai APi" href="/topics/8921">
+      <span class="ship-cover has-image" style="background-image: url(https://img.way2solo.com/product/ALLENREN/c62bb225-c9c1-48c5-88e1-efaa93717d13.png?imageView2/2/w/1920/q/100)"></span>
+      <span class="ship-card-status"><span class="ship-status ship-status-ok">已上线</span></span>
+</a>    <div class="ship-card-body">
+      <h3 class="ship-card-name"><a href="/topics/8921">Grsai APi</a></h3>
+        <p class="ship-card-tagline">国内源头直连AI大模型Api聚合平台</p>
+    </div>
+  <div class="ship-card-footer">
+    <span class="ship-card-maker">
+      <a title="ALLENREN (Allen)" href="/ALLENREN"><img class="media-object avatar-16" src="https://img.way2solo.com/user/avatar/8730/0bde49.jpg?imageView2/3/w/32/h/32/q/100" /></a>
+      <a class="user-name" data-name="Allen" href="/ALLENREN">ALLENREN</a>
+    </span>
+    <a title="取消赞" data-count="0" data-state="deactive" data-type="Topic" data-id="8921" data-label="助航" class="likeable deactive boost-button" href="#"><i class='icon fa fa-caret-up'></i> <span>助航 0</span></a>
+  </div>
+</article>
+<article class="ship-card ship-card-card">
+    <a class="ship-card-cover" title="分类淘" href="/topics/8917">
+      <span class="ship-cover has-image" style="background-image: url(https://img.way2solo.com/product/fenleitao/7b8a4adc-3f7b-4261-a23b-e9b17328f497.png?imageView2/2/w/1920/q/100)"></span>
+      <span class="ship-card-status"><span class="ship-status ship-status-ok">已上线</span></span>
+</a>    <div class="ship-card-body">
+      <h3 class="ship-card-name"><a href="/topics/8917">分类淘</a></h3>
+        <p class="ship-card-tagline">查看购物优惠券和返利信息，了解下单前的实际价格</p>
+    </div>
+  <div class="ship-card-footer">
+    <span class="ship-card-maker">
+      <a title="fenleitao (分类淘开发者)" href="/fenleitao"><img class="media-object avatar-16" src="https://w2solo.com/system/letter_avatars/f.png" /></a>
+      <a class="user-name" data-name="分类淘开发者" href="/fenleitao">fenleitao</a>
+    </span>
+    <a title="取消赞" data-count="0" data-state="deactive" data-type="Topic" data-id="8917" data-label="助航" class="likeable deactive boost-button" href="#"><i class='icon fa fa-caret-up'></i> <span>助航 0</span></a>
+  </div>
+</article>
+<article class="ship-card ship-card-card">
+    <a class="ship-card-cover" title="serpbase" href="/topics/8882">
+      <span class="ship-cover has-image" style="background-image: url(https://img.way2solo.com/product/dodou88/abc579c6-e43e-4070-8699-c96210408e18.jpg?imageView2/2/w/1920/q/100)"></span>
+      <span class="ship-card-status"><span class="ship-status ship-status-ok">已上线</span></span>
+</a>    <div class="ship-card-body">
+      <h3 class="ship-card-name"><a href="/topics/8882">serpbase</a></h3>
+        <p class="ship-card-tagline">面向开发者和 AI 应用的实时 Google 搜索、AI Mode 与地图数据 API，支持 JSON/Markdown 同步直出与 SerpApi 兼容迁移。</p>
+    </div>
+  <div class="ship-card-footer">
+    <span class="ship-card-maker">
+      <a title="dodou88 (dodou)" href="/dodou88"><img class="media-object avatar-16" src="https://img.way2solo.com/user/avatar/11252/bb68d1.jpg?imageView2/3/w/32/h/32/q/100" /></a>
+      <a class="user-name" data-name="dodou" href="/dodou88">dodou88</a>
+    </span>
+    <a title="取消赞" data-count="0" data-state="deactive" data-type="Topic" data-id="8882" data-label="助航" class="likeable deactive boost-button" href="#"><i class='icon fa fa-caret-up'></i> <span>助航 0</span></a>
+  </div>
+</article>
+<article class="ship-card ship-card-card">
+    <a class="ship-card-cover" title="Lunar New Year" href="/topics/8629">
+      <span class="ship-cover has-image" style="background-image: url(https://img.way2solo.com/product/weiyong/2aa72382-d374-4dbe-89dc-d9cb22aedf05.png?imageView2/2/w/1920/q/100)"></span>
+      <span class="ship-card-status"><span class="ship-status ship-status-ok">已上线</span></span>
+</a>    <div class="ship-card-body">
+      <h3 class="ship-card-name"><a href="/topics/8629">Lunar New Year</a></h3>
+        <p class="ship-card-tagline">一个文化小工具</p>
+    </div>
+  <div class="ship-card-footer">
+    <span class="ship-card-maker">
+      <a title="weiyong (weiyong)" href="/weiyong"><img class="media-object avatar-16" src="https://w2solo.com/system/letter_avatars/w.png" /></a>
+      <a class="user-name" data-name="weiyong" href="/weiyong">weiyong</a>
+    </span>
+    <a title="取消赞" data-count="1" data-state="deactive" data-type="Topic" data-id="8629" data-label="助航" class="likeable deactive boost-button" href="#"><i class='icon fa fa-caret-up'></i> <span>助航 1</span></a>
+  </div>
+</article>
+<article class="ship-card ship-card-card">
+    <a class="ship-card-cover" title="嘉名阁" href="/topics/8910">
+      <span class="ship-cover has-image" style="background-image: url(https://img.way2solo.com/product/wangzhw/9a2a78c2-6448-4006-ae53-5bad0a28eec2.png?imageView2/2/w/1920/q/100)"></span>
+      <span class="ship-card-status"><span class="ship-status ship-status-ok">已上线</span></span>
+</a>    <div class="ship-card-body">
+      <h3 class="ship-card-name"><a href="/topics/8910">嘉名阁</a></h3>
+        <p class="ship-card-tagline">给新生儿家庭起名：名字按音律、字形、字义和诗词典籍出处生成排序，引文可核对，还能查不雅谐音</p>
+    </div>
+  <div class="ship-card-footer">
+    <span class="ship-card-maker">
+      <a title="wangzhw (wangzhw)" href="/wangzhw"><img class="media-object avatar-16" src="https://w2solo.com/system/letter_avatars/w.png" /></a>
+      <a class="user-name" data-name="wangzhw" href="/wangzhw">wangzhw</a>
+    </span>
+    <a title="取消赞" data-count="1" data-state="deactive" data-type="Topic" data-id="8910" data-label="助航" class="likeable deactive boost-button" href="#"><i class='icon fa fa-caret-up'></i> <span>助航 1</span></a>
+  </div>
+</article>
+<article class="ship-card ship-card-card">
+    <a class="ship-card-cover" title="朋友局计分" href="/topics/8907">
+      <span class="ship-cover has-image" style="background-image: url(https://img.way2solo.com/product/cekaitech/1c41db5b-e086-4bb0-887d-cf3b906ccbd9.jpg?imageView2/2/w/1920/q/100)"></span>
+      <span class="ship-card-status"><span class="ship-status ship-status-ok">已上线</span></span>
+</a>    <div class="ship-card-body">
+      <h3 class="ship-card-name"><a href="/topics/8907">朋友局计分</a></h3>
+        <p class="ship-card-tagline">免登录、无广告的多人实时聚会桌游纸牌计分工具（网页端 &amp; 微信小程序互通）</p>
+    </div>
+  <div class="ship-card-footer">
+    <span class="ship-card-maker">
+      <a title="cekaitech (cekaitech)" href="/cekaitech"><img class="media-object avatar-16" src="https://img.way2solo.com/user/avatar/12580/d6a6d6.jpg?imageView2/3/w/32/h/32/q/100" /></a>
+      <a class="user-name" data-name="cekaitech" href="/cekaitech">cekaitech</a>
+    </span>
+    <a title="取消赞" data-count="1" data-state="deactive" data-type="Topic" data-id="8907" data-label="助航" class="likeable deactive boost-button" href="#"><i class='icon fa fa-caret-up'></i> <span>助航 1</span></a>
+  </div>
+</article>
+<article class="ship-card ship-card-card">
+    <a class="ship-card-cover" title="海外达人推广、调研台：美国大学生真实用户验证" href="/topics/8904">
+      <span class="ship-cover has-image" style="background-image: url(https://img.way2solo.com/product/ylyl6561/f5d9ed3b-28c9-4200-a4e8-12456bce75bd.png?imageView2/2/w/1920/q/100)"></span>
+      <span class="ship-card-status"><span class="ship-status ship-status-ok">已上线</span></span>
+</a>    <div class="ship-card-body">
+      <h3 class="ship-card-name"><a href="/topics/8904">海外达人推广、调研台：美国大学生真实用户验证</a></h3>
+        <p class="ship-card-tagline">出海产品最缺的是本地信任凭证。真人出镜的母语者口播，AI 访谈平台给不了。</p>
+    </div>
+  <div class="ship-card-footer">
+    <span class="ship-card-maker">
+      <a title="ylyl6561 (余)" href="/ylyl6561"><img class="media-object avatar-16" src="https://w2solo.com/system/letter_avatars/y.png" /></a>
+      <a class="user-name" data-name="余" href="/ylyl6561">ylyl6561</a>
+    </span>
+    <a title="取消赞" data-count="1" data-state="deactive" data-type="Topic" data-id="8904" data-label="助航" class="likeable deactive boost-button" href="#"><i class='icon fa fa-caret-up'></i> <span>助航 1</span></a>
+  </div>
+</article>
+<article class="ship-card ship-card-card">
+    <a class="ship-card-cover" title="SavePoint Station Manager" href="/topics/8758">
+      <span class="ship-cover has-image" style="background-image: url(https://img.way2solo.com/product/savepointapp/c33e1825-a575-4b36-8c3e-688762a778a3.png?imageView2/2/w/1920/q/100)"></span>
+      <span class="ship-card-status"><span class="ship-status ship-status-ok">已上线</span></span>
+</a>    <div class="ship-card-body">
+      <h3 class="ship-card-name"><a href="/topics/8758">SavePoint Station Manager</a></h3>
+        <p class="ship-card-tagline">在自己的硬件或 VPS 上运营 24 小时网络电台和视频直播频道的自动化软件</p>
+    </div>
+  <div class="ship-card-footer">
+    <span class="ship-card-maker">
+      <a title="savepointapp (SavePoint)" href="/savepointapp"><img class="media-object avatar-16" src="https://img.way2solo.com/user/avatar/12367/5801c8.png?imageView2/3/w/32/h/32/q/100" /></a>
+      <a class="user-name" data-name="SavePoint" href="/savepointapp">savepointapp</a>
+    </span>
+    <a title="取消赞" data-count="0" data-state="deactive" data-type="Topic" data-id="8758" data-label="助航" class="likeable deactive boost-button" href="#"><i class='icon fa fa-caret-up'></i> <span>助航 0</span></a>
+  </div>
+</article>
+<article class="ship-card ship-card-card">
+    <a class="ship-card-cover" title="数字归零挑战" href="/topics/8899">
+      <span class="ship-cover has-image" style="background-image: url(https://img.way2solo.com/product/wangqc/2becacfb-c19e-4ddb-a4e4-4274a8246747.png?imageView2/2/w/1920/q/100)"></span>
+      <span class="ship-card-status"><span class="ship-status ship-status-ok">已上线</span></span>
+</a>    <div class="ship-card-body">
+      <h3 class="ship-card-name"><a href="/topics/8899">数字归零挑战</a></h3>
+        <p class="ship-card-tagline">一款用相减清空棋盘的数字解谜小游戏：规则简单，解法需要琢磨，100关可挑战最优步数，免费无广告。</p>
+    </div>
+  <div class="ship-card-footer">
+    <span class="ship-card-maker">
+      <a title="wangqc (wangqc)" href="/wangqc"><img class="media-object avatar-16" src="https://w2solo.com/system/letter_avatars/w.png" /></a>
+      <a class="user-name" data-name="wangqc" href="/wangqc">wangqc</a>
+    </span>
+    <a title="取消赞" data-count="0" data-state="deactive" data-type="Topic" data-id="8899" data-label="助航" class="likeable deactive boost-button" href="#"><i class='icon fa fa-caret-up'></i> <span>助航 0</span></a>
+  </div>
+</article>
+<article class="ship-card ship-card-card">
+    <a class="ship-card-cover" title="随记极简桌面待办" href="/topics/8870">
+      <span class="ship-cover has-image" style="background-image: url(https://img.way2solo.com/product/646857121pank/ba917aef-4e78-47da-b60f-3a1076bdac9c.png?imageView2/2/w/1920/q/100)"></span>
+      <span class="ship-card-status"><span class="ship-status ship-status-ok">已上线</span></span>
+</a>    <div class="ship-card-body">
+      <h3 class="ship-card-name"><a href="/topics/8870">随记极简桌面待办</a></h3>
+        <p class="ship-card-tagline">Windows 原生液态玻璃待办，贴边悬浮、拆分任务，一键导出 13 列周报。</p>
+        <a class="ship-card-log" title="折腾 Apple 公证与双芯片打包，随记 macOS 原生版终于上线了" href="/topics/8889">日志：折腾 Apple 公证与双芯片打包，随记 macOS 原生版终于上线了</a>
+    </div>
+  <div class="ship-card-footer">
+    <span class="ship-card-maker">
+      <a title="646857121pank (Pank)" href="/646857121pank"><img class="media-object avatar-16" src="https://img.way2solo.com/user/avatar/12537/dd6412.png?imageView2/3/w/32/h/32/q/100" /></a>
+      <a class="user-name" data-name="Pank" href="/646857121pank">646857121pank</a>
+    </span>
+    <a title="取消赞" data-count="0" data-state="deactive" data-type="Topic" data-id="8870" data-label="助航" class="likeable deactive boost-button" href="#"><i class='icon fa fa-caret-up'></i> <span>助航 0</span></a>
+  </div>
+</article>
+<article class="ship-card ship-card-card">
+    <a class="ship-card-cover" title="信鸽 pigeon" href="/topics/8646">
+      <span class="ship-cover has-image" style="background-image: url(https://img.way2solo.com/product/martin2013/0ef92481-d191-44cd-8e3f-8bbdd656e8c0.png?imageView2/2/w/1920/q/100)"></span>
+      <span class="ship-card-status"><span class="ship-status ship-status-end">已停更</span></span>
+</a>    <div class="ship-card-body">
+      <h3 class="ship-card-name"><a href="/topics/8646">信鸽 pigeon</a></h3>
+        <p class="ship-card-tagline">一条 HTTP 请求把通知送达微信 / Telegram，网站访客还能免注册匿名聊天。</p>
+    </div>
+  <div class="ship-card-footer">
+    <span class="ship-card-maker">
+      <a title="martin2013 (martin)" href="/martin2013"><img class="media-object avatar-16" src="https://img.way2solo.com/user/avatar/11876/6fff93.jpeg?imageView2/3/w/32/h/32/q/100" /></a>
+      <a class="user-name" data-name="martin" href="/martin2013">martin2013</a>
+    </span>
+    <a title="取消赞" data-count="1" data-state="deactive" data-type="Topic" data-id="8646" data-label="助航" class="likeable deactive boost-button" href="#"><i class='icon fa fa-caret-up'></i> <span>助航 1</span></a>
+  </div>
+</article>
+
+    </div>
+      <div class="feed-pagination clearfix">  <ul class="pagination">
+    
+          <li class='page-item active'>
+    <a remote="false" class="page-link">1</a>
+  </li>
+
+          <li class="page-item">
+    <a rel="next" class="page-link" href="/products?page=2&amp;sort=updated">2</a>
+  </li>
+
+          <li class="page-item">
+    <a class="page-link" href="/products?page=3&amp;sort=updated">3</a>
+  </li>
+
+        <li class='page-item disabled'>
+  <a class="page-link">&hellip;</a>
+</li>
+
+          <li class="page-item">
+    <a class="page-link" href="/products?page=18&amp;sort=updated">18</a>
+  </li>
+
+          <li class="page-item">
+    <a class="page-link" href="/products?page=19&amp;sort=updated">19</a>
+  </li>
+
+    <li class="page-item next">
+  <a rel="next" class="page-link" href="/products?page=2&amp;sort=updated">下一页 <i class="fa fa-angle-right"></i></a>
+</li>
+
+  </ul>
+</div>
+</div>
+
+    </div>
+    <footer class="footer" id="footer" data-turbolinks-permanent>
+      <div class="container">
+        <div class="row">
+  <div class="col-sm-9">
+    <div class="media">
+      <div class="media-left">
+        <img class="media-object" src="https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png" style="width: 64px;">
+      </div>
+      <div class="media-body">
+        <div class="links">
+          <a href="/topics/1">社群规则</a> / <a href="/topics/40">加入社群</a> / <a href="/users">活跃会员</a> / <a href="/topics/2">产品列表</a>  / <a href="/sites">友链</a> / <a href="/topics/feed">RSS</a> / <a href="https://documenter.getpostman.com/view/1837823/TVK5dMZ1" target='_blank'>API</a>
+        </div>
+        <div class="copyright" style="font-size:14px; color:#9CA4A9;margin-top:0px;margin-bottom:5px">
+          「w2solo.com」独立开发者社区，始于2018.10，由众多独立开发者维护，致力于搭建和维护好国内独立开发者圈子和氛围。<br>
+          本站由<a href="https://homeland.ruby-china.org">Homeland</a> 构建，服务器由<a href="https://www.ucloud.cn/site/active/kuaijiesale.html?ytag=w2solo_%E8%B5%9E%E5%8A%A9">UCloud</a>倾情赞助
+        </div>
+        <div class="links" style="margin-top:0px" data-no-turbolink="">
+          <a href="?locale=zh-CN" rel="nofollow">简体中文</a> / <a href="?locale=zh-TW" rel="nofollow">正體中文</a> / <a href="?locale=en" rel="nofollow">English</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-3 friends">
+<a href="https://www.ucloud.cn/site/active/kuaijiesale.html?ytag=w2solo_%E8%B5%9E%E5%8A%A9" target="_blank" rel="twipsy" style="display:inline-block;margin-right:5px;" data-original-title="2020、2021、2022、2024、2025年服务器赞助商UCloud"><img src="https://img.way2solo.com/photo/cmlanche/0681f3e8-d621-4161-a4f6-9d1434d9498c.png?imageView2/2/w/1920/q/100" style="height:48px; margin-top: 4px;"></a>
+<a href="https://www.powerby.com.cn/?utm_source=w2solo" target="_blank" rel="twipsy" style="display:inline-block;margin-right:5px;" data-original-title="2023年服务器赞助商赋技之力"><img src="https://img.way2solo.com/photo/cmlanche/8969d921-64d4-4aae-854b-cb9bc80bbc51.png?imageView2/2/w/1920/q/100" style="height:48px"></a>
+  </div>
+</div>
+      </div>
+    </footer>
+  <script type="text/javascript" data-turbolinks-eval="false">
+    App.root_url = "https://www.w2solo.com/";
+    App.asset_url = "https://img.way2solo.com";
+    App.twemoji_url = "https://twemoji.ruby-china.com/2";
+    App.locale = "zh-CN";
+  </script>
+  
+  <script>
+    ga('create', '', 'auto');
+    ga('require', 'displayfeatures');
+    ga('send', 'pageview');
+  </script>
+  <div class="zoom-overlay"></div>
+</body>
+</html>

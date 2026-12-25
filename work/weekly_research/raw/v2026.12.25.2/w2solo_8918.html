@@ -1,0 +1,378 @@
+<!--
+   _   _                      _                 _
+  | | | |                    | |               | |
+  | |_| | ___  _ __ ___   ___| | __ _ _ __   __| |
+  |  _  |/ _ \| '_ ` _ \ / _ \ |/ _` | '_ \ / _` |
+  | | | | (_) | | | | | |  __/ | (_| | | | | (_| |
+  \_| |_/\___/|_| |_| |_|\___|_|\__,_|_| |_|\__,_|
+  ------------------------------------------------
+                          https://gethomeland.com
+
+  - Ruby:  3.0.1-p64
+  - Rails: 6.1.3.1
+  - Homeland: 3.9.0-dev
+-->
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset='utf-8' />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <meta name="theme" content="auto">
+    <meta name="locale" content="zh-CN">
+    <title>「词汇练习（星词远征）」多模式设计复盘：为什么同时做远征闯关、经典连连看和复习手册？ · w2solo - 独立开发者社区</title>
+    <meta name="apple-mobile-web-app-capable" content="no">
+    <meta content='True' name='HandheldFriendly' />
+    <link rel="alternate" type="application/rss+xml" title="订阅最新帖" href="https://www.w2solo.com/topics/feed" />
+    <link rel="stylesheet" media="screen" href="/packs/css/front-59561755.css" data-turbolinks-track="reload" />
+    
+    
+    <meta name="action-cable-url" content="/cable" />
+    <meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="0QxJHLG_blcRH4RXksx6z4YbD8mIIodyu9BWPXChNTMygshv-CWWKNRmBEEeu6YQdhw0SFYE4VDn42nw8sahZg" />
+    <title>IndieHackers - 连接每一个独立开发者</title>
+<meta name="apple-itunes-app" content="app-id=1530936008">
+<meta name="wwads-cn-verify" content="ad61ab143223efbc24c7d2583be69251" />
+<script type="text/javascript" src="https://cdn.wwads.cn/js/makemoney.js" async></script>
+<link rel="icon" href="https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png" />
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?38caacf49332c3832cf45e85040fcb00";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+
+<style>
+.footer{
+    margin-bottom: 0px;
+    padding-top: 24px;
+    padding-bottom: 24px;
+}
+
+.educk-ico {
+    width: 20px;
+    height: 20px;
+}
+
+.bd-navbar .navbar-brand b {
+   color: #EB5424;
+}
+
+.wwads-cn a.block{width:auto!important}
+</style>
+    <meta name="twitter:card" content="summary" />
+    <meta property="twitter:title" content="「词汇练习（星词远征）」多模式设计复盘：为什么同时做远征闯关、经典连连看和复习手册？" />
+    <meta property="twitter:description" content="在做微信小程序「词汇练习（星词远征）」时，考虑到不同场景下背单词的专注度差别很大，目前在主界面保留了三个互补入口，搭配从小学词汇到大学六级的多阶段词书与年龄难度分级： 开始远征（12 房轻度肉鸽闯关）：适合有 5-10 分钟专注时间时..." />
+    <script src="/packs/js/vendors-109d7f2fe5c384c004b6.chunk.js" data-turbolinks-track="reload"></script>
+<script src="/packs/js/application-cf91a43b3b71aca80df1.js" data-turbolinks-track="reload"></script>
+    
+  </head>
+  <body class="page-topics" data-controller-name="topics">
+    <div class="header navbar navbar-expand-md">
+      <div class="container">
+        <div class="navbar-header" data-turbolinks-permanent>
+          <!--
+<a href="/" class="navbar-brand">
+<img src="https://indiehackers.oss-cn-beijing.aliyuncs.com/indiehackers/jgfjt.png" style="height: 36px;">
+</a>
+-->
+
+<a href="/" class="navbar-brand">
+  <b>W2</b>Solo
+</a>
+        </div>
+        <nav class="main-nav d-none d-md-flex" aria-label="首页">
+          <ul class="nav-links">
+  <li class="nav-item"><a class="nav-link" href="/">首页</a></li><li class="nav-item"><a class="nav-link active" href="/products">造船台</a></li><li class="nav-item"><a class="nav-link" href="/topics">社区</a></li><li class="nav-item"><a class="nav-link" href="/weekly">周报</a></li><li class="nav-item"><a class="nav-link" href="/sites">酷站</a></li><li class="nav-item"><a class="nav-link" href="/wiki">Wiki</a></li><li class="nav-item"><a class="nav-link" href="/jobs">招聘</a></li>
+  
+</ul>
+
+        </nav>
+              <div class="navbar-topic-title">
+        <a href="#" class="topic-title pull-left" title="「词汇练习（星词远征）」多模式设计复盘：为什么同时做远征闯关、经典连连看和复习手册？" data-type="top">
+          <h1><span class="node">航行日志</span> <span class="title">「词汇练习（星词远征）」多模式设计复盘：为什么同时做远征闯关、经典连连看和复习手册？</span></h1>
+        </a>
+      </div>
+
+        <form class="navbar-form d-none d-lg-flex form-search active" action="/search" method="GET">
+          <button type="submit" class="btn-search" aria-label="搜索">
+            <i class="fa fa-search"></i>
+          </button>
+          <input type="text" name="q" class="form-control" value="" placeholder="搜索"></input>
+        </form>
+        <div class="navbar-right">
+          <ul class="nav navbar-nav user-bar">
+  <li class="nav-item d-md-none">
+    <a href="/search" class="nav-link" title="搜索"><i class="fa fa-search"></i></a>
+  </li>
+    <li class="nav-item d-none d-md-block"><a class="nav-link" href="/account/sign_in">登录</a></li>
+      <li class="nav-item"><a class="nav-link btn-outlined" href="/account/sign_up">注册</a></li>
+</ul>
+
+        </div>
+      </div>
+    </div>
+    <nav class="mobile-nav d-md-none" aria-label="首页">
+      <ul class="nav-links">
+  <li class="nav-item"><a class="nav-link" href="/">首页</a></li><li class="nav-item"><a class="nav-link active" href="/products">造船台</a></li><li class="nav-item"><a class="nav-link" href="/topics">社区</a></li><li class="nav-item"><a class="nav-link" href="/weekly">周报</a></li><li class="nav-item"><a class="nav-link" href="/sites">酷站</a></li><li class="nav-item"><a class="nav-link" href="/wiki">Wiki</a></li><li class="nav-item"><a class="nav-link" href="/jobs">招聘</a></li>
+  
+</ul>
+
+    </nav>
+    <div id="main" class="main-container container">
+      
+      
+      <div class="dock-layout topic-layout">
+  <div class="dock-main">
+      <div class="topic-detail card">
+        <div class="card-header media clearfix">
+  <div class="media-body">
+    <h1 class="media-heading">
+      <a class="node" href="/topics/node85">航行日志</a>
+      <span class="title">
+        「词汇练习（星词远征）」多模式设计复盘：为什么同时做远征闯关、经典连连看和复习手册？
+      </span>
+      
+    </h1>
+    <div class="info">
+      <a data-author="true" class="user-name" data-name="星词远征" href="/xingciyuanzheng">xingciyuanzheng(星词远征)</a>
+      <span class="hidden-mobile">
+      </span>
+       ·
+      <abbr class="timeago" title="2026-12-23T09:38:02+08:00">2026年12月23日</abbr>
+      </span>
+       ·
+      23 次阅读
+    </div>
+  </div>
+  <div class="avatar media-right d-md-none">
+    <a title="xingciyuanzheng (星词远征)" href="/xingciyuanzheng"><img class="media-object avatar-48" src="https://w2solo.com/system/letter_avatars/x.png" /></a>
+  </div>
+</div>
+
+          <a class="ship-log-banner" href="/topics/8902">
+            <span class="ship-thumb has-image" style="background-image: url(https://img.way2solo.com/product/xingciyuanzheng/69ff0f86-148d-4956-af56-bd971ce091b7.png?imageView2/2/w/1920/q/100)"></span>
+            <span>这是 词汇练习（星词远征） 的航行日志</span>
+            <span class="ship-status ship-status-ok">已上线</span>
+</a>        <div class="card-body markdown markdown-toc">
+  
+  <p>在做微信小程序「词汇练习（星词远征）」时，考虑到不同场景下背单词的专注度差别很大，目前在主界面保留了三个互补入口，搭配从小学词汇到大学六级的多阶段词书与年龄难度分级：</p>
+
+<ol>
+<li>
+<strong>开始远征（12 房轻度肉鸽闯关）</strong>：适合有 5-10 分钟专注时间时玩。化身小橘猫魔法师，先在下方选中文释义再点对应英文怪物攻击，移动或发射前安全先选词；配合摇杆走位、「冰封」（三连击重置冷却）与「冲刺」技能，清场后还能三选一「星之祝福」强化卡，并选择「普通路线」或「精英 +400 分」路线。</li>
+<li>
+<strong>经典连连看</strong>：适合等车、课间等 1-2 分钟极短碎片时间，打开就能快速配对热身，不用进入完整闯关流程。</li>
+<li>
+<strong>复习手册</strong>：专门用来集中复盘生词，把闯关和连连看里遇到不熟的词沉淀下来反复巩固。</li>
+</ol>
+
+<p>另外支持切换不同阶段词书（小学词汇到大学六级）和按年龄难度分级，方便不同基础的学习者先找到合适起点。</p>
+
+<p>微信直接搜索小程序「词汇练习」，或复制短链到微信打开：# 小程序://词汇练习/qfX5yPLAELFtiyB</p>
+
+<p>欢迎各位独立开发者体验交流、提建议！</p>
+
+<p><img src="https://img.way2solo.com/photo/xingciyuanzheng/4c0f646e-01a1-4187-ade6-e235445aac4c.png" title="" alt=""></p>
+
+<p><img src="https://img.way2solo.com/photo/xingciyuanzheng/2c3826aa-af4b-4158-a050-dc4c209104f8.jpg" title="" alt=""></p>
+  <div id="open-by-app" style="display:none">
+</div>
+<script>
+    postId = location.href.substring(location.href.indexOf("/topics/") + "/topics/".length)
+    var config = {
+        /*scheme:必须*/
+        scheme_IOS: 'w2solo://topics?id=' + postId,
+        scheme_Adr: 'gdrs://test.com/index',
+        download_url: 'https://apps.apple.com/cn/app/w2solo/id1530936008',
+        timeout: 3000
+    };
+
+    var browser={
+        versions:function(){
+            var u = navigator.userAgent, app = navigator.appVersion;
+            return {//移动终端浏览器版本信息
+                trident: u.indexOf('Trident') > -1, //IE内核
+                presto: u.indexOf('Presto') > -1, //opera内核
+                webKit: u.indexOf('AppleWebKit') > -1, //苹果、谷歌内核
+                gecko: u.indexOf('Gecko') > -1 && u.indexOf('KHTML') == -1, //火狐内核
+                mobile: !!u.match(/AppleWebKit.*Mobile.*/)||!!u.match(/AppleWebKit/), //是否为移动终端
+                ios: !!u.match(/\(i[^;]+;( U;)? CPU.+Mac OS X/), //ios终端
+                android: u.indexOf('Android') > -1 || u.indexOf('Linux') > -1, //android终端或者uc浏览器
+                iPhone: u.indexOf('iPhone') > -1 || u.indexOf('Mac') > -1, //是否为iPhone或者QQ HD浏览器
+                iPad: u.indexOf('iPad') > -1, //是否iPad
+                webApp: u.indexOf('Safari') == -1 //是否web应该程序，没有头部与底部
+            };
+        }(),
+        language:(navigator.browserLanguage || navigator.language).toLowerCase()
+    }
+
+    var is_ios = browser.versions.ios || browser.versions.iPad || browser.versions.iPhone
+    console.log(" ios终端: "+is_ios + "<br>");
+
+    function openclient() {
+        var startTime = Date.now();
+
+        var ifr = document.createElement('iframe');
+        ifr.src = is_ios ? config.scheme_IOS : config.scheme_Adr;
+        ifr.style.display = 'none';
+        document.body.appendChild(ifr);
+
+        var t = setTimeout(function () {
+            var endTime = Date.now();
+
+            if (!startTime || endTime - startTime < config.timeout + 200) {
+                window.location = config.download_url;
+            } else {
+
+            }
+        }, config.timeout);
+    }
+
+    if (is_ios) {
+        const appBar = $("#open-by-app")
+        appBar.html("<button id='openAppBtn' class='btn btn-success' style='width: 100%;' _target='blank' role='button'>打开APP阅读此文章</a>")
+        $("#openAppBtn").click(function(){
+            openclient()
+        })
+    }
+</script>
+</div>
+<div class="card-footer clearfix">
+  <div class="opts">
+    <a title="取消赞" data-count="0" data-state="deactive" data-type="Topic" data-id="8918" class="likeable deactive" href="#"><i class='icon fa fa-heart'></i> <span></span></a>
+    
+    
+
+  <div class="pull-right">
+    <div class="dropdown">
+      <a href="#" data-toggle="dropdown">
+        <i class='icon fa fa-ellipsis-v'></i>
+      </a>
+      <div class="dropdown-menu dropdown-menu-right">
+</div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+      </div>
+      
+  <div class="no-result">
+    暂无回复。
+  </div>
+  <div class="card">
+    <div class="card-body">
+      <div id="reply" class="form box">
+        <div class="reply-login-hint" data-turbolinks-action="replace">
+          需要 <a href="/account/sign_in" class="btn btn-primary">登录</a> 后方可回复, 如果你还没有账号请 <a href="/account/sign_up">注册新账号</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  </div>
+    <aside class="dock-side sidebar hidden-mobile">
+      <div id="topic-sidebar">
+  <div class="card captain-card">
+    <div class="card-body">
+      <div class="captain-card-head">
+        <a title="xingciyuanzheng (星词远征)" href="/xingciyuanzheng"><img class="media-object avatar-48" src="https://w2solo.com/system/letter_avatars/x.png" /></a>
+        <div>
+          <a class="user-name" data-name="星词远征" href="/xingciyuanzheng">xingciyuanzheng</a>
+            <small>@xingciyuanzheng · 1 艘船</small>
+        </div>
+      </div>
+        <div class="captain-card-label">船队</div>
+          <a class="my-ship" href="/topics/8902">
+            <span class="ship-thumb has-image" style="background-image: url(https://img.way2solo.com/product/xingciyuanzheng/69ff0f86-148d-4956-af56-bd971ce091b7.png?imageView2/2/w/1920/q/100)"></span>
+            <span class="my-ship-info">
+              <b>词汇练习（星词远征）</b>
+              <span class="my-ship-meta"><span class="ship-status ship-status-ok">已上线</span><span>▲ 1</span></span>
+            </span>
+</a>    </div>
+  </div>
+
+
+  <div class="card topic-share">
+    <div class="card-body">
+      <div class="reply-buttons">
+        <div class="total">
+          共收到 <b>0</b> 条回复
+        </div>
+        
+      </div>
+      <div class="group share-group">
+        <div class='social-share-button' data-title='「词汇练习（星词远征）」多模式设计复盘：为什么同时做远征闯关、经典连连看和复习手册？' data-img=''
+data-url='' data-desc='' data-via=''>
+<a rel="nofollow " data-site="twitter" class="ssb-icon ssb-twitter" onclick="return SocialShareButton.share(this);" title="分享到 Twitter" href="#"></a>
+<a rel="nofollow " data-site="weibo" class="ssb-icon ssb-weibo" onclick="return SocialShareButton.share(this);" title="分享到 新浪微博" href="#"></a>
+<a rel="nofollow " data-site="facebook" class="ssb-icon ssb-facebook" onclick="return SocialShareButton.share(this);" title="分享到 Facebook" href="#"></a>
+<a rel="nofollow " data-site="wechat" class="ssb-icon ssb-wechat" onclick="return SocialShareButton.share(this);" title="分享到 微信" data-wechat-footer="打开微信，点击底部的 “发现”，&lt;br/&gt; 使用 “扫一扫” 即可将网页分享至朋友圈。" href="#"></a>
+</div>
+      </div>
+    </div>
+  </div>
+  <div class="notify-updated">
+    <a class="update" href="#"><i class="fa fa-bell-o"></i> 收到新回复，点击立即加载</a>
+  </div>
+</div>
+
+    </aside>
+</div>
+
+    </div>
+    <footer class="footer" id="footer" data-turbolinks-permanent>
+      <div class="container">
+        <div class="row">
+  <div class="col-sm-9">
+    <div class="media">
+      <div class="media-left">
+        <img class="media-object" src="https://indiehackers-1251406926.cos.ap-chengdu.myqcloud.com/hackers/7cl3u.png" style="width: 64px;">
+      </div>
+      <div class="media-body">
+        <div class="links">
+          <a href="/topics/1">社群规则</a> / <a href="/topics/40">加入社群</a> / <a href="/users">活跃会员</a> / <a href="/topics/2">产品列表</a>  / <a href="/sites">友链</a> / <a href="/topics/feed">RSS</a> / <a href="https://documenter.getpostman.com/view/1837823/TVK5dMZ1" target='_blank'>API</a>
+        </div>
+        <div class="copyright" style="font-size:14px; color:#9CA4A9;margin-top:0px;margin-bottom:5px">
+          「w2solo.com」独立开发者社区，始于2018.10，由众多独立开发者维护，致力于搭建和维护好国内独立开发者圈子和氛围。<br>
+          本站由<a href="https://homeland.ruby-china.org">Homeland</a> 构建，服务器由<a href="https://www.ucloud.cn/site/active/kuaijiesale.html?ytag=w2solo_%E8%B5%9E%E5%8A%A9">UCloud</a>倾情赞助
+        </div>
+        <div class="links" style="margin-top:0px" data-no-turbolink="">
+          <a href="?locale=zh-CN" rel="nofollow">简体中文</a> / <a href="?locale=zh-TW" rel="nofollow">正體中文</a> / <a href="?locale=en" rel="nofollow">English</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-3 friends">
+<a href="https://www.ucloud.cn/site/active/kuaijiesale.html?ytag=w2solo_%E8%B5%9E%E5%8A%A9" target="_blank" rel="twipsy" style="display:inline-block;margin-right:5px;" data-original-title="2020、2021、2022、2024、2025年服务器赞助商UCloud"><img src="https://img.way2solo.com/photo/cmlanche/0681f3e8-d621-4161-a4f6-9d1434d9498c.png?imageView2/2/w/1920/q/100" style="height:48px; margin-top: 4px;"></a>
+<a href="https://www.powerby.com.cn/?utm_source=w2solo" target="_blank" rel="twipsy" style="display:inline-block;margin-right:5px;" data-original-title="2023年服务器赞助商赋技之力"><img src="https://img.way2solo.com/photo/cmlanche/8969d921-64d4-4aae-854b-cb9bc80bbc51.png?imageView2/2/w/1920/q/100" style="height:48px"></a>
+  </div>
+</div>
+      </div>
+    </footer>
+  <script type="text/javascript" data-turbolinks-eval="false">
+    App.root_url = "https://www.w2solo.com/";
+    App.asset_url = "https://img.way2solo.com";
+    App.twemoji_url = "https://twemoji.ruby-china.com/2";
+    App.locale = "zh-CN";
+  </script>
+    <script type="text/javascript">
+    Topics.topic_id = 8918;
+    $(document).ready(function(){
+
+      $.post("/topics/8918/read");
+    })
+  </script>
+
+  <script>
+    ga('create', '', 'auto');
+    ga('require', 'displayfeatures');
+    ga('send', 'pageview');
+  </script>
+  <div class="zoom-overlay"></div>
+</body>
+</html>
