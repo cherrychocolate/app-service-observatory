@@ -15,6 +15,8 @@ def upsert(name,category,url,core,group):
 for i in config['items']:
  game=i['assessment_profile']=='game';r=upsert(i['name'],'小游戏' if game else '开发者小工具',i['url'],i['service_core'],'小游戏' if game else '开发者工具／效率服务')
  r.update(developer=i['developer'],developer_status='开发者一手自述；未核验微信后台注册主体',identity_evidence_url=i['url'],assessment_profile=i['assessment_profile'],usage_evidence=i['usage'],monetization=i['monetization'],price=i['price'],price_source=i['url'],historical=i['historical'],source_date=i['source_date'],verification_status='历史案例，当前在架及经营情况未核验' if i['historical'] else '开发者发布／复盘可核对；未端内实测与审计',payment=i['monetization'],note='一手自述不等同审计。'+('超过近两年，单列历史参考。' if i['historical'] else '')+'广告收入不证明用户直接付费意愿。')
+ for u in i.get('related_urls',[]):
+  if u not in r['source_urls']:r['source_urls'].append(u)
  r['evidence'].append(dict(kind='开发者一手披露',value=i['usage'] or '功能／发布证据，无规模证明',period=i['source_date'],source=i['developer'],url=i['url']))
  if i.get('verification_status'):r['verification_status']=i['verification_status']
  if i.get('demand_verdict'):r['demand_verdict']=i['demand_verdict']
@@ -85,7 +87,7 @@ for r in d['mini']:
  if '广告' not in mon:continue
  verdict=('广告收入自述，直接付费未证' if mon=='广告收入自述' else '广告模式自述，收入未披露' if mon=='广告模式自述' else '广告接入条件自述，收入未披露' if '开广告条件' in mon else '无广告自述，未取得付费证据' if '无广告' in mon else '无强制广告自述，收入未披露' if '无强制广告' in mon else '广告相关描述，变现待证')
  if r.get('payment_verdict')!=verdict:
-  r['payment_verdict']=verdict;r['round_change']='本轮补证／复核';r['last_checked']=DATE;updated.append(r['name'])
+  r['payment_verdict']=verdict;r['round_change']='本轮新增' if r['name'] in added else '本轮补证／复核';r['last_checked']=DATE;updated.append(r['name'])
 
 # Select paid-demand candidates on comparable bestseller snapshots; no fabricated indie success.
 paid=collections.defaultdict(list)

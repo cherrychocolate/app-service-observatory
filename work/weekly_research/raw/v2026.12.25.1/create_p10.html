@@ -1,0 +1,1364 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-site-theme="auto">
+<head>
+    <meta name="Content-Type" content="text/html;charset=utf-8">
+    <meta name="Referrer" content="unsafe-url">
+    <meta content="True" name="HandheldFriendly">
+    
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="detectify-verification" content="d0264f228155c7a1f72c3d91c17ce8fb" />
+<meta name="p:domain_verify" content="b87e3b55b409494aab88c1610b05a5f0"/>
+<meta name="msvalidate.01" content="D9B08FEA08E3DA402BF07ABAB61D77DE" />
+<meta name="google-site-verification" content="LM_cJR94XJIqcYJeOCscGVMWdaRUvmyz6cVOqkFplaU" />
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5060390720525238"
+     crossorigin="anonymous"></script>
+    
+    <title>V2EX › 分享创造</title>
+    <link rel="dns-prefetch" href="https://static.v2ex.com/" />
+<link rel="dns-prefetch" href="https://cdn.v2ex.com/" />
+<link rel="dns-prefetch" href="https://i.v2ex.co/" />
+<link rel="dns-prefetch" href="https://www.google-analytics.com/" />    
+    <style>
+        body {
+            min-width: 820px;
+            font-family: "Helvetica Neue", "Luxi Sans", "Segoe UI", "Hiragino Sans GB", "Microsoft Yahei", sans-serif, "Apple Logo";
+        }
+    </style>
+    <link rel="stylesheet" type="text/css" media="screen" href="/assets/76f679f67cc41533b81587fb5f2815b5aba03465-combo.css?t=1798167600">
+    
+
+
+
+
+
+<link rel="preload" as="style" href="/assets/f1b53d32ce179266fbc575228c0269997b468e94-night.css?t=1798167600">
+<link rel="preload" as="style" href="/static/css/vendor/tomorrow-night.css?v=b0e517e91324470337a008bd08305fec">
+<link rel="preload" as="style" href="/static/css/vendor/tomorrow.css?v=3c006808236080a5d98ba4e64b8f323f">
+
+<script>
+    function siteThemeMedia(theme) {
+        return {
+            light: {light: 'all', dark: 'not all'},
+            dark: {light: 'not all', dark: 'screen'},
+            auto: {light: '(prefers-color-scheme: light)', dark: 'screen and (prefers-color-scheme: dark)'},
+        }[theme];
+    }
+    function setSiteThemeMedia(theme) {
+        const media = siteThemeMedia(theme);
+        document.documentElement.dataset.siteTheme = theme;
+        document.querySelectorAll('[data-theme-scheme]').forEach(function(element) {
+            element.setAttribute('media', media[element.dataset.themeScheme]);
+        });
+        return window.matchMedia(media.dark).matches;
+    }
+    function storedSiteTheme() {
+        let theme = null;
+        try {
+            theme = localStorage.getItem('siteTheme');
+        } catch (error) {
+            // Storage is blocked: auto.
+        }
+        
+        return ['light', 'dark', 'auto'].includes(theme) ? theme : 'auto';
+    }
+    function storeSiteTheme(theme) {
+        try {
+            localStorage.setItem('siteTheme', theme);
+        } catch (error) {
+            // Storage is blocked: the choice lasts for this page.
+        }
+    }
+    document.documentElement.dataset.siteTheme = storedSiteTheme();
+    
+    document.write("\u003cmeta name=\"theme-color\" content=\"#ffffff\" media=\"$light\" data-theme-scheme=\"light\"\u003e\n\u003cmeta name=\"theme-color\" content=\"#18222d\" media=\"$dark\" data-theme-scheme=\"dark\"\u003e\n\u003clink rel=\"stylesheet\" type=\"text/css\" media=\"$dark\" href=\"/assets/f1b53d32ce179266fbc575228c0269997b468e94-night.css?t=1798167600\" data-theme-scheme=\"dark\"\u003e\n\u003clink rel=\"stylesheet\" type=\"text/css\" media=\"$dark\" href=\"/static/css/vendor/tomorrow-night.css?v=b0e517e91324470337a008bd08305fec\" data-theme-scheme=\"dark\"\u003e\n\u003clink rel=\"stylesheet\" type=\"text/css\" media=\"$light\" href=\"/static/css/vendor/tomorrow.css?v=3c006808236080a5d98ba4e64b8f323f\" data-theme-scheme=\"light\"\u003e"
+        .replace(/\$light/g, siteThemeMedia(document.documentElement.dataset.siteTheme).light)
+        .replace(/\$dark/g, siteThemeMedia(document.documentElement.dataset.siteTheme).dark));
+    const SITE_NIGHT = window.matchMedia(siteThemeMedia(document.documentElement.dataset.siteTheme).dark).matches ? 1 : 0;
+    
+</script>
+
+<noscript><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" data-theme-scheme="light">
+<meta name="theme-color" content="#18222d" media="screen and (prefers-color-scheme: dark)" data-theme-scheme="dark">
+<link rel="stylesheet" type="text/css" media="screen and (prefers-color-scheme: dark)" href="/assets/f1b53d32ce179266fbc575228c0269997b468e94-night.css?t=1798167600" data-theme-scheme="dark">
+<link rel="stylesheet" type="text/css" media="screen and (prefers-color-scheme: dark)" href="/static/css/vendor/tomorrow-night.css?v=b0e517e91324470337a008bd08305fec" data-theme-scheme="dark">
+<link rel="stylesheet" type="text/css" media="(prefers-color-scheme: light)" href="/static/css/vendor/tomorrow.css?v=3c006808236080a5d98ba4e64b8f323f" data-theme-scheme="light"></noscript>
+
+    <link rel="icon" sizes="192x192" href="/static/icon-192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/static/apple-touch-icon-180.png?v=91e795b8b5d9e2cbf2d886c3d4b7d63c">
+    
+    <link rel="shortcut icon" href="/static/favicon.ico" type="image/png">
+    
+    
+    <link rel="manifest" href="/manifest.webmanifest">
+    <script>
+        const LANG = 'enus';
+        const FEATURES = ['search', 'favorite-nodes-sort'];
+        const SOLANA_WEB3_URL = '/assets/f6493ddb7835bc10ae580acdd2e161e012a316e4-solana-web3.js?t=1798167600';
+    </script>
+    <script src="/assets/2b7c40a5a9d0adbe49d01a3590a87b5d20d81304-combo.js?t=1798167600" defer></script>
+    <meta name="description" content="欢迎你在这里发布自己的最新作品！">
+    
+    <link rel="alternate" type="application/atom+xml" href="/feed/create.xml">
+    
+    
+    <link rel="canonical" href="https://www.v2ex.com/go/create?p=10">
+    
+    
+    
+    <script>
+        var nodeName = "create";
+        
+
+		document.addEventListener("DOMContentLoaded", function(event) {
+			protectTraffic();
+            autosize($('#topic_content'));
+
+            $("#topic_content").keydown(function(e) {
+                if ((e.ctrlKey || e.metaKey) && e.which === 13) {
+                    e.preventDefault();
+                    $("#topic_content").parent().submit();
+                }
+            });
+            $("#topic_title").keydown(function(e) {
+                if ((e.ctrlKey || e.metaKey) && e.which === 13) {
+                    e.preventDefault();
+                    $("#topic_title").parent().submit();
+                }
+            });
+
+            $("#topic_title").on('input', function(e) {
+                saveTopicDraft(nodeName, memberId);
+            });
+            $("#topic_content").on('input', function(e) {
+                saveTopicDraft(nodeName, memberId);
+            });
+
+            const topicLinks = document.getElementsByClassName('topic-link');
+const moreLinks = document.getElementsByClassName('count_livid');
+const orangeLinks = document.getElementsByClassName('count_orange');
+// merge non-duplicate arrays
+const links = Array.from(new Set([...topicLinks, ...moreLinks, ...orangeLinks]));
+for (link in links) {
+    let aLink = links[link];
+    if (aLink === undefined) {
+        continue;
+    }
+    if (!aLink.hasAttribute || !aLink.hasAttribute('href')) {
+        continue;
+    }
+    let href = aLink.getAttribute('href');
+    if (href && href.startsWith('/t/')) {
+        // href is something like "/t/1234#reply567"
+        const topicID = href.split('/')[2].split('#')[0];
+        const key = "tp" + topicID;
+        const value = lscache.get(key);
+        if (value) {
+            const anchor = href.split('#')[1];
+            const newHref = "/t/" + topicID + "?p=" + value + "#" + anchor;
+            aLink.setAttribute('href', newHref);
+            console.log("Set p for topic " + topicID + " to " + value + ": " + newHref);
+        }
+    }
+}
+
+            
+
+            setupTooltips('[title]');
+		    });
+	</script>
+    
+    <script type="application/ld+json">{"dateModified": "2022-08-12T10:45:19Z", "description": "欢迎你在这里发布自己的最新作品！", "url": "https://www.v2ex.com/go/create?p=10", "image": "https://cdn.v2ex.com/navatar/70ef/df2e/17_xxxlarge.png?m=1660301119", "dateCreated": "2010-04-25T17:58:57Z", "@context": "https://schema.org", "mainEntity": {"itemListElement": [{"url": "https://www.v2ex.com/t/1266141", "position": 181, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/betterblue", "@type": "Person", "name": "betterblue"}, "headline": "做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了", "datePublished": "2026-12-21T00:10:50Z", "commentCount": 117, "url": "https://www.v2ex.com/t/1266141", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1266607", "position": 182, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/David2077", "@type": "Person", "name": "David2077"}, "headline": "朋友做了个浏览器插件，主要功能是 AI 信息流过滤器，B 站、小红书、抖音三端可用，感兴趣的小伙伴可以看看", "datePublished": "2026-12-22T05:04:57Z", "commentCount": 2, "url": "https://www.v2ex.com/t/1266607", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1267080", "position": 183, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/helpzmp", "@type": "Person", "name": "helpzmp"}, "headline": "一个查看整体进度的 Agent 小工具，分叉等判断。", "datePublished": "2026-12-23T12:30:35Z", "commentCount": 0, "url": "https://www.v2ex.com/t/1267080", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1263115", "position": 184, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/shuke49", "@type": "Person", "name": "shuke49"}, "headline": "自己折腾了一个支持 USDT 和 Apple Pay 的数字商品小站，支持 $0.15 起超小面值按需购", "datePublished": "2026-12-08T09:09:55Z", "commentCount": 4, "url": "https://www.v2ex.com/t/1263115", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1266687", "position": 185, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/kylebing", "@type": "Person", "name": "kylebing"}, "headline": "一个五笔输入法 玫枫五笔 86 版，支持主流平台", "datePublished": "2026-12-22T08:25:45Z", "commentCount": 5, "url": "https://www.v2ex.com/t/1266687", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1266689", "position": 186, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/ysyah2019", "@type": "Person", "name": "ysyah2019"}, "headline": "如何让我的 Gemini AI Pro 套餐充分利用起来？", "datePublished": "2026-12-22T08:28:54Z", "commentCount": 15, "url": "https://www.v2ex.com/t/1266689", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1266701", "position": 187, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/qingyuya", "@type": "Person", "name": "qingyuya"}, "headline": "AI 写的本地 Web 项目太多记不住目录和端口，用 Rust 撸了个桌面工作台 PortDock，顺手配了个开源 MCP 让 AI 自动写项目简介和修启动报错", "datePublished": "2026-12-22T08:53:54Z", "commentCount": 3, "url": "https://www.v2ex.com/t/1266701", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1266668", "position": 188, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/gansteed", "@type": "Person", "name": "gansteed"}, "headline": "羽毛球小程序一年了，给大家汇报一下", "datePublished": "2026-12-22T07:47:47Z", "commentCount": 18, "url": "https://www.v2ex.com/t/1266668", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1266720", "position": 189, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/c501237277", "@type": "Person", "name": "c501237277"}, "headline": "做了一个 Apple Watch 录音 App，想解决「搜周五却漏掉周四」的问题", "datePublished": "2026-12-22T09:38:37Z", "commentCount": 3, "url": "https://www.v2ex.com/t/1266720", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1266063", "position": 190, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/jybox", "@type": "Person", "name": "jybox"}, "headline": "因为 Twitter 被封，我直接做了一个比 Mastodon 更加去中心化的社交网络", "datePublished": "2026-12-20T08:17:20Z", "commentCount": 19, "url": "https://www.v2ex.com/t/1266063", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1266732", "position": 191, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/dzqlx1993", "@type": "Person", "name": "dzqlx1993"}, "headline": "做了 3 个免注册的免费音频小工具：AI 去鼓、AI 去人声、音频自动生成鼓谱（可导 PDF/MIDI）", "datePublished": "2026-12-22T10:17:21Z", "commentCount": 0, "url": "https://www.v2ex.com/t/1266732", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1266649", "position": 192, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/kouyaruten", "@type": "Person", "name": "kouyaruten"}, "headline": "做了个 App，把 iPhone 相机控制键变成 7 个快捷指令的选择器（开发者自荐）", "datePublished": "2026-12-22T06:49:24Z", "commentCount": 10, "url": "https://www.v2ex.com/t/1266649", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1266727", "position": 193, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/DoodleSit", "@type": "Person", "name": "DoodleSit"}, "headline": "成天的 vibe 然后搞了几个 app 出来", "datePublished": "2026-12-22T10:12:15Z", "commentCount": 0, "url": "https://www.v2ex.com/t/1266727", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1266624", "position": 194, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/Charbo", "@type": "Person", "name": "Charbo"}, "headline": "拿闲置的 Google Flow 额度做了部短片《最后一次编译》，致所有还在思考的程序员", "datePublished": "2026-12-22T06:01:12Z", "commentCount": 8, "url": "https://www.v2ex.com/t/1266624", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1266702", "position": 195, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/xiaohou", "@type": "Person", "name": "xiaohou"}, "headline": "KiwiPix：体积仅 20M 不到的离线图片工具箱（20 个图片处理工具 + 本地 AI + 内置 MCP）", "datePublished": "2026-12-22T08:56:40Z", "commentCount": 1, "url": "https://www.v2ex.com/t/1266702", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1266715", "position": 196, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/shangsahadev", "@type": "Person", "name": "shangsahadev"}, "headline": "有没有朋友在运营公众号哇，你们平时用的发布工作流是啥？我搞了一个，可以直接让 GPT 帮我发一篇文章（带图的），大家来聊聊呗", "datePublished": "2026-12-22T09:23:28Z", "commentCount": 0, "url": "https://www.v2ex.com/t/1266715", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1266692", "position": 197, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/Cbdy", "@type": "Person", "name": "Cbdy"}, "headline": "最近 Bun 支持了 AOT，做了个 AI 时代常见语言 AOT 从夯到拉", "datePublished": "2026-12-22T08:31:25Z", "commentCount": 1, "url": "https://www.v2ex.com/t/1266692", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1266694", "position": 198, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/ileenhow", "@type": "Person", "name": "ileenhow"}, "headline": "Astra6.3 瘫原爆,把之前的课本下载扩展加了更多功能", "datePublished": "2026-12-22T08:32:25Z", "commentCount": 0, "url": "https://www.v2ex.com/t/1266694", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1266691", "position": 199, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/coding4fun", "@type": "Person", "name": "coding4fun"}, "headline": "Muqun 现在也有个免费的桌面版 app 了", "datePublished": "2026-12-22T08:30:41Z", "commentCount": 0, "url": "https://www.v2ex.com/t/1266691", "@type": "DiscussionForumPosting"}}, {"url": "https://www.v2ex.com/t/1266669", "position": 200, "@type": "ListItem", "item": {"author": {"url": "https://www.v2ex.com/member/Bz", "@type": "Person", "name": "Bz"}, "headline": "做了个开源的 Mac 终端补全工具 Beluga", "datePublished": "2026-12-22T07:49:31Z", "commentCount": 1, "url": "https://www.v2ex.com/t/1266669", "@type": "DiscussionForumPosting"}}], "@type": "ItemList", "itemListOrder": "https://schema.org/ItemListOrderDescending", "numberOfItems": 40986}, "@type": "CollectionPage", "name": "分享创造"}</script>
+    
+
+    
+</head>
+<body>
+    
+    
+    <div id="Top">
+        <div class="content">
+            <div class="site-nav">
+                <a href="/" name="top" title="way to explore"><div id="Logo"></div></a>
+                <div id="search-container">
+                    <input id="search" type="text" maxlength="128" autocomplete="off" tabindex="1">
+                    <div id="search-result" class="box"></div>
+                </div>
+                <div class="tools" style="font-size: 13px;">
+                
+                    <a href="/" class="top">Home</a>
+                    <a href="https://edge.v2ex.com/signup" class="top">Sign Up</a>
+                    <a href="https://edge.v2ex.com/signin" class="top">Sign In</a>
+                
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div id="Wrapper">
+    <script>if (SITE_NIGHT) document.getElementById('Wrapper').classList.add('Night');</script>
+        <div class="content">
+            
+            <div id="Leftbar"></div>
+            <div id="Rightbar">
+                <div class="sep20"></div>
+                
+
+
+
+<div class="box">
+    <div class="pro-unit-title">节点订阅方式</div>
+    <div class="cell" style="padding: 8px; line-height: 100%;">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="28"><a href="/feed/create.xml"><img src="/static/img/planet/rss512.png" width="28" border="0" style="border-radius: 4px; vertical-align: bottom;" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle" align="left"><a href="/feed/create.xml">RSS</a></td>
+                <td width="16" valign="middle" align="right"><a href="javascript:copyToClipboard(window.location.origin + '/feed/create.xml')" title="复制 RSS 地址"><img src="/static/img/copy.svg" alt="copy RSS feed" align="absmiddle" width="16" /></a></td>
+            </tr>
+        </table>
+    </div>
+    <div class="cell" style="padding: 8px; line-height: 100%;">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="28"><a href="/feed/create.json"><img src="/static/img/json-feed.png" width="28" border="0" style="border-radius: 4px; vertical-align: bottom;" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle" align="left"><a href="/feed/create.json">JSON Feed</a></td>
+                <td width="16" valign="middle" align="right"><a href="javascript:copyToClipboard(window.location.origin + '/feed/create.json')" title="复制 JSON Feed 地址"><img src="/static/img/copy.svg" alt="copy JSON feed" align="absmiddle" width="16" /></a></td>
+            </tr>
+        </table>
+    </div>
+    <div class="cell" style="padding: 8px; line-height: 100%;">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="28"><a href="/planet/about"><img src="/static/img/planet/planet128.png" width="28" border="0" style="vertical-align: bottom;" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle" align="left"><a href="/planet/about">使用 Planet 订阅节点更新</a></td>
+            </tr>
+        </table>
+    </div>
+</div>
+
+
+
+
+
+
+<div class="sep"></div>
+<div class="box" id="pro-campaign-container">
+    <!-- Campaign content will be loaded here -->
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    function escapeHtml(text) {
+        if (text === null || text === undefined) return '';
+        return String(text)
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+    }
+
+    function safeHttpsUrl(url) {
+        if (url === null || url === undefined) return '';
+        var value = String(url);
+        if (!/^https:\/\//i.test(value)) return '';
+        try {
+            var parsed = new URL(value);
+            if (parsed.protocol !== 'https:') return '';
+            return parsed.href;
+        } catch (e) {
+            return '';
+        }
+    }
+
+    function safeMemberUsername(username) {
+        if (username === null || username === undefined) return '';
+        username = String(username);
+        if (!/^[A-Za-z0-9_-]+$/.test(username)) return '';
+        return username;
+    }
+
+    function bindCampaignLinks(container) {
+        var items = container.querySelectorAll('[data-pro-link]');
+        for (var i = 0; i < items.length; i++) {
+            items[i].addEventListener('click', function() {
+                var link = this.getAttribute('data-pro-link');
+                if (link) {
+                    window.open(link, '_blank', 'noopener');
+                }
+            });
+        }
+    }
+
+    function renderCampaign(campaign) {
+        let html = '';
+        let displayFormat = campaign.display_format || 'text-only';
+        let linkUrl = safeHttpsUrl(campaign.link);
+        if (!linkUrl) return '';
+
+        let title = escapeHtml(campaign.title);
+        let description = escapeHtml(campaign.description);
+        let callToAction = escapeHtml(campaign.call_to_action);
+        let link = escapeHtml(linkUrl);
+        let imgSmallUrl = safeHttpsUrl(campaign.img_small_url);
+        let imgBannerUrl = safeHttpsUrl(campaign.img_banner_url);
+        let imgBigUrl = safeHttpsUrl(campaign.img_big_url);
+        let memberUsername = safeMemberUsername(campaign.member && campaign.member.username);
+        let promotedBy = memberUsername ? `Promoted by <a href="/member/${encodeURIComponent(memberUsername)}" target="_blank" rel="noopener noreferrer">${escapeHtml(memberUsername)}</a>` : 'Promoted by V2EX member';
+
+        if (displayFormat === 'small-with-description' && !imgSmallUrl) {
+            displayFormat = 'text-only';
+        } else if (displayFormat === 'banner-only' && !imgBannerUrl) {
+            displayFormat = 'text-only';
+        } else if ((displayFormat === 'big-only' || displayFormat === 'big-with-description' || displayFormat === 'big-with-title-description-button') && !imgBigUrl) {
+            displayFormat = 'text-only';
+        }
+
+        html = `<div class="pro-unit-title">${title}</div>`;
+        switch(displayFormat) {
+            case 'text-only':
+                html += `
+                    <div class="pro-unit">
+                    <div class="pro-unit-description flex-one-row gap10">
+                        <div data-pro-link="${link}">${description}</div>
+                        <div><a href="${link}" class="pro-unit-go" target="_blank" rel="noopener noreferrer">›</a>
+                        </div>
+                    </div>
+                    </div>
+                `;
+                break;
+
+            case 'small-with-description':
+                html += `<div class="pro-unit flex-one-row">
+                    ${imgSmallUrl ? `<div class="pro-unit-small-image">
+                        <a href="${link}" target="_blank" rel="noopener noreferrer"><img src="${escapeHtml(imgSmallUrl)}" class="pro-unit-img" style="max-width: 130px; max-height: 100px;" alt="" /></a>
+                    </div>` : ''}
+                    <div data-pro-link="${link}" class="pro-unit-description">${description}</div>
+                </div>`;
+                break;
+
+            case 'banner-only':
+                html += `<div class="cell"><a href="${link}" target="_blank" rel="noopener noreferrer"><img src="${escapeHtml(imgBannerUrl)}" class="pro-unit-img" style="max-width: 250px; max-height: 60px; display: block; vertical-align: bottom;" alt="" /></a></div>`;
+                break;
+
+            case 'big-only':
+                html += `<div class="cell"><a href="${link}" target="_blank" rel="noopener noreferrer"><img src="${escapeHtml(imgBigUrl)}" class="pro-unit-img" style="max-width: 500px; max-height: 500px; width: 100%; display: block; vertical-align: bottom;" alt="" /></a></div>`;
+                break;
+
+            case 'big-with-description':
+                html += `<div class="inner" style="padding-bottom: 0px;"><a href="${link}" target="_blank" rel="noopener noreferrer"><img src="${escapeHtml(imgBigUrl)}" class="pro-unit-img" style="max-width: 500px; max-height: 500px; width: 100%; display: block; vertical-align: bottom;" alt="" /></a></div>`;
+                html += `<div class="pro-unit-description flex-one-row gap10">
+                    <div data-pro-link="${link}">${description}</div>
+                    <div><a href="${link}" class="pro-unit-go" target="_blank" rel="noopener noreferrer">›</a></div></div>`;
+                break;
+
+            case 'big-with-title-description-button':
+                html += `<div class="inner" style="padding-bottom: 0px;"><a href="${link}" target="_blank" rel="noopener noreferrer"><img src="${escapeHtml(imgBigUrl)}" class="pro-unit-img" style="max-width: 500px; max-height: 500px; width: 100%; display: block; vertical-align: bottom;" alt="" /></a></div>`;
+                html += `<div class="pro-unit-description">
+                    <div style="text-align: center" data-pro-link="${link}">${description}</div>
+                    </div>`;
+                html += `<div class="pro-unit-cta-container"><a href="${link}" target="_blank" rel="noopener noreferrer" class="pro-unit-cta">${callToAction}</a></div>`;
+                break;
+
+            default:
+                html += `
+                    <div class="pro-unit-description flex-one-row gap10">
+                        <div data-pro-link="${link}">${description}</div>
+                        <div><a href="${link}" class="pro-unit-go" target="_blank" rel="noopener noreferrer">›</a></div>
+                    </div>
+                `;
+        }
+
+        html += `<div class="pro-unit-from flex-one-row gap10">
+        <div>${promotedBy}</div>
+        <div><a href="/pro/about" target="_blank" rel="noopener noreferrer" class="fade"><i class="fa fa-question-circle fade"></i> <span style="font-size: 12px; color: var(--color-fade)">PRO</span></a></div>
+        </div>`
+
+        return html;
+    }
+
+    // Load campaign from emitter
+    var emitterUrl = '/pro/emitter';
+    var proFormat = null;
+    if (proFormat) {
+        emitterUrl += '?format=' + encodeURIComponent(proFormat);
+    }
+    var proMemberId = null;
+    if (proMemberId) {
+        emitterUrl += (proFormat ? '&' : '?') + 'member_id=' + encodeURIComponent(proMemberId);
+    }
+    var xhr = new XMLHttpRequest();
+    xhr.open('GET', emitterUrl, true);
+    xhr.setRequestHeader('Content-Type', 'application/json');
+
+    xhr.onreadystatechange = function() {
+        if (xhr.readyState === 4) {
+            if (xhr.status === 200) {
+                try {
+                    var campaign = JSON.parse(xhr.responseText);
+                    if (campaign && campaign.id) {
+                        var html = renderCampaign(campaign);
+                        var container = document.getElementById('pro-campaign-container');
+                        if (html) {
+                            container.innerHTML = html;
+                            bindCampaignLinks(container);
+                            container.style.display = '';
+                        } else {
+                            container.style.display = 'none';
+                        }
+                    } else {
+                        document.getElementById('pro-campaign-container').style.display = 'none';
+                    }
+                } catch (e) {
+                    document.getElementById('pro-campaign-container').style.display = 'none';
+                    console.log('Error parsing campaign data: ' + e.message);
+                }
+            } else {
+                document.getElementById('pro-campaign-container').style.display = 'none';
+                console.log('Error loading campaign: HTTP ' + xhr.status);
+            }
+        }
+    };
+
+    xhr.send();
+});
+</script>
+
+
+<div class="sep"></div>
+        <div class="box">
+            <div class="inner" id="node_sidebar">
+                <div class="sidebar_units">
+</div>
+爱意满满的作品展示区。
+<style type="text/css">
+#Wrapper {
+background-image: url("/static/img/shadow_light.png"), url("//static.v2ex.com/grids/air.png");
+background-repeat: repeat-x, repeat;
+}
+
+.box {
+border-bottom: 1px solid #cdd8ff;
+}
+</style>
+                
+            </div>
+            <div class="sidebar_compliance"><a href="/advertise" target="_blank">Advertisement</a></div>
+        </div>
+<style type="text/css">
+
+.node-header > .page-content-header {
+    background-color: #001D25;
+}
+
+
+
+.node-header > .page-content-header a {
+    color: #03C8FF;
+}
+
+
+
+.node-header > .page-content-header a:hover {
+    color: #03C8FF;
+}
+
+
+</style>
+
+
+<div class="sep20"></div>
+<div class="box">
+    
+    <div class="inner">
+        <strong class="gray">Parent Node</strong>
+        <div class="sep10"></div>
+        <node-sidebar
+        nodeId=1329
+        nodeName="geek"
+        nodeTitle="🧿 极客 🪬"
+        nodeAvatar="https://cdn.v2ex.com/navatar/01e9/565c/1329_normal.png?m=1782710990"
+        ></node-sidebar>
+    </div>
+    
+    
+    <div class="cell-top">
+        <span class="f12 gray"><div class="fr">42</div>Related Nodes</span>
+    </div>
+    <div class="nodes-sidebar-container">
+        
+        <node-sidebar
+        nodeId=108
+        nodeName="bb"
+        nodeTitle="宽带症候群"
+        nodeAvatar="https://cdn.v2ex.com/navatar/a3c6/5c29/108_normal.png?m=1691642161"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=938
+        nodeName="gts"
+        nodeTitle="全球工单系统"
+        nodeAvatar="https://cdn.v2ex.com/navatar/74bb/a227/938_normal.png?m=1591791660"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=1135
+        nodeName="openai"
+        nodeTitle="OpenAI"
+        nodeAvatar="https://cdn.v2ex.com/navatar/fd2c/5e46/1135_normal.png?m=1751736785"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=824
+        nodeName="router"
+        nodeTitle="路由器"
+        nodeAvatar="https://cdn.v2ex.com/navatar/677e/0972/824_normal.png?m=1588961795"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=260
+        nodeName="security"
+        nodeTitle="信息安全"
+        nodeAvatar="https://cdn.v2ex.com/navatar/a4f2/3670/260_normal.png?m=1778555478"
+        ></node-sidebar>
+        
+        <div onclick="toggleMoreNodes(this, 'nodes-more-related', 37, `Show 37 more related nodes`, `Hide extra nodes`);" class="toggle-more-nodes"><i class="fa fa-caret-right"></i> &nbsp;<span>Show 37 more related nodes</span></div>
+        <div id="nodes-more-related" style="display: none;">
+        
+        
+        <node-sidebar
+        nodeId=1148
+        nodeName="claude"
+        nodeTitle="Claude"
+        nodeAvatar="https://cdn.v2ex.com/navatar/df0a/ab05/1148_normal.png?m=1751736790"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=1051
+        nodeName="remote"
+        nodeTitle="远程工作"
+        nodeAvatar="https://cdn.v2ex.com/navatar/456a/c9b0/1051_normal.png?m=1747624817"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=1017
+        nodeName="blockchain"
+        nodeTitle="区块链"
+        nodeAvatar="https://cdn.v2ex.com/navatar/5d61/6dd3/1017_normal.png?m=1751142347"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=722
+        nodeName="localllm"
+        nodeTitle="Local LLM"
+        nodeAvatar="https://cdn.v2ex.com/navatar/c8ed/21db/722_normal.png?m=1751736797"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=622
+        nodeName="devops"
+        nodeTitle="DevOps"
+        nodeAvatar="https://cdn.v2ex.com/navatar/3871/bd64/622_normal.png?m=1625081807"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=650
+        nodeName="pi"
+        nodeTitle="Raspberry Pi"
+        nodeAvatar="https://cdn.v2ex.com/navatar/884d/247c/650_normal.png?m=1646752209"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=1000
+        nodeName="smarthome"
+        nodeTitle="智能家电"
+        nodeAvatar="https://cdn.v2ex.com/navatar/a9b7/ba70/1000_normal.png?m=1747625431"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=1092
+        nodeName="ifix"
+        nodeTitle="云修电脑"
+        nodeAvatar="https://cdn.v2ex.com/navatar/6a2f/eef8/1092_normal.png?m=1644854243"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=24
+        nodeName="math"
+        nodeTitle="数学"
+        nodeAvatar="https://cdn.v2ex.com/navatar/1ff1/de77/24_normal.png?m=1620107213"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=1077
+        nodeName="notion"
+        nodeTitle="Notion"
+        nodeAvatar="https://cdn.v2ex.com/navatar/062d/db6c/1077_normal.png?m=1645158885"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=218
+        nodeName="podcast"
+        nodeTitle="Podcast"
+        nodeAvatar="https://cdn.v2ex.com/navatar/e96e/d478/218_normal.png?m=1650127724"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=1055
+        nodeName="rss"
+        nodeTitle="RSS"
+        nodeAvatar="https://cdn.v2ex.com/navatar/53c0/4118/1055_normal.png?m=1588961982"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=503
+        nodeName="video"
+        nodeTitle="视频技术"
+        nodeAvatar="https://cdn.v2ex.com/navatar/285e/19f2/503_normal.png?m=1589320132"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=565
+        nodeName="sd"
+        nodeTitle="Stable Diffusion"
+        nodeAvatar="https://cdn.v2ex.com/navatar/cbcb/58ac/565_normal.png?m=1735797055"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=394
+        nodeName="gtd"
+        nodeTitle="Getting Things Done"
+        nodeAvatar="https://cdn.v2ex.com/navatar/28f0/b864/394_normal.png?m=1633234432"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=796
+        nodeName="thinkpad"
+        nodeTitle="ThinkPad"
+        nodeAvatar="https://cdn.v2ex.com/navatar/35cf/8659/796_normal.png?m=1738938805"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=371
+        nodeName="amazon"
+        nodeTitle="Amazon"
+        nodeAvatar="https://cdn.v2ex.com/navatar/41f1/f191/371_normal.png?m=1747624608"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=906
+        nodeName="vr"
+        nodeTitle="虚拟现实"
+        nodeAvatar="https://cdn.v2ex.com/navatar/c8fb/bc86/906_normal.png?m=1588965419"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=1108
+        nodeName="web3"
+        nodeTitle="Web3"
+        nodeAvatar="https://cdn.v2ex.com/navatar/b9d4/87a3/1108_normal.png?m=1634634461"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=849
+        nodeName="drones"
+        nodeTitle="无人机"
+        nodeAvatar="https://cdn.v2ex.com/navatar/fe8c/15fe/849_normal.png?m=1430316013"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=506
+        nodeName="arduino"
+        nodeTitle="Arduino"
+        nodeAvatar="https://cdn.v2ex.com/navatar/ff4d/5fbb/506_normal.png?m=1343868078"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=732
+        nodeName="ghost"
+        nodeTitle="Ghost"
+        nodeAvatar="https://cdn.v2ex.com/navatar/ba38/6660/732_normal.png?m=1381764020"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=939
+        nodeName="iot"
+        nodeTitle="物联网"
+        nodeAvatar="https://cdn.v2ex.com/navatar/3df1/d4b9/939_normal.png?m=1474290378"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=1011
+        nodeName="ipfs"
+        nodeTitle="IPFS"
+        nodeAvatar="https://cdn.v2ex.com/navatar/7f97/5a56/1011_normal.png?m=1646751967"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=485
+        nodeName="lego"
+        nodeTitle="LEGO"
+        nodeAvatar="https://cdn.v2ex.com/navatar/218a/0aef/485_normal.png?m=1631507979"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=707
+        nodeName="duolingo"
+        nodeTitle="Duolingo"
+        nodeAvatar="https://cdn.v2ex.com/navatar/500e/75a0/707_normal.png?m=1446895267"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=439
+        nodeName="ifttt"
+        nodeTitle="IFTTT"
+        nodeAvatar="https://cdn.v2ex.com/navatar/eed5/af6a/439_normal.png?m=1502236131"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=465
+        nodeName="3d"
+        nodeTitle="3D"
+        nodeAvatar="https://cdn.v2ex.com/navatar/68ce/199e/465_normal.png?m=1454916956"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=879
+        nodeName="soylent"
+        nodeTitle="Soylent"
+        nodeAvatar="https://cdn.v2ex.com/navatar/d516/b136/879_normal.png?m=1446732946"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=945
+        nodeName="pomodoro"
+        nodeTitle="番茄工作法"
+        nodeAvatar="https://cdn.v2ex.com/navatar/4b65/38a4/945_normal.png?m=1476403114"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=442
+        nodeName="gopro"
+        nodeTitle="GoPro"
+        nodeAvatar="https://cdn.v2ex.com/navatar/c203/d8a1/442_normal.png?m=1404648481"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=746
+        nodeName="boinc"
+        nodeTitle="BOINC"
+        nodeAvatar="https://cdn.v2ex.com/navatar/185e/65bc/746_normal.png?m=1385652944"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=136
+        nodeName="dos"
+        nodeTitle="DOS"
+        nodeAvatar="https://cdn.v2ex.com/navatar/42a0/e188/136_normal.png?m=1691117287"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=888
+        nodeName="processing"
+        nodeTitle="Processing"
+        nodeAvatar="https://cdn.v2ex.com/navatar/0a11/3ef6/888_normal.png?m=1469464872"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=898
+        nodeName="khan"
+        nodeTitle="可汗学院"
+        nodeAvatar="https://cdn.v2ex.com/navatar/a64c/94ba/898_normal.png?m=1458452181"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=1054
+        nodeName="jsonfeed"
+        nodeTitle="JSON Feed"
+        nodeAvatar="https://cdn.v2ex.com/navatar/db57/6a7d/1054_normal.png?m=1567059308"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=965
+        nodeName="hue"
+        nodeTitle="Hue"
+        nodeAvatar="https://cdn.v2ex.com/navatar/eeb6/9a3c/965_normal.png?m=1487061378"
+        ></node-sidebar>
+        
+        
+        
+        </div>
+        
+    </div>
+    
+    
+    <div class="cell-top">
+        <span class="f12 gray">Child Nodes</span>
+    </div>
+    <div class="nodes-sidebar-container">
+        
+        <node-sidebar
+        nodeId=313
+        nodeName="ted"
+        nodeTitle="TED"
+        nodeAvatar="https://cdn.v2ex.com/navatar/158f/3069/313_normal.png?m=1591509063"
+        ></node-sidebar>
+        
+        
+        <node-sidebar
+        nodeId=411
+        nodeName="yc"
+        nodeTitle="Y Combinator"
+        nodeAvatar="https://cdn.v2ex.com/navatar/17d6/3b16/411_normal.png?m=1588492440"
+        ></node-sidebar>
+        
+        
+        
+    </div>
+    
+</div>
+
+
+
+
+            </div>
+            <div id="Main">
+                <div class="sep20"></div>
+                
+<div class="box box-title node-header">
+    <div class="cell page-content-header">
+        
+        <img src="https://cdn.v2ex.com/navatar/70ef/df2e/17_xlarge.png?m=1660301119" border="0" align="default" width="64" alt="create" />
+        
+        <div>
+            <div class="title">
+                <div class="node-breadcrumb"><a href="/">V2EX</a> <span class="chevron">&nbsp;›&nbsp;</span> 分享创造</div>
+                <span class="topic-count">Topics <strong>40,986</strong></span>
+                <span class="node-feed">
+                    <a href="/feed/create.xml" target="_blank"><img src="/static/img/rss@2x.png?v=75acbbff5b6041ae197f371447ab0c07" alt="RSS" /></a>
+                    <a href="/feed/create.json" target="_blank"><img src="/static/img/json-feed.png?v=a2d98663319ecfabacf796fab6a005a7" alt="JSON Feed" /></a>
+                </span>
+            </div>
+            
+            <div class="intro">欢迎你在这里发布自己的最新作品！</div>
+            
+        </div>
+    </div>
+    
+</div>
+
+<div class="box">
+    
+    <div class="cell tab-alt-container">
+    <a href="/go/create" class="tab-alt active">
+        All Topics
+    </a>
+    
+    
+</div>
+    
+    
+<div class="cell ps_container">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="92%" align="left"><a href="/go/create?p=1" class="page_normal">1</a><span class="fade"> ... </span><a href="/go/create?p=6" class="page_normal">6</a> &nbsp;<a href="/go/create?p=7" class="page_normal">7</a> &nbsp;<a href="/go/create?p=8" class="page_normal">8</a> &nbsp;<a href="/go/create?p=9" class="page_normal">9</a> &nbsp;<a href="/go/create?p=10" class="page_current">10</a> &nbsp;<a href="/go/create?p=11" class="page_normal">11</a> &nbsp;<a href="/go/create?p=12" class="page_normal">12</a> &nbsp;<a href="/go/create?p=13" class="page_normal">13</a> &nbsp;<a href="/go/create?p=14" class="page_normal">14</a> &nbsp;<a href="/go/create?p=15" class="page_normal">15</a><span class="fade"> ... </span><a href="/go/create?p=2050" class="page_normal">2050</a> &nbsp; <input type="number" class="page_input" autocomplete="off" value="10" min="1" max="2050" data-page-base="/go/create" data-page-extra="" onkeydown="if (event.keyCode == 13) location.href = this.dataset.pageBase + '?p=' + encodeURIComponent(this.value) + this.dataset.pageExtra;" /></td>
+            <td width="8%" align="right">
+                <table cellpadding="0" cellspacing="0" border="0" width="100%">
+                    <tr>
+                        <td width="50%" align="center" class="super normal button" style="display: table-cell; border-right: none; border-top-right-radius: 0px; border-bottom-right-radius: 0px;" data-href="/go/create?p=9" onclick="location.href = this.dataset.href;" onmouseover="$(this).addClass('hover_now');" onmousedown="$(this).addClass('active_now');" onmouseleave="$(this).removeClass('hover_now'); $(this).removeClass('active_now');" title="Previous Page" >❮</td>
+                        <td width="50%" align="center" class="super normal_page_right button" style="display: table-cell; border-top-left-radius: 0px; border-bottom-left-radius: 0px;" data-href="/go/create?p=11" onclick="location.href = this.dataset.href;" onmouseover="$(this).addClass('hover_now');" onmousedown="$(this).addClass('active_now');" onmouseleave="$(this).removeClass('hover_now'); $(this).removeClass('active_now');" title="Next Page" >❯</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</div>
+
+    <div id="TopicsNode">
+    
+    <div class="cell from_248323 t_1266141">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/betterblue"><img src="https://cdn.v2ex.com/gravatar/e29a105e7473eddd5c1d5daf1d75c119?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="betterblue" data-uid="248323" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1266141#reply117" class="topic-link" id="topic-link-1266141">做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/betterblue">betterblue</a></strong> &nbsp;•&nbsp; <span title="2026-12-24 15:16:30 +08:00">19h 43m ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/betterblue">betterblue</a></strong></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                    <a href="/t/1266141#reply117" class="count_livid">117</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_676772 t_1266607">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/David2077"><img src="https://cdn.v2ex.com/avatar/f687/47bb/676772_xlarge.png?m=1727950468" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="David2077" data-uid="676772" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1266607#reply2" class="topic-link" id="topic-link-1266607">朋友做了个浏览器插件，主要功能是 AI 信息流过滤器，B 站、小红书、抖音三端可用，感兴趣的小伙伴可以看看</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/David2077">David2077</a></strong> &nbsp;•&nbsp; <span title="2026-12-23 19:23:23 +08:00">1 day ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/ulic95">ulic95</a></strong></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                    <a href="/t/1266607#reply2" class="count_livid">2</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_876347 t_1267080">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/helpzmp"><img src="https://cdn.v2ex.com/gravatar/9184e12c4910bf11f0ea9c53752bdb42?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="helpzmp" data-uid="876347" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1267080#reply0" class="topic-link" id="topic-link-1267080">一个查看整体进度的 Agent 小工具，分叉等判断。</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/helpzmp">helpzmp</a></strong> &nbsp;•&nbsp; <span title="2026-12-23 20:30:35 +08:00">1 day ago</span></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_869457 t_1263115">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/shuke49"><img src="https://cdn.v2ex.com/avatar/4249/5573/869457_xlarge.png?m=1796129718" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="shuke49" data-uid="869457" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1263115#reply4" class="topic-link" id="topic-link-1263115">自己折腾了一个支持 USDT 和 Apple Pay 的数字商品小站，支持 $0.15 起超小面值按需购</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/shuke49">shuke49</a></strong> &nbsp;<div class="badges"><div class="badge pro">PRO</div></div> &nbsp;•&nbsp; <span title="2026-12-16 00:02:04 +08:00">9 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/shuke49">shuke49</a></strong></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                    <a href="/t/1263115#reply4" class="count_livid">4</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_541648 t_1266687">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/kylebing"><img src="https://cdn.v2ex.com/avatar/c370/1eaf/541648_large.png?m=1773904338" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="kylebing" data-uid="541648" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1266687#reply5" class="topic-link" id="topic-link-1266687">一个五笔输入法 玫枫五笔 86 版，支持主流平台</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/kylebing">kylebing</a></strong> &nbsp;•&nbsp; <span title="2026-12-23 09:21:42 +08:00">2 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/sunwq">sunwq</a></strong></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                    <a href="/t/1266687#reply5" class="count_livid">5</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+    <div style="border-bottom: 1px solid var(--box-border-color);">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5060390720525238"
+        crossorigin="anonymous"></script>
+<ins class="adsbygoogle"
+     style="display: block; height: 72px;"
+     data-ad-format="fluid"
+     data-ad-layout-key="-hs-19-p-2z+is"
+     data-ad-client="ca-pub-5060390720525238"
+     data-ad-slot="1009394990"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+
+    <div class="cell from_540650 t_1266689">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/ysyah2019"><img src="https://cdn.v2ex.com/avatar/6a82/d23c/540650_large.png?m=1787554681" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="ysyah2019" data-uid="540650" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1266689#reply15" class="topic-link" id="topic-link-1266689">如何让我的 Gemini AI Pro 套餐充分利用起来？</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/ysyah2019">ysyah2019</a></strong> &nbsp;•&nbsp; <span title="2026-12-23 09:26:56 +08:00">2 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/cloveric">cloveric</a></strong></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                    <a href="/t/1266689#reply15" class="count_livid">15</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_651394 t_1266701">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/qingyuya"><img src="https://cdn.v2ex.com/gravatar/cd26603445c52c5f40fa0563bdf02079?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="qingyuya" data-uid="651394" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1266701#reply3" class="topic-link" id="topic-link-1266701">AI 写的本地 Web 项目太多记不住目录和端口，用 Rust 撸了个桌面工作台 PortDock，顺手配了个开源 MCP 让 AI 自动写项目简介和修启动报错</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/qingyuya">qingyuya</a></strong> &nbsp;•&nbsp; <span title="2026-12-23 10:31:44 +08:00">2 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/qingyuya">qingyuya</a></strong></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                    <a href="/t/1266701#reply3" class="count_livid">3</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_339252 t_1266668">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/gansteed"><img src="https://cdn.v2ex.com/avatar/1068/8583/339252_xlarge.png?m=1729603622" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="gansteed" data-uid="339252" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1266668#reply18" class="topic-link" id="topic-link-1266668">羽毛球小程序一年了，给大家汇报一下</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/gansteed">gansteed</a></strong> &nbsp;•&nbsp; <span title="2026-12-23 09:21:11 +08:00">2 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/wobuchiyu">wobuchiyu</a></strong></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                    <a href="/t/1266668#reply18" class="count_livid">18</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_238533 t_1266720">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/c501237277"><img src="https://cdn.v2ex.com/gravatar/6e81e287b920a568c7201b2ac2b50921?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="c501237277" data-uid="238533" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1266720#reply3" class="topic-link" id="topic-link-1266720">做了一个 Apple Watch 录音 App，想解决「搜周五却漏掉周四」的问题</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/c501237277">c501237277</a></strong> &nbsp;•&nbsp; <span title="2026-12-23 16:05:43 +08:00">1 day ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/c501237277">c501237277</a></strong></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                    <a href="/t/1266720#reply3" class="count_livid">3</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_15969 t_1266063">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/jybox"><img src="https://cdn.v2ex.com/avatar/a005/7a00/15969_large.png?m=1729056733" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="jybox" data-uid="15969" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1266063#reply19" class="topic-link" id="topic-link-1266063">因为 Twitter 被封，我直接做了一个比 Mastodon 更加去中心化的社交网络</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/jybox">jybox</a></strong> &nbsp;<div class="badges"><div class="badge pro">PRO</div></div> &nbsp;•&nbsp; <span title="2026-12-22 23:18:22 +08:00">2 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/jybox">jybox</a></strong></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                    <a href="/t/1266063#reply19" class="count_livid">19</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_68679 t_1266732">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/dzqlx1993"><img src="https://cdn.v2ex.com/gravatar/2e3a8a9eb3a7fbce8324035a40bd09d7?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="dzqlx1993" data-uid="68679" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1266732#reply0" class="topic-link" id="topic-link-1266732">做了 3 个免注册的免费音频小工具：AI 去鼓、AI 去人声、音频自动生成鼓谱（可导 PDF/MIDI）</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/dzqlx1993">dzqlx1993</a></strong> &nbsp;•&nbsp; <span title="2026-12-22 18:17:21 +08:00">2 days ago</span></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_558203 t_1266649">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/kouyaruten"><img src="https://cdn.v2ex.com/avatar/68c6/441e/558203_xlarge.png?m=1785306330" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="kouyaruten" data-uid="558203" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1266649#reply10" class="topic-link" id="topic-link-1266649">做了个 App，把 iPhone 相机控制键变成 7 个快捷指令的选择器（开发者自荐）</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/kouyaruten">kouyaruten</a></strong> &nbsp;•&nbsp; <span title="2026-12-23 11:47:08 +08:00">1 day ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/lockheart">lockheart</a></strong></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                    <a href="/t/1266649#reply10" class="count_livid">10</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+    <div style="border-bottom: 1px solid var(--box-border-color);">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5060390720525238"
+        crossorigin="anonymous"></script>
+<ins class="adsbygoogle"
+     style="display: block; height: 72px;"
+     data-ad-format="fluid"
+     data-ad-layout-key="-hs-19-p-2z+is"
+     data-ad-client="ca-pub-5060390720525238"
+     data-ad-slot="1009394990"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+
+    <div class="cell from_458119 t_1266727">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/DoodleSit"><img src="https://cdn.v2ex.com/gravatar/b5b2d3883ed739bc9e83f90f23ea362d?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="DoodleSit" data-uid="458119" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1266727#reply0" class="topic-link" id="topic-link-1266727">成天的 vibe 然后搞了几个 app 出来</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/DoodleSit">DoodleSit</a></strong> &nbsp;•&nbsp; <span title="2026-12-22 18:12:15 +08:00">2 days ago</span></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_428991 t_1266624">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/Charbo"><img src="https://cdn.v2ex.com/avatar/c5c0/2e9c/428991_large.png?m=1749434996" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="Charbo" data-uid="428991" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1266624#reply8" class="topic-link" id="topic-link-1266624">拿闲置的 Google Flow 额度做了部短片《最后一次编译》，致所有还在思考的程序员</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/Charbo">Charbo</a></strong> &nbsp;•&nbsp; <span title="2026-12-22 18:00:43 +08:00">2 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/xiaoliang">xiaoliang</a></strong></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                    <a href="/t/1266624#reply8" class="count_livid">8</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_35557 t_1266702">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/xiaohou"><img src="https://cdn.v2ex.com/avatar/42cc/bf86/35557_large.png?m=1750994055" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="xiaohou" data-uid="35557" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1266702#reply1" class="topic-link" id="topic-link-1266702">KiwiPix：体积仅 20M 不到的离线图片工具箱（20 个图片处理工具 + 本地 AI + 内置 MCP）</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/xiaohou">xiaohou</a></strong> &nbsp;•&nbsp; <span title="2026-12-22 22:00:04 +08:00">2 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/Kenny">Kenny</a></strong></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                    <a href="/t/1266702#reply1" class="count_livid">1</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_798237 t_1266715">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/shangsahadev"><img src="https://cdn.v2ex.com/avatar/5a14/0632/798237_xlarge.png?m=1794807774" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="shangsahadev" data-uid="798237" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1266715#reply0" class="topic-link" id="topic-link-1266715">有没有朋友在运营公众号哇，你们平时用的发布工作流是啥？我搞了一个，可以直接让 GPT 帮我发一篇文章（带图的），大家来聊聊呗</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/shangsahadev">shangsahadev</a></strong> &nbsp;•&nbsp; <span title="2026-12-22 17:23:28 +08:00">2 days ago</span></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_77274 t_1266692">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/Cbdy"><img src="https://cdn.v2ex.com/gravatar/91ea1dcad5350d82e02fac3e795dc1f5?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="Cbdy" data-uid="77274" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1266692#reply1" class="topic-link" id="topic-link-1266692">最近 Bun 支持了 AOT，做了个 AI 时代常见语言 AOT 从夯到拉</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/Cbdy">Cbdy</a></strong> &nbsp;•&nbsp; <span title="2026-12-22 16:33:35 +08:00">2 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/Cbdy">Cbdy</a></strong></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                    <a href="/t/1266692#reply1" class="count_livid">1</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_80973 t_1266694">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/ileenhow"><img src="https://cdn.v2ex.com/avatar/db32/11de/80973_large.png?m=1460535097" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="ileenhow" data-uid="80973" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1266694#reply0" class="topic-link" id="topic-link-1266694">Astra6.3 瘫原爆,把之前的课本下载扩展加了更多功能</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/ileenhow">ileenhow</a></strong> &nbsp;•&nbsp; <span title="2026-12-22 16:32:25 +08:00">2 days ago</span></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_357468 t_1266691">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/coding4fun"><img src="https://cdn.v2ex.com/gravatar/3d6d64b9ac101953c78de74b35e6668f?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="coding4fun" data-uid="357468" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1266691#reply0" class="topic-link" id="topic-link-1266691">Muqun 现在也有个免费的桌面版 app 了</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/coding4fun">coding4fun</a></strong> &nbsp;•&nbsp; <span title="2026-12-22 16:30:41 +08:00">2 days ago</span></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="cell from_203642 t_1266669">
+        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+            <tr>
+                <td width="48" valign="top" align="center"><a href="/member/Bz"><img src="https://cdn.v2ex.com/gravatar/71475fc6a30df10f079ffa370bc6dc26?s=48&d=retro" class="avatar" border="0" align="default" width="48" style="width: 48px; max-height: 48px;" alt="Bz" data-uid="203642" /></a></td>
+                <td width="10"></td>
+                <td width="auto" valign="middle"><span class="item_title"><a href="/t/1266669#reply1" class="topic-link" id="topic-link-1266669">做了个开源的 Mac 终端补全工具 Beluga</a></span>
+                <div class="sep5"></div>
+                <span class="topic_info"><strong><a href="/member/Bz">Bz</a></strong> &nbsp;•&nbsp; <span title="2026-12-22 16:55:41 +08:00">2 days ago</span> &nbsp;•&nbsp; Lastly replied by <strong><a href="/member/NeoWu">NeoWu</a></strong></span>
+                </td>
+                <td width="70" align="right" valign="middle">
+                    <a href="/t/1266669#reply1" class="count_livid">1</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+    <div style="border-bottom: 1px solid var(--box-border-color);">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5060390720525238"
+        crossorigin="anonymous"></script>
+<ins class="adsbygoogle"
+     style="display: block; height: 72px;"
+     data-ad-format="fluid"
+     data-ad-layout-key="-hs-19-p-2z+is"
+     data-ad-client="ca-pub-5060390720525238"
+     data-ad-slot="1009394990"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+
+    </div>
+    
+<div class="cell ps_container">
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+        <tr>
+            <td width="92%" align="left"><a href="/go/create?p=1" class="page_normal">1</a><span class="fade"> ... </span><a href="/go/create?p=6" class="page_normal">6</a> &nbsp;<a href="/go/create?p=7" class="page_normal">7</a> &nbsp;<a href="/go/create?p=8" class="page_normal">8</a> &nbsp;<a href="/go/create?p=9" class="page_normal">9</a> &nbsp;<a href="/go/create?p=10" class="page_current">10</a> &nbsp;<a href="/go/create?p=11" class="page_normal">11</a> &nbsp;<a href="/go/create?p=12" class="page_normal">12</a> &nbsp;<a href="/go/create?p=13" class="page_normal">13</a> &nbsp;<a href="/go/create?p=14" class="page_normal">14</a> &nbsp;<a href="/go/create?p=15" class="page_normal">15</a><span class="fade"> ... </span><a href="/go/create?p=2050" class="page_normal">2050</a> &nbsp; <input type="number" class="page_input" autocomplete="off" value="10" min="1" max="2050" data-page-base="/go/create" data-page-extra="" onkeydown="if (event.keyCode == 13) location.href = this.dataset.pageBase + '?p=' + encodeURIComponent(this.value) + this.dataset.pageExtra;" /></td>
+            <td width="8%" align="right">
+                <table cellpadding="0" cellspacing="0" border="0" width="100%">
+                    <tr>
+                        <td width="50%" align="center" class="super normal button" style="display: table-cell; border-right: none; border-top-right-radius: 0px; border-bottom-right-radius: 0px;" data-href="/go/create?p=9" onclick="location.href = this.dataset.href;" onmouseover="$(this).addClass('hover_now');" onmousedown="$(this).addClass('active_now');" onmouseleave="$(this).removeClass('hover_now'); $(this).removeClass('active_now');" title="Previous Page" >❮</td>
+                        <td width="50%" align="center" class="super normal_page_right button" style="display: table-cell; border-top-left-radius: 0px; border-bottom-left-radius: 0px;" data-href="/go/create?p=11" onclick="location.href = this.dataset.href;" onmouseover="$(this).addClass('hover_now');" onmousedown="$(this).addClass('active_now');" onmouseleave="$(this).removeClass('hover_now'); $(this).removeClass('active_now');" title="Next Page" >❯</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</div>
+
+    <div class="cell flex-one-row gap10">
+        <span class="gray">Topics 181 to 200 of 40986</span>
+        <div class="spacer"></div>
+        <div>6334 people have favorited this node</div>
+        
+    </div>
+</div>
+
+
+
+            </div>
+            
+            
+        </div>
+        <div class="c"></div>
+        <div class="sep20"></div>
+    </div>
+    <div id="Bottom">
+        <div class="content">
+            <div class="inner">
+                <div class="sep10"></div>
+                    <div class="fr">
+                        <a href="https://www.digitalocean.com/?refcode=1b51f1a7651d" target="_blank"><div id="DigitalOcean"></div></a>
+                    </div>
+                    <strong><a href="/about" class="dark" target="_self">About</a> &nbsp; <span class="snow">·</span> &nbsp; <a href="https://edge.v2ex.com/help" class="dark" target="_self">Help</a> &nbsp; <span class="snow">·</span> &nbsp; <a href="/pro/about" class="dark" target="_self">Advertise</a> &nbsp; <span class="snow">·</span> &nbsp; <a href="https://edge.v2ex.com/help/api" class="dark" target="_self">API</a> &nbsp; <span class="snow">·</span> &nbsp; <a href="/faq" class="dark" target="_self">FAQ</a> &nbsp; <span class="snow">·</span> &nbsp; <a href="/privacy" class="dark" target="_self">Privacy</a> &nbsp; <span class="snow">·</span> &nbsp; <a href="https://edge.v2ex.com/solana" class="dark" target="_self">Solana</a> &nbsp; <span class="snow">·</span> &nbsp; 4726 Online</strong> &nbsp; <span class="fade">Highest 6679</span> &nbsp; <span class="snow">·</span> &nbsp; <a href="/select/language" class="f11"><img src="/static/img/language.png?v=6a5cfa731dc71a3769f6daace6784739" width="16" align="absmiddle" id="ico-select-language" /> &nbsp; Select Language</a>
+                    <div class="sep20"></div>
+                    创意工作者们的社区
+                    <div class="sep5"></div>
+                    World is powered by solitude
+                    <div class="sep20"></div>
+                    <span class="small fade">VERSION: 3.9.8.5 · 6ms · <a href="/worldclock#utc">UTC 03:00</a> · <a href="/worldclock#pvg">PVG 11:00</a> · <a href="/worldclock#lax">LAX 19:00</a> · <a href="/worldclock#jfk">JFK 22:00</a><br />♥ Do have faith in what you're doing.</span>
+                <div class="sep10"></div>
+            </div>
+        </div>
+    </div>
+
+    
+
+    
+
+    
+    <script src="/b/i/v2.17.3.1798167605.ZfLa5QPx69aUviGRk2v5sA"></script>
+    
+
+    
+    <script>
+      (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+      (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+      m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+      })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+      ga('create', 'UA-11940834-2', 'v2ex.com');
+      ga('send', 'pageview');
+      
+ga('send', 'event', 'Node', 'list', 'create');
+
+
+    </script>
+    
+
+    
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        attachCodeCopyButtons({ alwaysVisible: false, copiedMessage: "Copied to clipboard" });
+        
+        setupThemeSwitches();
+        setupInlineVideos();
+    });
+    </script>
+<button class="scroll-top" data-scroll="up" type="button"><span>❯<span></button>
+</body>
+</html>
